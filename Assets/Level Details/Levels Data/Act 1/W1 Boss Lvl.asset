@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e37e271edca118149b52745115ffc72a, type: 3}
+  m_Name: W1 Boss Lvl
+  m_EditorClassIdentifier: 
+  Leveltype: 3
+  SceneName: Boss1 Scn
+  levelNum: 5
+  PhaseNum: 1
+  LvlImg: {fileID: 21300000, guid: 53eba2bab04d1724bbe53c9acf16c323, type: 3}
+  LvlBackGImg: {fileID: 21300000, guid: 8ce6d51d7613b464e9e38580b28da344, type: 3}
+  LvlObjectsImg: {fileID: 21300000, guid: 3cdf31f59f57c4f4eb106d7eb4a60de6, type: 3}
+  ExploRateCount: 0
+  LvlMusic: {fileID: 8300000, guid: 95a2f31d457d9f142a97db9d05f99dbd, type: 3}
+  OnAttLvlMusic: {fileID: 8300000, guid: ef2b808668afde34bb0a7a17c3e3614f, type: 3}
+  LevStarsDetails:
+    StarslevelType: 0
+    HpLeveldet:
+      Star1HpVal: 0
+      Star2HpVal: 0
+      Star3HpVal: 0
+    TimeLevelDet:
+      Star1Time: 0
+      Star2Time: 0
+      Star3Time: 0
+    KillModeDet:
+      Star1KillVal: 0
+      Star2KillVal: 0
+      Star3KillVal: 0
+    ObjHpData:
+      Star1HpVal: 0
+      Star2HpVal: 0
+      Star3HpVal: 0
+  domainData:
+    LvlDataName: Boss Test
+    LvlDataImg: {fileID: 0}
+    InDomEnemies: []
+    lvlsData:
+    - LvlName: Boss0
+      EnemiesLvl: 20
+      LvlRew: []
+    - LvlName: Boss1
+      EnemiesLvl: 30
+      LvlRew: []
+    - LvlName: Boss2
+      EnemiesLvl: 40
+      LvlRew: []
+  BossData:
+    LvlDataName: Thar'Gul01
+    LvlDataImg: {fileID: 21300000, guid: b2d30d337cf8666489e71d8eeb7dadaf, type: 3}
+    InDomEnemies: []
+    lvlsData:
+    - LvlName: Thar'Gul (Lvl 30)
+      EnemiesLvl: 30
+      LvlRew:
+      - RewVal: 15
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 1
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+      - RewVal: 100
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 1
+        rewItemType: 0
+        ItemType: 3
+        RariItemType: 0
+    - LvlName: Thar'Gul (Lvl 40)
+      EnemiesLvl: 40
+      LvlRew:
+      - RewVal: 30
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 1
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+      - RewVal: 200
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 1
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 3
+        RariItemType: 0
+    - LvlName: Thar'Gul (Lvl 50)
+      EnemiesLvl: 50
+      LvlRew:
+      - RewVal: 60
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+      - RewVal: 400
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 3
+        RariItemType: 0
+    - LvlName: Thar'Gul (Lvl 60)
+      EnemiesLvl: 60
+      LvlRew:
+      - RewVal: 150
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+      - RewVal: 800
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 3
+        RariItemType: 0

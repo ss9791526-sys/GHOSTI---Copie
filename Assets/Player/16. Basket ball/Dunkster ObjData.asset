@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56b55107516de494fa505443668398a8, type: 3}
+  m_Name: Dunkster ObjData
+  m_EditorClassIdentifier: 
+  ObjNameKey: Dunkster
+  ObjData: {fileID: 1273428453636931450, guid: c9b54b73e60c623418298ec98e2b2d98, type: 3}
+  ObjImg: {fileID: 21300000, guid: d1e3d2b155e013d4e9894a85a9aac0c9, type: 3}
+  ObjAvatar: {fileID: 21300000, guid: 7dbdd18d7716e7f4884416f97472d4b5, type: 3}
+  DemoImgs: []
+  InGameDamVal: 352
+  InGameSpeAttDamVal: 0
+  InGameAttAddSpeAttVal: 12.6
+  InGameSpeAttAddSpeAttVal: 0
+  AddProjSpeed: 0
+  AddAttSpeed: 0
+  ReduceAttSpeed: 0
+  AddProjectCount: 0
+  AddAttXProjeDur: 0
+  AddRechargeTime: 0
+  AddAttXProjRangeEff: 0
+  AddSpeAttVal: 0

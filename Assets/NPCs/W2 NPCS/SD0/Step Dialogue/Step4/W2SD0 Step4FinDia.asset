@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fed85ab9aa417774cbfdab6d1901c375, type: 3}
+  m_Name: W2SD0 Step4FinDia
+  m_EditorClassIdentifier: 
+  DialogueTextKey: step4finspeech
+  TextsHolder: {fileID: 4900000, guid: c6d0c8a93d158224990645077e63f47f, type: 3}
+  showPlayertype: 0
+  IsStopGame: 0
+  IsClickForNextDia: 0
+  IsMovCamDia: 0
+  CantMovDia: 0
+  IsMainDiaType: 0
+  ShowDiaHist: 0
+  DiaChoiceType: 0
+  ChoiceType: 0
+  Dialogues:
+  - dialogueType: 0
+    characterType: 0
+    DiaSys: 1
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: b0aa31a4ce128e544aa97d7d04ab3202, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 0
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 0
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 0
+    DiaSys: 1
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: b0aa31a4ce128e544aa97d7d04ab3202, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 0
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 0
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  IsFinDiaSpeech: 0
+  FinDiaSpeech:
+    dialogueType: 0
+    diaRateType: 0
+    Dialogue: []
+    cutScnMan: []
+    CharaInfo: []
+    DialogueInAction: []
+    FinishDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    FinDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsSetMcToPos: 0
+    MCPos: {fileID: 0}

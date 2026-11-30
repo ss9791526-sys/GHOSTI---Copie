@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1795f528848e5e04c909e29066906620, type: 3}
+  m_Name: Dimitzz Data
+  m_EditorClassIdentifier: 
+  CharaInfo: {fileID: 11400000, guid: b7d57b1779cc84a4b873dd82dcacbff7, type: 2}
+  CharaData: {fileID: 11400000, guid: b996471c66ed7394bbad788ea1481792, type: 2}
+  CharaRari: 2
+  IsFreeChara: 0
+  Price: 1
+  InGameSpeEff:
+  - EffName: Skybreaker Leap
+    EffImg: {fileID: 21300000, guid: f9b7db9914a880846b89edad0adc6004, type: 3}
+    EffPrice: 1000
+    IsEffPerCD: 1
+    EffCD: 15
+  InGameMythicEff:
+  - EffName: Apocalypse Barrage
+    EffImg: {fileID: 21300000, guid: 56479a96a2edcce4ca2fae88ea2ac210, type: 3}
+    EffPrice: 1000
+    IsEffPerCD: 0
+    EffCD: 0

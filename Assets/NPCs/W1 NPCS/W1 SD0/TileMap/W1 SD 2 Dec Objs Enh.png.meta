@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 336f9d71e2151514b94d63fda9079269
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7806079245216252358
+    second: W1 SD 2 Dec Objs Enh_0
+  - first:
+      213: -3274845050611708958
+    second: W1 SD 2 Dec Objs Enh_1
+  - first:
+      213: 3119663398862957992
+    second: W1 SD 2 Dec Objs Enh_2
+  - first:
+      213: 561740326515408336
+    second: W1 SD 2 Dec Objs Enh_3
+  - first:
+      213: 6993092470970994688
+    second: W1 SD 2 Dec Objs Enh_4
+  - first:
+      213: -321118664735818725
+    second: W1 SD 2 Dec Objs Enh_5
+  - first:
+      213: -9143902245062566997
+    second: W1 SD 2 Dec Objs Enh_6
+  - first:
+      213: 4415856270804452926
+    second: W1 SD 2 Dec Objs Enh_7
+  - first:
+      213: -3569740523599068099
+    second: W1 SD 2 Dec Objs Enh_8
+  - first:
+      213: 8896125046784647501
+    second: W1 SD 2 Dec Objs Enh_9
+  - first:
+      213: -5462688904162406997
+    second: W1 SD 2 Dec Objs Enh_10
+  - first:
+      213: 1835066752398521812
+    second: W1 SD 2 Dec Objs Enh_11
+  - first:
+      213: -7971630344492092021
+    second: W1 SD 2 Dec Objs Enh_12
+  - first:
+      213: 1211900415000612554
+    second: W1 SD 2 Dec Objs Enh_13
+  - first:
+      213: 1963110123254030525
+    second: W1 SD 2 Dec Objs Enh_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 145
+        width: 152
+        height: 223
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c10aa317b3c45c60800000000000000
+      internalID: 7806079245216252358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_1
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 260
+        width: 113
+        height: 77
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ebc7dff6c96d82d0800000000000000
+      internalID: -3274845050611708958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_2
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 259
+        width: 106
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ada30425554b4b20800000000000000
+      internalID: 3119663398862957992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_3
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 258
+        width: 74
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dd76f9c9d3bbc700800000000000000
+      internalID: 561740326515408336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_4
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 251
+        width: 75
+        height: 97
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0005fa52d847c0160800000000000000
+      internalID: 6993092470970994688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_5
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 191
+        width: 18
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1c7ca996482b8bf0800000000000000
+      internalID: -321118664735818725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_6
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 160
+        width: 95
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab1626ca555a1180800000000000000
+      internalID: -9143902245062566997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_7
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 144
+        width: 121
+        height: 99
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e360b70d1e5484d30800000000000000
+      internalID: 4415856270804452926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_8
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 141
+        width: 85
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d348f8638ebb57ec0800000000000000
+      internalID: -3569740523599068099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_9
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 141
+        width: 74
+        height: 98
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d41ed0ba892657b70800000000000000
+      internalID: 8896125046784647501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_10
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 21
+        width: 120
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bad8eec5261a034b0800000000000000
+      internalID: -5462688904162406997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_11
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 17
+        width: 153
+        height: 113
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d5f7db1d77777910800000000000000
+      internalID: 1835066752398521812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_12
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 20
+        width: 126
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b85f2dbef641f5190800000000000000
+      internalID: -7971630344492092021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_13
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 16
+        width: 84
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ace824ba10981d010800000000000000
+      internalID: 1211900415000612554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs Enh_14
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 0
+        width: 63
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db0a78f814e5e3b10800000000000000
+      internalID: 1963110123254030525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      W1 SD 2 Dec Objs Enh_0: 7806079245216252358
+      W1 SD 2 Dec Objs Enh_1: -3274845050611708958
+      W1 SD 2 Dec Objs Enh_10: -5462688904162406997
+      W1 SD 2 Dec Objs Enh_11: 1835066752398521812
+      W1 SD 2 Dec Objs Enh_12: -7971630344492092021
+      W1 SD 2 Dec Objs Enh_13: 1211900415000612554
+      W1 SD 2 Dec Objs Enh_14: 1963110123254030525
+      W1 SD 2 Dec Objs Enh_2: 3119663398862957992
+      W1 SD 2 Dec Objs Enh_3: 561740326515408336
+      W1 SD 2 Dec Objs Enh_4: 6993092470970994688
+      W1 SD 2 Dec Objs Enh_5: -321118664735818725
+      W1 SD 2 Dec Objs Enh_6: -9143902245062566997
+      W1 SD 2 Dec Objs Enh_7: 4415856270804452926
+      W1 SD 2 Dec Objs Enh_8: -3569740523599068099
+      W1 SD 2 Dec Objs Enh_9: 8896125046784647501
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

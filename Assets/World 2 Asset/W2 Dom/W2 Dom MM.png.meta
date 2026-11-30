@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: 959acc40d7e6e144f9cf99422ac96232
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9054757042812192915
+    second: W2 Dom MM_0
+  - first:
+      213: 3660593057264379286
+    second: W2 Dom MM_1
+  - first:
+      213: 9096711497022998800
+    second: W2 Dom MM_2
+  - first:
+      213: -1573230699560437559
+    second: W2 Dom MM_3
+  - first:
+      213: -9112236269038384562
+    second: W2 Dom MM_4
+  - first:
+      213: 7979865855727754404
+    second: W2 Dom MM_5
+  - first:
+      213: -1636366097404857063
+    second: W2 Dom MM_6
+  - first:
+      213: -2722590012057086686
+    second: W2 Dom MM_7
+  - first:
+      213: 7288338754613429050
+    second: W2 Dom MM_8
+  - first:
+      213: -7998897671817885266
+    second: W2 Dom MM_9
+  - first:
+      213: 3147004453702594246
+    second: W2 Dom MM_10
+  - first:
+      213: -4654186081141626423
+    second: W2 Dom MM_11
+  - first:
+      213: 8225969766167929864
+    second: W2 Dom MM_12
+  - first:
+      213: 187075294237359318
+    second: W2 Dom MM_13
+  - first:
+      213: 1090813714434770468
+    second: W2 Dom MM_14
+  - first:
+      213: -8353868055126147086
+    second: W2 Dom MM_15
+  - first:
+      213: -8818531926747196493
+    second: W2 Dom MM_16
+  - first:
+      213: -1822888920728469461
+    second: W2 Dom MM_17
+  - first:
+      213: -5959193586980816825
+    second: W2 Dom MM_18
+  - first:
+      213: 3568039285650450499
+    second: W2 Dom MM_19
+  - first:
+      213: -7612232153405396362
+    second: W2 Dom MM_20
+  - first:
+      213: -1495024927919407495
+    second: W2 Dom MM_21
+  - first:
+      213: -970048331767099533
+    second: W2 Dom MM_22
+  - first:
+      213: 9049801549804892483
+    second: W2 Dom MM_23
+  - first:
+      213: 5433837606823703875
+    second: W2 Dom MM_24
+  - first:
+      213: 5548198751439337791
+    second: W2 Dom MM_25
+  - first:
+      213: 6709727497458432524
+    second: W2 Dom MM_26
+  - first:
+      213: -6052358673298148972
+    second: W2 Dom MM_27
+  - first:
+      213: 1914011224130883317
+    second: W2 Dom MM_28
+  - first:
+      213: 7961126431639019544
+    second: W2 Dom MM_29
+  - first:
+      213: 373580326109638490
+    second: W2 Dom MM_30
+  - first:
+      213: 709944087664336106
+    second: W2 Dom MM_31
+  - first:
+      213: 3080478399516847564
+    second: W2 Dom MM_32
+  - first:
+      213: 6273662262841064075
+    second: W2 Dom MM_33
+  - first:
+      213: -4659894746277132804
+    second: W2 Dom MM_34
+  - first:
+      213: -5663926917543933405
+    second: W2 Dom MM_35
+  - first:
+      213: -2220252139404868693
+    second: W2 Dom MM_36
+  - first:
+      213: -2218984509080232438
+    second: W2 Dom MM_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 10
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: W2 Dom MM_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 160
+        width: 63
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6776b7917a075280800000000000000
+      internalID: -9054757042812192915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_1
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 161
+        width: 33
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 695218dadf90dc230800000000000000
+      internalID: 3660593057264379286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 160
+        width: 38
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 019844cf8e20e3e70800000000000000
+      internalID: 9096711497022998800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_3
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 158
+        width: 28
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c8f5fa9303ca2ae0800000000000000
+      internalID: -1573230699560437559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_4
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 159
+        width: 23
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4a498a5465da8180800000000000000
+      internalID: -9112236269038384562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_5
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 159
+        width: 29
+        height: 45
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4acdbe577bd2ebe60800000000000000
+      internalID: 7979865855727754404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_6
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 158
+        width: 24
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 915f0b944b57a49e0800000000000000
+      internalID: -1636366097404857063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_7
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 158
+        width: 29
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2259f461fca673ad0800000000000000
+      internalID: -2722590012057086686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_8
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 158
+        width: 23
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3342776b71652560800000000000000
+      internalID: 7288338754613429050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_9
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 159
+        width: 29
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea9889c82f43ef090800000000000000
+      internalID: -7998897671817885266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_10
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 158
+        width: 32
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cee38980e76cab20800000000000000
+      internalID: 3147004453702594246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_11
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 138
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c96cfa0b62096fb0800000000000000
+      internalID: -4654186081141626423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_12
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 133
+        width: 15
+        height: 25
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 804ea855be3882270800000000000000
+      internalID: 8225969766167929864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_13
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 92
+        width: 77
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dcf44b2dff989200800000000000000
+      internalID: 187075294237359318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_14
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 116
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 426420d3b49532f00800000000000000
+      internalID: 1090813714434770468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_15
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 116
+        width: 42
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fff8b9b349111c80800000000000000
+      internalID: -8353868055126147086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_16
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 115
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b3dac96fe74e9580800000000000000
+      internalID: -8818531926747196493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_17
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 116
+        width: 29
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b200cf64f2cc3b6e0800000000000000
+      internalID: -1822888920728469461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_18
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 116
+        width: 53
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 748f83c7101bc4da0800000000000000
+      internalID: -5959193586980816825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_19
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 116
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34865d573d8348130800000000000000
+      internalID: 3568039285650450499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_20
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 94
+        width: 92
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67ae674103beb5690800000000000000
+      internalID: -7612232153405396362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_21
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 82
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97e7201cfba904be0800000000000000
+      internalID: -1495024927919407495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_22
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 80
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37fcf0a8e22b982f0800000000000000
+      internalID: -970048331767099533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_23
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 80
+        width: 29
+        height: 25
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34176e7cf8a579d70800000000000000
+      internalID: 9049801549804892483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_24
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 80
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 345b2e1838ed86b40800000000000000
+      internalID: 5433837606823703875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_25
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 80
+        width: 21
+        height: 29
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f39beca6e592ffc40800000000000000
+      internalID: 5548198751439337791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_26
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 80
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0a3ea9fb9dbd1d50800000000000000
+      internalID: 6709727497458432524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_27
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 41
+        width: 46
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4913fc87ad3b10ca0800000000000000
+      internalID: -6052358673298148972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_28
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 63
+        width: 15
+        height: 29
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fe8e66411fef8a10800000000000000
+      internalID: 1914011224130883317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_29
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 63
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81021d94f4a9b7e60800000000000000
+      internalID: 7961126431639019544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_30
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 41
+        width: 32
+        height: 42
+      alignment: 9
+      pivot: {x: 0.5, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5fe6d8c3593f2500800000000000000
+      internalID: 373580326109638490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_31
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 42
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aec1f93e26a3ad900800000000000000
+      internalID: 709944087664336106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_32
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 43
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccd277588ce00ca20800000000000000
+      internalID: 3080478399516847564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_33
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 43
+        width: 26
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8a3a69b696801750800000000000000
+      internalID: 6273662262841064075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_34
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 45
+        width: 53
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf5417dda6ab45fb0800000000000000
+      internalID: -4659894746277132804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_35
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 43
+        width: 39
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32a450e2a70b561b0800000000000000
+      internalID: -5663926917543933405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_36
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 3
+        width: 43
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba3c8fe41741031e0800000000000000
+      internalID: -2220252139404868693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Dom MM_37
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 19
+        width: 40
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0e9d2e78559431e0800000000000000
+      internalID: -2218984509080232438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      W2 Dom MM_0: -9054757042812192915
+      W2 Dom MM_1: 3660593057264379286
+      W2 Dom MM_10: 3147004453702594246
+      W2 Dom MM_11: -4654186081141626423
+      W2 Dom MM_12: 8225969766167929864
+      W2 Dom MM_13: 187075294237359318
+      W2 Dom MM_14: 1090813714434770468
+      W2 Dom MM_15: -8353868055126147086
+      W2 Dom MM_16: -8818531926747196493
+      W2 Dom MM_17: -1822888920728469461
+      W2 Dom MM_18: -5959193586980816825
+      W2 Dom MM_19: 3568039285650450499
+      W2 Dom MM_2: 9096711497022998800
+      W2 Dom MM_20: -7612232153405396362
+      W2 Dom MM_21: -1495024927919407495
+      W2 Dom MM_22: -970048331767099533
+      W2 Dom MM_23: 9049801549804892483
+      W2 Dom MM_24: 5433837606823703875
+      W2 Dom MM_25: 5548198751439337791
+      W2 Dom MM_26: 6709727497458432524
+      W2 Dom MM_27: -6052358673298148972
+      W2 Dom MM_28: 1914011224130883317
+      W2 Dom MM_29: 7961126431639019544
+      W2 Dom MM_3: -1573230699560437559
+      W2 Dom MM_30: 373580326109638490
+      W2 Dom MM_31: 709944087664336106
+      W2 Dom MM_32: 3080478399516847564
+      W2 Dom MM_33: 6273662262841064075
+      W2 Dom MM_34: -4659894746277132804
+      W2 Dom MM_35: -5663926917543933405
+      W2 Dom MM_36: -2220252139404868693
+      W2 Dom MM_37: -2218984509080232438
+      W2 Dom MM_4: -9112236269038384562
+      W2 Dom MM_5: 7979865855727754404
+      W2 Dom MM_6: -1636366097404857063
+      W2 Dom MM_7: -2722590012057086686
+      W2 Dom MM_8: 7288338754613429050
+      W2 Dom MM_9: -7998897671817885266
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

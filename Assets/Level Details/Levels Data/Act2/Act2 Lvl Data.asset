@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2605a40e49443624c946add0dd0639ab, type: 3}
+  m_Name: Act2 Lvl Data
+  m_EditorClassIdentifier: 
+  NormalLvls:
+  - {fileID: 11400000, guid: 81c8bfb60a08bc247b9b226a0d6ff38b, type: 2}
+  - {fileID: 11400000, guid: 28e487e99105eb041acfd5cfce6bdf19, type: 2}
+  - {fileID: 11400000, guid: 286dc9e5836b0c946b24d384266444ad, type: 2}
+  - {fileID: 11400000, guid: d51ddbfa9fec5d54c8a5c875a06b02c9, type: 2}
+  - {fileID: 11400000, guid: e4e8016bda94a8d4db4759c2781a59fd, type: 2}
+  AbyssLvls:
+  - {fileID: 11400000, guid: 111327b9d5e459d4d95373c4e886e84c, type: 2}
+  - {fileID: 11400000, guid: cf56f579d4546e04ebf311a74fa28eea, type: 2}
+  - {fileID: 11400000, guid: 8336df14a25310549bddcba4848c221c, type: 2}
+  - {fileID: 11400000, guid: e860c1eb39597e14e8a734a38273ad75, type: 2}
+  OtherLvlTypeData:
+  - {fileID: 11400000, guid: 7dcf50a77eb035d46a9031fde0d737e2, type: 2}
+  - {fileID: 11400000, guid: c3951597df590a54fba05b4e764ac539, type: 2}
+  - {fileID: 11400000, guid: 6d1f853887f707a438cde504e07d0a1f, type: 2}
+  ActName: The village
+  ActNum: 2
+  ActImg: {fileID: 21300000, guid: 6641a080eabf480428149942acdbf358, type: 3}
+  ActBackGImg: {fileID: 21300000, guid: e20846be04be36d4ea1e60899484b7be, type: 3}

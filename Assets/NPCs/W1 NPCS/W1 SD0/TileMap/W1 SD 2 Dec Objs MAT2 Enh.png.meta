@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 9a0349e650a0c4448ac61db5ae116d87
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8932517670019519697
+    second: W1 SD 2 Dec Objs MAT2 Enh_0
+  - first:
+      213: 5519940320829192702
+    second: W1 SD 2 Dec Objs MAT2 Enh_1
+  - first:
+      213: 4033002048921205313
+    second: W1 SD 2 Dec Objs MAT2 Enh_2
+  - first:
+      213: 1490842653373648267
+    second: W1 SD 2 Dec Objs MAT2 Enh_3
+  - first:
+      213: -6823724142476998233
+    second: W1 SD 2 Dec Objs MAT2 Enh_4
+  - first:
+      213: 8086576388522718200
+    second: W1 SD 2 Dec Objs MAT2 Enh_5
+  - first:
+      213: -2951953969225418575
+    second: W1 SD 2 Dec Objs MAT2 Enh_6
+  - first:
+      213: 6718576846099147327
+    second: W1 SD 2 Dec Objs MAT2 Enh_7
+  - first:
+      213: -1882717117636592535
+    second: W1 SD 2 Dec Objs MAT2 Enh_8
+  - first:
+      213: -6346830723764107691
+    second: W1 SD 2 Dec Objs MAT2 Enh_9
+  - first:
+      213: 7221409421501255571
+    second: W1 SD 2 Dec Objs MAT2 Enh_10
+  - first:
+      213: 8055001346661582123
+    second: W1 SD 2 Dec Objs MAT2 Enh_11
+  - first:
+      213: -941912680757746423
+    second: W1 SD 2 Dec Objs MAT2 Enh_12
+  - first:
+      213: 7481287849434600258
+    second: W1 SD 2 Dec Objs MAT2 Enh_13
+  - first:
+      213: -8156124410564107694
+    second: W1 SD 2 Dec Objs MAT2 Enh_14
+  - first:
+      213: 3808593541340048602
+    second: W1 SD 2 Dec Objs MAT2 Enh_15
+  - first:
+      213: 5432453421255802698
+    second: W1 SD 2 Dec Objs MAT2 Enh_16
+  - first:
+      213: -7140180528366594900
+    second: W1 SD 2 Dec Objs MAT2 Enh_17
+  - first:
+      213: 6112547657331493086
+    second: W1 SD 2 Dec Objs MAT2 Enh_18
+  - first:
+      213: -1436869471924976245
+    second: W1 SD 2 Dec Objs MAT2 Enh_19
+  - first:
+      213: 312978369602372865
+    second: W1 SD 2 Dec Objs MAT2 Enh_20
+  - first:
+      213: 6305078460956456429
+    second: W1 SD 2 Dec Objs MAT2 Enh_21
+  - first:
+      213: -56228543519894175
+    second: W1 SD 2 Dec Objs MAT2 Enh_22
+  - first:
+      213: -7837212813470412702
+    second: W1 SD 2 Dec Objs MAT2 Enh_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 10
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_0
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 267
+        width: 71
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d4d96f8e7da6fb70800000000000000
+      internalID: 8932517670019519697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_1
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 266
+        width: 66
+        height: 93
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef93164d974ca9c40800000000000000
+      internalID: 5519940320829192702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_2
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 279
+        width: 43
+        height: 78
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14afe58eef918f730800000000000000
+      internalID: 4033002048921205313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_3
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 279
+        width: 97
+        height: 89
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8d46529e7980b410800000000000000
+      internalID: 1490842653373648267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_4
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 276
+        width: 78
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a9c66acb034d41a0800000000000000
+      internalID: -6823724142476998233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_5
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 280
+        width: 72
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f335fe716a493070800000000000000
+      internalID: 8086576388522718200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_6
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 182
+        width: 38
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b8b30f418d8807d0800000000000000
+      internalID: -2951953969225418575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_7
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 175
+        width: 66
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3a67e38b0e2d3d50800000000000000
+      internalID: 6718576846099147327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_8
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 176
+        width: 45
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96c39bea1ce3fd5e0800000000000000
+      internalID: -1882717117636592535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_9
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 165
+        width: 43
+        height: 106
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 556418c65178be7a0800000000000000
+      internalID: -6346830723764107691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_10
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 205
+        width: 56
+        height: 66
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39fcd32bb99973460800000000000000
+      internalID: 7221409421501255571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_11
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 189
+        width: 49
+        height: 82
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b258e0d2c0d19cf60800000000000000
+      internalID: 8055001346661582123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_12
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 171
+        width: 59
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 905aff54867ade2f0800000000000000
+      internalID: -941912680757746423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_13
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 95
+        width: 68
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 243def759afd2d760800000000000000
+      internalID: 7481287849434600258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_14
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 92
+        width: 56
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2522f64cf00afce80800000000000000
+      internalID: -8156124410564107694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_15
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 86
+        width: 82
+        height: 110
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adcab65a5a7dad430800000000000000
+      internalID: 3808593541340048602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_16
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 85
+        width: 85
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4fbec0ba93f36b40800000000000000
+      internalID: 5432453421255802698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_17
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 87
+        width: 80
+        height: 81
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca45c86c3abf8ec90800000000000000
+      internalID: -7140180528366594900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_18
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 12
+        width: 68
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed8c3eb65b124d450800000000000000
+      internalID: 6112547657331493086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_19
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 4
+        width: 79
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b850f4104d63f0ce0800000000000000
+      internalID: -1436869471924976245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_20
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 8
+        width: 36
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 105c78e3b2ce75400800000000000000
+      internalID: 312978369602372865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_21
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 3
+        width: 82
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de5b64a5473208750800000000000000
+      internalID: 6305078460956456429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_22
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 4
+        width: 97
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1655245007c383ff0800000000000000
+      internalID: -56228543519894175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 SD 2 Dec Objs MAT2 Enh_23
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 14
+        width: 56
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 260d4ff2870ac3390800000000000000
+      internalID: -7837212813470412702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      W1 SD 2 Dec Objs MAT2 Enh_0: 8932517670019519697
+      W1 SD 2 Dec Objs MAT2 Enh_1: 5519940320829192702
+      W1 SD 2 Dec Objs MAT2 Enh_10: 7221409421501255571
+      W1 SD 2 Dec Objs MAT2 Enh_11: 8055001346661582123
+      W1 SD 2 Dec Objs MAT2 Enh_12: -941912680757746423
+      W1 SD 2 Dec Objs MAT2 Enh_13: 7481287849434600258
+      W1 SD 2 Dec Objs MAT2 Enh_14: -8156124410564107694
+      W1 SD 2 Dec Objs MAT2 Enh_15: 3808593541340048602
+      W1 SD 2 Dec Objs MAT2 Enh_16: 5432453421255802698
+      W1 SD 2 Dec Objs MAT2 Enh_17: -7140180528366594900
+      W1 SD 2 Dec Objs MAT2 Enh_18: 6112547657331493086
+      W1 SD 2 Dec Objs MAT2 Enh_19: -1436869471924976245
+      W1 SD 2 Dec Objs MAT2 Enh_2: 4033002048921205313
+      W1 SD 2 Dec Objs MAT2 Enh_20: 312978369602372865
+      W1 SD 2 Dec Objs MAT2 Enh_21: 6305078460956456429
+      W1 SD 2 Dec Objs MAT2 Enh_22: -56228543519894175
+      W1 SD 2 Dec Objs MAT2 Enh_23: -7837212813470412702
+      W1 SD 2 Dec Objs MAT2 Enh_3: 1490842653373648267
+      W1 SD 2 Dec Objs MAT2 Enh_4: -6823724142476998233
+      W1 SD 2 Dec Objs MAT2 Enh_5: 8086576388522718200
+      W1 SD 2 Dec Objs MAT2 Enh_6: -2951953969225418575
+      W1 SD 2 Dec Objs MAT2 Enh_7: 6718576846099147327
+      W1 SD 2 Dec Objs MAT2 Enh_8: -1882717117636592535
+      W1 SD 2 Dec Objs MAT2 Enh_9: -6346830723764107691
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

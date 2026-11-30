@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56b55107516de494fa505443668398a8, type: 3}
+  m_Name: Logan ObjData
+  m_EditorClassIdentifier: 
+  ObjNameKey: Logan
+  ObjData: {fileID: 496745379997727881, guid: 324a85ef71fbb2647aa6a80fafa42822, type: 3}
+  ObjImg: {fileID: 21300000, guid: 65f2d99e6ba48c2428fcc16a3309e38a, type: 3}
+  ObjAvatar: {fileID: 21300000, guid: 3b10ebb8c90cf3e44bfb42e1c74ce282, type: 3}
+  DemoImgs: []
+  InGameDamVal: 264
+  InGameSpeAttDamVal: 1650
+  InGameAttAddSpeAttVal: 8.37
+  InGameSpeAttAddSpeAttVal: 50
+  AddProjSpeed: 0
+  AddAttSpeed: 0
+  ReduceAttSpeed: 0
+  AddProjectCount: 0
+  AddAttXProjeDur: 0
+  AddRechargeTime: 0
+  AddAttXProjRangeEff: 0
+  AddSpeAttVal: 0

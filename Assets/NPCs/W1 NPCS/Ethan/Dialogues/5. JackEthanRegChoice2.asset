@@ -1,0 +1,233 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fed85ab9aa417774cbfdab6d1901c375, type: 3}
+  m_Name: 5. JackEthanRegChoice2
+  m_EditorClassIdentifier: 
+  DialogueTextKey: RegChoice2
+  TextsHolder: {fileID: 4900000, guid: 92c4a67c650bf1240a58828544a091bf, type: 3}
+  showPlayertype: 1
+  IsStopGame: 1
+  IsClickForNextDia: 1
+  IsMovCamDia: 1
+  CantMovDia: 1
+  IsMainDiaType: 1
+  ShowDiaHist: 1
+  DiaChoiceType: 1
+  RepChoiDiaData: {fileID: 11400000, guid: 35edf3046ef5f314887d3e123f0c21b3, type: 2}
+  ChoiceType: 1
+  Dialogues:
+  - dialogueType: 0
+    characterType: 0
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: b0aa31a4ce128e544aa97d7d04ab3202, type: 2}
+    LookAtNPCType: 1
+    LookAtNPCData: {fileID: 11400000, guid: ba93d838407e06c47a3e4844f09688b2, type: 2}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: ba93d838407e06c47a3e4844f09688b2, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 1
+    AnimTriggerName: Anim7
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 0
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: b0aa31a4ce128e544aa97d7d04ab3202, type: 2}
+    LookAtNPCType: 1
+    LookAtNPCData: {fileID: 11400000, guid: ba93d838407e06c47a3e4844f09688b2, type: 2}
+    CamVal: 12
+    IsAnimDailogue: 1
+    AnimTriggerName: Anim14
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: ba93d838407e06c47a3e4844f09688b2, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 0
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: b0aa31a4ce128e544aa97d7d04ab3202, type: 2}
+    LookAtNPCType: 1
+    LookAtNPCData: {fileID: 11400000, guid: ba93d838407e06c47a3e4844f09688b2, type: 2}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: ba93d838407e06c47a3e4844f09688b2, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 1
+    AnimTriggerName: Anim4
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 0
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: b0aa31a4ce128e544aa97d7d04ab3202, type: 2}
+    LookAtNPCType: 1
+    LookAtNPCData: {fileID: 11400000, guid: ba93d838407e06c47a3e4844f09688b2, type: 2}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: ba93d838407e06c47a3e4844f09688b2, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 0
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: b0aa31a4ce128e544aa97d7d04ab3202, type: 2}
+    LookAtNPCType: 1
+    LookAtNPCData: {fileID: 11400000, guid: ba93d838407e06c47a3e4844f09688b2, type: 2}
+    CamVal: 12
+    IsAnimDailogue: 1
+    AnimTriggerName: Anim3
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: ba93d838407e06c47a3e4844f09688b2, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  IsFinDiaSpeech: 0
+  FinDiaSpeech:
+    dialogueType: 0
+    diaRateType: 0
+    Dialogue: []
+    cutScnMan: []
+    CharaInfo: []
+    DialogueInAction: []
+    FinishDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    FinDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsSetMcToPos: 0
+    MCPos: {fileID: 0}

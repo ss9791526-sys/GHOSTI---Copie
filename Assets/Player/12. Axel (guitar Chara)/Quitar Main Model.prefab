@@ -1,0 +1,6739 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &510184156614436290
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6736634621540329392}
+  - component: {fileID: 6736227705718897200}
+  m_Layer: 0
+  m_Name: Mid Det
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6736634621540329392
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 510184156614436290}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.5, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &6736227705718897200
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 510184156614436290}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.5, y: 2.6}
+  m_EdgeRadius: 0
+--- !u!1 &1036859197943116183
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1982076821620193312}
+  m_Layer: 0
+  m_Name: Attack Point (4)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1982076821620193312
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1036859197943116183}
+  m_LocalRotation: {x: -0, y: -0, z: -0.18789558, w: 0.98218906}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 4105016286625654870}
+  m_Father: {fileID: 6084888736170585578}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -21.66}
+--- !u!1 &2403050487205752597
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5273349365148317220}
+  m_Layer: 10
+  m_Name: ------InGame Effects Data
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5273349365148317220
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2403050487205752597}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 9
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2507024217709702090
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1440653822730296303}
+  m_Layer: 0
+  m_Name: Attack Point (7)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1440653822730296303
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2507024217709702090}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 1823992942781547916}
+  m_Father: {fileID: 6084888736170585578}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2554014985530654087
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1823992942781547916}
+  - component: {fileID: 5582000157690780605}
+  m_Layer: 0
+  m_Name: Line
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &1823992942781547916
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2554014985530654087}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 1440653822730296303}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!120 &5582000157690780605
+LineRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2554014985530654087}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Positions:
+  - {x: 0, y: 0, z: 0}
+  - {x: 28, y: 0, z: 1}
+  m_Parameters:
+    serializedVersion: 3
+    widthMultiplier: 11
+    widthCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0.061985016
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    colorGradient:
+      serializedVersion: 2
+      key0: {r: 0.3, g: 0.3, b: 0.3, a: 0}
+      key1: {r: 1, g: 1, b: 1, a: 1}
+      key2: {r: 0, g: 0, b: 0, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 65535
+      ctime2: 0
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_NumColorKeys: 2
+      m_NumAlphaKeys: 2
+    numCornerVertices: 0
+    numCapVertices: 0
+    alignment: 0
+    textureMode: 0
+    shadowBias: 0.5
+    generateLightingData: 0
+  m_UseWorldSpace: 0
+  m_Loop: 0
+--- !u!1 &2625971655880187798
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8507196430003661059}
+  m_Layer: 0
+  m_Name: Ground Check
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8507196430003661059
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2625971655880187798}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -2.3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2886683252858921176
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5174350835402450758}
+  - component: {fileID: 3155801522318631426}
+  m_Layer: 0
+  m_Name: Mythic Eff Data
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5174350835402450758
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2886683252858921176}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 12
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3155801522318631426
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2886683252858921176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b57d153c884a914bb9c52fc4065cb54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ObjData: {fileID: 0}
+  targetType: 0
+  NorAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 1
+      AttackRange: 28
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 128
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 64
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: Aiming
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 6084888736170585579}
+        aimType: 3
+        AttRange: 28
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 64
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData:
+      - DemoObj: {fileID: 9011863390511566276}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 5845722514737573482}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+      - DemoObj: {fileID: 2554014985530654087}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 5582000157690780605}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+      - DemoObj: {fileID: 3822405091145634898}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 6028961776367771945}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+    IsDestAttObjects: 0
+    AttackAnimTag: Attack
+    AttWithNoDur: 0
+    AttDur: 0.3
+    AttSys: 1
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 6084888736170585578}
+    IsDeathAtt: 0
+    attackDet:
+    - AttDelay: 0.1
+      AttDur: 0
+      attackMovSys: 0
+      DemoData:
+        demoClass:
+          WeaponFirePoint: {fileID: 0}
+          aimType: 0
+          AttRange: 0
+          LineDetTargets:
+            serializedVersion: 2
+            m_Bits: 0
+          faceTargType: 0
+          buildType: 0
+          BuildSize: {x: 0, y: 0}
+        DemoData: []
+      slowMotData:
+        IsSlowMotionAtt: 0
+        ObstLayers:
+          serializedVersion: 2
+          m_Bits: 0
+        slowMotType: 0
+        CirCol: {fileID: 0}
+        SlowBoxCol: {fileID: 0}
+      AttSFX: {fileID: 8300000, guid: 273d4eae349ffe6448ddeee5a56ebe6b, type: 3}
+      AttDatas:
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 2793514909550012425}
+        AttackEff: {fileID: 6616723246732364968, guid: f8a894843a4dcf94a97d8a422e169fb8, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelMythicEff
+        bulletPrefab: {fileID: 9119824969710358076, guid: 01fea24d336691d4dac1e8c8010332d8, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 1440653822730296303}
+        AttackEff: {fileID: 6616723246732364968, guid: f8a894843a4dcf94a97d8a422e169fb8, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelMythicEff
+        bulletPrefab: {fileID: 9119824969710358076, guid: 01fea24d336691d4dac1e8c8010332d8, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 1982076821620193312}
+        AttackEff: {fileID: 6616723246732364968, guid: f8a894843a4dcf94a97d8a422e169fb8, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelMythicEff
+        bulletPrefab: {fileID: 9119824969710358076, guid: 01fea24d336691d4dac1e8c8010332d8, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 1
+    PartsToAnim:
+    - animType: 2
+      PartToanim: {fileID: 8201392078469921957}
+      AnimMaxVal: 35
+      AnimDownMaxVal: 35
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  AttDetail:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  CallAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  EneXNPCAttData:
+    attRangeData: []
+  DemoAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  JoyStickPoint: {fileID: 0}
+  LanchForce: 0
+  NumOfPoints: 0
+  SpaceBetweenPoints: 0
+  BigRangeHitObjs: []
+  BoxCol: {fileID: 0}
+  Dashing: 0
+  dashPos: {fileID: 0}
+  ObjectTag: {fileID: 0}
+  HitMC: {fileID: 0}
+  EffHoldObj: {fileID: 0}
+  StartAttack: 0
+  MultTarEffData: []
+  DemoScale: 0
+  DemoVec: {x: 0, y: 0}
+  AimRateCount: 0
+  IsDemoAim: 0
+  IsDemoGrad: 0
+  DemoGradient:
+    serializedVersion: 2
+    key0: {r: 1, g: 1, b: 1, a: 1}
+    key1: {r: 1, g: 1, b: 1, a: 1}
+    key2: {r: 0, g: 0, b: 0, a: 0}
+    key3: {r: 0, g: 0, b: 0, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 65535
+    ctime2: 0
+    ctime3: 0
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 0
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_NumColorKeys: 2
+    m_NumAlphaKeys: 2
+  ZoneAttData:
+    ObjData: {fileID: 0}
+    NpcContr: {fileID: 0}
+    Hp: {fileID: 0}
+    Mov: {fileID: 0}
+    PlaAtt: {fileID: 0}
+    StarChallSys: {fileID: 0}
+    JoyData: {fileID: 0}
+    EneHp: {fileID: 0}
+    EneDet: {fileID: 0}
+    EneAtt: {fileID: 0}
+    EneFoll: {fileID: 0}
+    EffData: {fileID: 0}
+    BoxCol: {fileID: 0}
+    CirCol: {fileID: 0}
+    rb: {fileID: 0}
+    GrassDet: {fileID: 0}
+    AudSrc: {fileID: 0}
+    TextData: {fileID: 0}
+    PointerData: {fileID: 0}
+    InGameEffsys: {fileID: 0}
+    GadgData: {fileID: 0}
+    Proj: {fileID: 0}
+    ZoneAttData: {fileID: 0}
+    ObjSprite: {fileID: 0}
+    MissData: {fileID: 0}
+    VFXData: {fileID: 0}
+    Anim: {fileID: 0}
+  DashTiming: 0
+  DashSpeed: 0
+  Facetrget: {fileID: 0}
+  Target: {fileID: 0}
+  NewTarget: {fileID: 0}
+  JoyRot: 0
+  IsOn: 0
+  IsReset: 0
+  TargetRot: 0
+  TarRot: 0
+  Attacking: 0
+  CanAim: 0
+  MovRightLeft: 0
+  IsObstFlip: 0
+  IsCantAtt: 0
+  StartMovApart: 0
+  MovApartRate: 0
+  IsUpDown: 0
+--- !u!1 &3753019199248290302
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1328199409898459367}
+  m_Layer: 10
+  m_Name: Face Pos
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1328199409898459367
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3753019199248290302}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 2, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 7
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3822405091145634898
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4105016286625654870}
+  - component: {fileID: 6028961776367771945}
+  m_Layer: 0
+  m_Name: Line
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &4105016286625654870
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3822405091145634898}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 1982076821620193312}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!120 &6028961776367771945
+LineRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3822405091145634898}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Positions:
+  - {x: 0, y: 0, z: 0}
+  - {x: 28, y: 0, z: 1}
+  m_Parameters:
+    serializedVersion: 3
+    widthMultiplier: 11
+    widthCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0.061985016
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    colorGradient:
+      serializedVersion: 2
+      key0: {r: 0.3, g: 0.3, b: 0.3, a: 0}
+      key1: {r: 1, g: 1, b: 1, a: 1}
+      key2: {r: 0, g: 0, b: 0, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 65535
+      ctime2: 0
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_NumColorKeys: 2
+      m_NumAlphaKeys: 2
+    numCornerVertices: 0
+    numCapVertices: 0
+    alignment: 0
+    textureMode: 0
+    shadowBias: 0.5
+    generateLightingData: 0
+  m_UseWorldSpace: 0
+  m_Loop: 0
+--- !u!1 &5088869030689792186
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9032052417946521774}
+  - component: {fileID: 4616708981089740115}
+  m_Layer: 0
+  m_Name: NorAtt (Mythic Vers)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9032052417946521774
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5088869030689792186}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 11
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4616708981089740115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5088869030689792186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b57d153c884a914bb9c52fc4065cb54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ObjData: {fileID: 0}
+  targetType: 0
+  NorAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 1
+      AttackRange: 28
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 128
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 64
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: Aiming
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 6084888736170585579}
+        aimType: 3
+        AttRange: 28
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 64
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData:
+      - DemoObj: {fileID: 9011863390511566276}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 5845722514737573482}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+      - DemoObj: {fileID: 2554014985530654087}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 5582000157690780605}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+      - DemoObj: {fileID: 3822405091145634898}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 6028961776367771945}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+    IsDestAttObjects: 0
+    AttackAnimTag: Attack
+    AttWithNoDur: 0
+    AttDur: 0.3
+    AttSys: 1
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 9032052417946521774}
+    IsDeathAtt: 0
+    attackDet:
+    - AttDelay: 0.1
+      AttDur: 0
+      attackMovSys: 0
+      DemoData:
+        demoClass:
+          WeaponFirePoint: {fileID: 0}
+          aimType: 0
+          AttRange: 0
+          LineDetTargets:
+            serializedVersion: 2
+            m_Bits: 0
+          faceTargType: 0
+          buildType: 0
+          BuildSize: {x: 0, y: 0}
+        DemoData: []
+      slowMotData:
+        IsSlowMotionAtt: 0
+        ObstLayers:
+          serializedVersion: 2
+          m_Bits: 0
+        slowMotType: 0
+        CirCol: {fileID: 0}
+        SlowBoxCol: {fileID: 0}
+      AttSFX: {fileID: 8300000, guid: 273d4eae349ffe6448ddeee5a56ebe6b, type: 3}
+      AttDatas:
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 2793514909550012425}
+        AttackEff: {fileID: 6616723246732364968, guid: f8a894843a4dcf94a97d8a422e169fb8, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelAttMythEff
+        bulletPrefab: {fileID: 9119824969710358076, guid: 01fea24d336691d4dac1e8c8010332d8, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 1440653822730296303}
+        AttackEff: {fileID: 6616723246732364968, guid: f8a894843a4dcf94a97d8a422e169fb8, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelAttMythEff
+        bulletPrefab: {fileID: 9119824969710358076, guid: 01fea24d336691d4dac1e8c8010332d8, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 1982076821620193312}
+        AttackEff: {fileID: 6616723246732364968, guid: f8a894843a4dcf94a97d8a422e169fb8, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelAttMythEff
+        bulletPrefab: {fileID: 9119824969710358076, guid: 01fea24d336691d4dac1e8c8010332d8, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 1
+    PartsToAnim:
+    - animType: 2
+      PartToanim: {fileID: 8201392078469921957}
+      AnimMaxVal: 35
+      AnimDownMaxVal: 35
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  AttDetail:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  CallAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  EneXNPCAttData:
+    attRangeData: []
+  DemoAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  JoyStickPoint: {fileID: 0}
+  LanchForce: 0
+  NumOfPoints: 0
+  SpaceBetweenPoints: 0
+  BigRangeHitObjs: []
+  BoxCol: {fileID: 0}
+  Dashing: 0
+  dashPos: {fileID: 0}
+  ObjectTag: {fileID: 0}
+  HitMC: {fileID: 0}
+  EffHoldObj: {fileID: 0}
+  StartAttack: 0
+  MultTarEffData: []
+  DemoScale: 0
+  DemoVec: {x: 0, y: 0}
+  AimRateCount: 0
+  IsDemoAim: 0
+  IsDemoGrad: 0
+  DemoGradient:
+    serializedVersion: 2
+    key0: {r: 1, g: 1, b: 1, a: 1}
+    key1: {r: 1, g: 1, b: 1, a: 1}
+    key2: {r: 0, g: 0, b: 0, a: 0}
+    key3: {r: 0, g: 0, b: 0, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 65535
+    ctime2: 0
+    ctime3: 0
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 0
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_NumColorKeys: 2
+    m_NumAlphaKeys: 2
+  ZoneAttData:
+    ObjData: {fileID: 0}
+    NpcContr: {fileID: 0}
+    Hp: {fileID: 0}
+    Mov: {fileID: 0}
+    PlaAtt: {fileID: 0}
+    StarChallSys: {fileID: 0}
+    JoyData: {fileID: 0}
+    EneHp: {fileID: 0}
+    EneDet: {fileID: 0}
+    EneAtt: {fileID: 0}
+    EneFoll: {fileID: 0}
+    EffData: {fileID: 0}
+    BoxCol: {fileID: 0}
+    CirCol: {fileID: 0}
+    rb: {fileID: 0}
+    GrassDet: {fileID: 0}
+    AudSrc: {fileID: 0}
+    TextData: {fileID: 0}
+    PointerData: {fileID: 0}
+    InGameEffsys: {fileID: 0}
+    GadgData: {fileID: 0}
+    Proj: {fileID: 0}
+    ZoneAttData: {fileID: 0}
+    ObjSprite: {fileID: 0}
+    MissData: {fileID: 0}
+    VFXData: {fileID: 0}
+    Anim: {fileID: 0}
+  DashTiming: 0
+  DashSpeed: 0
+  Facetrget: {fileID: 0}
+  Target: {fileID: 0}
+  NewTarget: {fileID: 0}
+  JoyRot: 0
+  IsOn: 0
+  IsReset: 0
+  TargetRot: 0
+  TarRot: 0
+  Attacking: 0
+  CanAim: 0
+  MovRightLeft: 0
+  IsObstFlip: 0
+  IsCantAtt: 0
+  StartMovApart: 0
+  MovApartRate: 0
+  IsUpDown: 0
+--- !u!1 &5318311423535025848
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3947001145606143073}
+  - component: {fileID: 80428295473177422}
+  m_Layer: 0
+  m_Name: Is Talk NPC Icon (6)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &3947001145606143073
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5318311423535025848}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 2, y: 3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 8
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &80428295473177422
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5318311423535025848}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -547874223
+  m_SortingLayer: 6
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: d4242a9ce5369e148bc0169907eeb4a2, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!1 &6084888736167869353
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6084888736167869352}
+  m_Layer: 0
+  m_Name: Back Wea
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6084888736167869352
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6084888736167869353}
+  m_LocalRotation: {x: -0, y: -0, z: -0.94801253, w: 0.31823292}
+  m_LocalPosition: {x: 2.468305, y: 1.8612772, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078469921954}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -142.888}
+--- !u!1 &6084888736170585579
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6084888736170585578}
+  - component: {fileID: 7564828529240945524}
+  m_Layer: 0
+  m_Name: Attack Point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6084888736170585578
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6084888736170585579}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 2793514909550012425}
+  - {fileID: 1440653822730296303}
+  - {fileID: 1982076821620193312}
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 5
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7564828529240945524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6084888736170585579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b57d153c884a914bb9c52fc4065cb54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ObjData: {fileID: 0}
+  targetType: 0
+  NorAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 1
+      AttackRange: 28
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 128
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 64
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: Aiming
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 6084888736170585579}
+        aimType: 3
+        AttRange: 28
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 64
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData:
+      - DemoObj: {fileID: 9011863390511566276}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 5845722514737573482}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+      - DemoObj: {fileID: 2554014985530654087}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 5582000157690780605}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+      - DemoObj: {fileID: 3822405091145634898}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 6028961776367771945}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+    IsDestAttObjects: 0
+    AttackAnimTag: Attack
+    AttWithNoDur: 0
+    AttDur: 0.3
+    AttSys: 1
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 6084888736170585578}
+    IsDeathAtt: 0
+    attackDet:
+    - AttDelay: 0.1
+      AttDur: 0
+      attackMovSys: 0
+      DemoData:
+        demoClass:
+          WeaponFirePoint: {fileID: 0}
+          aimType: 0
+          AttRange: 0
+          LineDetTargets:
+            serializedVersion: 2
+            m_Bits: 0
+          faceTargType: 0
+          buildType: 0
+          BuildSize: {x: 0, y: 0}
+        DemoData: []
+      slowMotData:
+        IsSlowMotionAtt: 0
+        ObstLayers:
+          serializedVersion: 2
+          m_Bits: 0
+        slowMotType: 0
+        CirCol: {fileID: 0}
+        SlowBoxCol: {fileID: 0}
+      AttSFX: {fileID: 8300000, guid: 273d4eae349ffe6448ddeee5a56ebe6b, type: 3}
+      AttDatas:
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 2793514909550012425}
+        AttackEff: {fileID: 6616723246732364968, guid: f8a894843a4dcf94a97d8a422e169fb8, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelAtt
+        bulletPrefab: {fileID: 9119824969710358076, guid: adf729a566713da498a8c5244777ebb3, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 1440653822730296303}
+        AttackEff: {fileID: 6616723246732364968, guid: f8a894843a4dcf94a97d8a422e169fb8, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelAtt
+        bulletPrefab: {fileID: 9119824969710358076, guid: adf729a566713da498a8c5244777ebb3, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 1982076821620193312}
+        AttackEff: {fileID: 6616723246732364968, guid: f8a894843a4dcf94a97d8a422e169fb8, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelAtt
+        bulletPrefab: {fileID: 9119824969710358076, guid: adf729a566713da498a8c5244777ebb3, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 1
+    PartsToAnim:
+    - animType: 2
+      PartToanim: {fileID: 8201392078469921957}
+      AnimMaxVal: 45
+      AnimDownMaxVal: 45
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  AttDetail:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  CallAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  EneXNPCAttData:
+    attRangeData: []
+  DemoAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  JoyStickPoint: {fileID: 0}
+  LanchForce: 0
+  NumOfPoints: 0
+  SpaceBetweenPoints: 0
+  BigRangeHitObjs: []
+  BoxCol: {fileID: 0}
+  Dashing: 0
+  dashPos: {fileID: 0}
+  ObjectTag: {fileID: 0}
+  HitMC: {fileID: 0}
+  EffHoldObj: {fileID: 0}
+  StartAttack: 0
+  MultTarEffData: []
+  DemoScale: 0
+  DemoVec: {x: 0, y: 0}
+  AimRateCount: 0
+  IsDemoAim: 0
+  IsDemoGrad: 0
+  DemoGradient:
+    serializedVersion: 2
+    key0: {r: 1, g: 1, b: 1, a: 1}
+    key1: {r: 1, g: 1, b: 1, a: 1}
+    key2: {r: 0, g: 0, b: 0, a: 0}
+    key3: {r: 0, g: 0, b: 0, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 65535
+    ctime2: 0
+    ctime3: 0
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 0
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_NumColorKeys: 2
+    m_NumAlphaKeys: 2
+  ZoneAttData:
+    ObjData: {fileID: 0}
+    NpcContr: {fileID: 0}
+    Hp: {fileID: 0}
+    Mov: {fileID: 0}
+    PlaAtt: {fileID: 0}
+    StarChallSys: {fileID: 0}
+    JoyData: {fileID: 0}
+    EneHp: {fileID: 0}
+    EneDet: {fileID: 0}
+    EneAtt: {fileID: 0}
+    EneFoll: {fileID: 0}
+    EffData: {fileID: 0}
+    BoxCol: {fileID: 0}
+    CirCol: {fileID: 0}
+    rb: {fileID: 0}
+    GrassDet: {fileID: 0}
+    AudSrc: {fileID: 0}
+    TextData: {fileID: 0}
+    PointerData: {fileID: 0}
+    InGameEffsys: {fileID: 0}
+    GadgData: {fileID: 0}
+    Proj: {fileID: 0}
+    ZoneAttData: {fileID: 0}
+    ObjSprite: {fileID: 0}
+    MissData: {fileID: 0}
+    VFXData: {fileID: 0}
+    Anim: {fileID: 0}
+  DashTiming: 0
+  DashSpeed: 0
+  Facetrget: {fileID: 0}
+  Target: {fileID: 0}
+  NewTarget: {fileID: 0}
+  JoyRot: 0
+  IsOn: 0
+  IsReset: 0
+  TargetRot: 0
+  TarRot: 0
+  Attacking: 0
+  CanAim: 0
+  MovRightLeft: 0
+  IsObstFlip: 0
+  IsCantAtt: 0
+  StartMovApart: 0
+  MovApartRate: 0
+  IsUpDown: 0
+--- !u!1 &6084888736214233036
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6084888736214233039}
+  m_Layer: 0
+  m_Name: --------Attack Section----------
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6084888736214233039
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6084888736214233036}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 4
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6084888737347798188
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6084888737347798191}
+  m_Layer: 0
+  m_Name: Weapon 1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6084888737347798191
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6084888737347798188}
+  m_LocalRotation: {x: 0, y: 0, z: -0.03815005, w: 0.99927205}
+  m_LocalPosition: {x: -4.6981783, y: -2.8577085, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 8201392078469921954}
+  m_RootOrder: 4
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6084888737628539941
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6084888737628539940}
+  m_Layer: 0
+  m_Name: SpeAtt Wea
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6084888737628539940
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6084888737628539941}
+  m_LocalRotation: {x: 0, y: 0, z: -0.04775525, w: 0.9988591}
+  m_LocalPosition: {x: -0.06373031, y: 3.2267234, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 8201392078469921954}
+  m_RootOrder: 5
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6084888737727305551
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6084888737727305550}
+  m_Layer: 0
+  m_Name: Left Hand 3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6084888737727305550
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6084888737727305551}
+  m_LocalRotation: {x: 0, y: 0, z: -0.009956854, w: 0.99995047}
+  m_LocalPosition: {x: 0.7746949, y: -0.0000004187671, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392077973553132}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6084888737808426734
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6084888737808426513}
+  m_Layer: 0
+  m_Name: bone_13
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6084888737808426513
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6084888737808426734}
+  m_LocalRotation: {x: 0, y: 0, z: -0.046568826, w: 0.9989151}
+  m_LocalPosition: {x: -4.198239, y: 5.1533875, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 8201392078469921954}
+  m_RootOrder: 6
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6084888737987154884
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6084888737987154887}
+  m_Layer: 0
+  m_Name: Head
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6084888737987154887
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6084888737987154884}
+  m_LocalRotation: {x: 0, y: 0, z: 0.0009163249, w: 0.9999996}
+  m_LocalPosition: {x: 1.8436099, y: 0.00000029243682, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078469921954}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6084888738006075720
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6084888738006075723}
+  m_Layer: 0
+  m_Name: Base Bone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6084888738006075723
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6084888738006075720}
+  m_LocalRotation: {x: 0, y: 0, z: 0.6889873, w: 0.7247734}
+  m_LocalPosition: {x: 0, y: -2.7, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 8201392078469921954}
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 87.1}
+--- !u!1 &6124557506083601437
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5503218502722227147}
+  - component: {fileID: 767028445647220051}
+  m_Layer: 10
+  m_Name: Point Light 2D
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5503218502722227147
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6124557506083601437}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 14
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &767028445647220051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6124557506083601437}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_LightType: 3
+  m_BlendStyleIndex: 0
+  m_FalloffIntensity: 0.5
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 1
+  m_LightVolumeOpacity: 0
+  m_ApplyToSortingLayers: 000000007fc4492cf3c5456477df7091bb2fbb88492b0e5b511a58df01ca785e
+  m_LightCookieSprite: {fileID: 0}
+  m_UseNormalMap: 0
+  m_LightOrder: 0
+  m_AlphaBlendOnOverlap: 0
+  m_ShadowIntensity: 0
+  m_ShadowVolumeIntensity: 0
+  m_Mesh: {fileID: 0}
+  m_PointLightInnerAngle: 360
+  m_PointLightOuterAngle: 360
+  m_PointLightInnerRadius: 8
+  m_PointLightOuterRadius: 20
+  m_PointLightDistance: 3
+  m_PointLightQuality: 1
+  m_ShapeLightParametricSides: 5
+  m_ShapeLightParametricAngleOffset: 0
+  m_ShapeLightParametricRadius: 1
+  m_ShapeLightFalloffSize: 0.5
+  m_ShapeLightFalloffOffset: {x: 0, y: 0}
+  m_ShapePath:
+  - {x: -0.5, y: -0.5, z: 0}
+  - {x: 0.5, y: -0.5, z: 0}
+  - {x: 0.5, y: 0.5, z: 0}
+  - {x: -0.5, y: 0.5, z: 0}
+--- !u!1 &7484164338295231723
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2793514909550012425}
+  m_Layer: 0
+  m_Name: Attack Point (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2793514909550012425
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7484164338295231723}
+  m_LocalRotation: {x: -0, y: -0, z: 0.18789558, w: 0.98218906}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 4176025566905442871}
+  m_Father: {fileID: 6084888736170585578}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 21.66}
+--- !u!1 &7982390968046686110
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4164762205429985171}
+  - component: {fileID: 2558873875448021162}
+  m_Layer: 0
+  m_Name: Mythic Eff Data (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4164762205429985171
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7982390968046686110}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 145644388256832011}
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 13
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2558873875448021162
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7982390968046686110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b57d153c884a914bb9c52fc4065cb54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ObjData: {fileID: 0}
+  targetType: 0
+  NorAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 1
+      AttackRange: 28
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 128
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 64
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 6084888736170585579}
+        aimType: 3
+        AttRange: 28
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 64
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData:
+      - DemoObj: {fileID: 9011863390511566276}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 5845722514737573482}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+      - DemoObj: {fileID: 2554014985530654087}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 5582000157690780605}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+      - DemoObj: {fileID: 3822405091145634898}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 6028961776367771945}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 1
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 6084888736170585578}
+    IsDeathAtt: 0
+    attackDet:
+    - AttDelay: 0
+      AttDur: 0
+      attackMovSys: 0
+      DemoData:
+        demoClass:
+          WeaponFirePoint: {fileID: 0}
+          aimType: 0
+          AttRange: 0
+          LineDetTargets:
+            serializedVersion: 2
+            m_Bits: 0
+          faceTargType: 0
+          buildType: 0
+          BuildSize: {x: 0, y: 0}
+        DemoData: []
+      slowMotData:
+        IsSlowMotionAtt: 0
+        ObstLayers:
+          serializedVersion: 2
+          m_Bits: 0
+        slowMotType: 0
+        CirCol: {fileID: 0}
+        SlowBoxCol: {fileID: 0}
+      AttSFX: {fileID: 0}
+      AttDatas:
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 4
+        AttackPoint: {fileID: 4164762205429985171}
+        AttackEff: {fileID: 0}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 0
+        AttTag: 
+        bulletPrefab: {fileID: 0}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 6362682334104937332}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 1
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  AttDetail:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  CallAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  EneXNPCAttData:
+    attRangeData: []
+  DemoAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  JoyStickPoint: {fileID: 0}
+  LanchForce: 0
+  NumOfPoints: 0
+  SpaceBetweenPoints: 0
+  BigRangeHitObjs: []
+  BoxCol: {fileID: 0}
+  Dashing: 0
+  dashPos: {fileID: 0}
+  ObjectTag: {fileID: 0}
+  HitMC: {fileID: 0}
+  EffHoldObj: {fileID: 0}
+  StartAttack: 0
+  MultTarEffData: []
+  DemoScale: 0
+  DemoVec: {x: 0, y: 0}
+  AimRateCount: 0
+  IsDemoAim: 0
+  IsDemoGrad: 0
+  DemoGradient:
+    serializedVersion: 2
+    key0: {r: 1, g: 1, b: 1, a: 1}
+    key1: {r: 1, g: 1, b: 1, a: 1}
+    key2: {r: 0, g: 0, b: 0, a: 0}
+    key3: {r: 0, g: 0, b: 0, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 65535
+    ctime2: 0
+    ctime3: 0
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 0
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_NumColorKeys: 2
+    m_NumAlphaKeys: 2
+  ZoneAttData:
+    ObjData: {fileID: 0}
+    NpcContr: {fileID: 0}
+    Hp: {fileID: 0}
+    Mov: {fileID: 0}
+    PlaAtt: {fileID: 0}
+    StarChallSys: {fileID: 0}
+    JoyData: {fileID: 0}
+    EneHp: {fileID: 0}
+    EneDet: {fileID: 0}
+    EneAtt: {fileID: 0}
+    EneFoll: {fileID: 0}
+    EffData: {fileID: 0}
+    BoxCol: {fileID: 0}
+    CirCol: {fileID: 0}
+    rb: {fileID: 0}
+    GrassDet: {fileID: 0}
+    AudSrc: {fileID: 0}
+    TextData: {fileID: 0}
+    PointerData: {fileID: 0}
+    InGameEffsys: {fileID: 0}
+    GadgData: {fileID: 0}
+    Proj: {fileID: 0}
+    ZoneAttData: {fileID: 0}
+    ObjSprite: {fileID: 0}
+    MissData: {fileID: 0}
+    VFXData: {fileID: 0}
+    Anim: {fileID: 0}
+  DashTiming: 0
+  DashSpeed: 0
+  Facetrget: {fileID: 0}
+  Target: {fileID: 0}
+  NewTarget: {fileID: 0}
+  JoyRot: 0
+  IsOn: 0
+  IsReset: 0
+  TargetRot: 0
+  TarRot: 0
+  Attacking: 0
+  CanAim: 0
+  MovRightLeft: 0
+  IsObstFlip: 0
+  IsCantAtt: 0
+  StartMovApart: 0
+  MovApartRate: 0
+  IsUpDown: 0
+--- !u!1 &8201392077688008283
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8201392077688008280}
+  m_Layer: 0
+  m_Name: Right Hand 2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8201392077688008280
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392077688008283}
+  m_LocalRotation: {x: 0, y: 0, z: -0.29686654, w: 0.954919}
+  m_LocalPosition: {x: 0.66773146, y: -0.00000026488055, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 8201392078208155042}
+  m_Father: {fileID: 8201392078199373242}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -34.539}
+--- !u!1 &8201392077973553135
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8201392077973553132}
+  m_Layer: 0
+  m_Name: Left Hand 2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8201392077973553132
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392077973553135}
+  m_LocalRotation: {x: 0, y: 0, z: 0.23982142, w: 0.970817}
+  m_LocalPosition: {x: 0.73892474, y: -0.0000003145986, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 6084888737727305550}
+  m_Father: {fileID: 8201392078162313862}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 27.752}
+--- !u!1 &8201392078162313865
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8201392078162313862}
+  m_Layer: 0
+  m_Name: Left Hand 1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8201392078162313862
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078162313865}
+  m_LocalRotation: {x: 0, y: 0, z: -0.9831801, w: 0.18263893}
+  m_LocalPosition: {x: 1.1670315, y: -0.6006172, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 8201392077973553132}
+  m_Father: {fileID: 8201392078469921954}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8201392078199373245
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8201392078199373242}
+  m_Layer: 0
+  m_Name: Right Hand 1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8201392078199373242
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078199373245}
+  m_LocalRotation: {x: 0, y: 0, z: 0.9711946, w: 0.23828773}
+  m_LocalPosition: {x: 1.3101399, y: 0.86926717, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 8201392077688008280}
+  m_Father: {fileID: 8201392078469921954}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8201392078208155045
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8201392078208155042}
+  m_Layer: 0
+  m_Name: Right Hand 3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8201392078208155042
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078208155045}
+  m_LocalRotation: {x: 0, y: 0, z: 0.040785797, w: 0.9991679}
+  m_LocalPosition: {x: 0.82811874, y: 0.0000000028808245, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392077688008280}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8201392078257560397
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8201392078257560390}
+  - component: {fileID: 8201392078257560393}
+  - component: {fileID: 3433210622411618340}
+  - component: {fileID: 6084888736757862867}
+  - component: {fileID: 8201392078257560392}
+  - component: {fileID: 8201392078257560394}
+  - component: {fileID: 3511756215646472272}
+  - component: {fileID: 3569046817989701225}
+  - component: {fileID: 5089418219659400119}
+  - component: {fileID: 2118473903477136250}
+  - component: {fileID: 2262891057983661360}
+  - component: {fileID: 6792963214471709985}
+  m_Layer: 10
+  m_Name: Quitar Main Model
+  m_TagString: Player
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8201392078257560390
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078257560397}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -415.09363, y: 3.138772, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 8507196430003661059}
+  - {fileID: 1762059790886954024}
+  - {fileID: 6736634621540329392}
+  - {fileID: 6084888738006075723}
+  - {fileID: 6084888736214233039}
+  - {fileID: 6084888736170585578}
+  - {fileID: 923523545717110406}
+  - {fileID: 1328199409898459367}
+  - {fileID: 3947001145606143073}
+  - {fileID: 5273349365148317220}
+  - {fileID: 1775982410510352274}
+  - {fileID: 9032052417946521774}
+  - {fileID: 5174350835402450758}
+  - {fileID: 4164762205429985171}
+  - {fileID: 5503218502722227147}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &8201392078257560393
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078257560397}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -547874223
+  m_SortingLayer: 6
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: 49d0baa2a9078ba418174b697552605c, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 5, y: 5}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!61 &3433210622411618340
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078257560397}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0.25}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 10, y: 10}
+    newSize: {x: 5, y: 5}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 1.5, y: 5}
+  m_EdgeRadius: 0
+--- !u!50 &6084888736757862867
+Rigidbody2D:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078257560397}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDrag: 0
+  m_AngularDrag: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 6200000, guid: 0575c07dbc40b2945ae6ee249364ef9e, type: 2}
+  m_Interpolate: 1
+  m_SleepingMode: 1
+  m_CollisionDetection: 1
+  m_Constraints: 4
+--- !u!114 &8201392078257560392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078257560397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_RootBone: {fileID: 6084888738006075723}
+  m_BoneTransforms:
+  - {fileID: 6084888738006075723}
+  - {fileID: 8201392078469921954}
+  - {fileID: 6084888737987154887}
+  - {fileID: 8201392078162313862}
+  - {fileID: 8201392077973553132}
+  - {fileID: 6084888737727305550}
+  - {fileID: 8201392078199373242}
+  - {fileID: 8201392077688008280}
+  - {fileID: 8201392078208155042}
+  - {fileID: 6084888736167869352}
+  - {fileID: 6084888737347798191}
+  - {fileID: 6084888737628539940}
+  - {fileID: 6084888737808426513}
+  m_Bounds:
+    m_Center: {x: -1.2575226, y: -0.65721893, z: 0}
+    m_Extent: {x: 3.9877777, y: 4.6310253, z: 0}
+  m_UseBatching: 1
+  m_AlwaysUpdate: 0
+--- !u!95 &8201392078257560394
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078257560397}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 7a7fb9f63db679a4eb3ba9b24b33ec63, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 1
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+--- !u!82 &3511756215646472272
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078257560397}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &3569046817989701225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078257560397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 703bd10f2bee68540b87c8466816aef5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  charaType: 0
+  playerData: {fileID: 11400000, guid: bdd2f3acefd88ca4e954780e70135e20, type: 2}
+  healthBar: {fileID: 0}
+  TakeDamEffTag: 
+  IsDeath: 0
+  CurrentHealth: 0
+  maxHealth: 0
+  CharaLevel: 0
+  IsDeathAction: 0
+  DeathActions: {fileID: 0}
+  IsTranDeaEff: 0
+  TransEff: {fileID: 0}
+  TransfSFX: {fileID: 0}
+  StartObjVFX: {fileID: 0}
+  HitVFX: {fileID: 0}
+  DieVFX: {fileID: 0}
+  StartObjSFX: {fileID: 0}
+  HurtSFX: {fileID: 0}
+  DieSFX: {fileID: 0}
+  KnockCounter: 0
+  Isnock: 0
+  DealDamMul: 0
+  ShieldValue: 0
+  ShieldMaxVal: 0
+  GhostEff: 0
+  IsCloseGhostEff: 0
+  DestObjHp: 0
+  effectData: []
+--- !u!114 &5089418219659400119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078257560397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db43826514f52aa408a6c953863668d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  InterDelay: 0
+  _groundLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  _wallLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  GrassLayer:
+    serializedVersion: 2
+    m_Bits: 131072
+  ObstLayers:
+    serializedVersion: 2
+    m_Bits: 64
+  movType: 0
+  GroundCheck: {fileID: 8507196430003661059}
+  OnAirManaSlider: {fileID: 0}
+  _fallOnAirMult: 30
+  IsOnAir: 0
+  IsAirMoving: 0
+  characterType: 0
+  playerData: {fileID: 11400000, guid: bdd2f3acefd88ca4e954780e70135e20, type: 2}
+  GadgType: 0
+  healthBar: {fileID: 0}
+  CanMove: 0
+  MoveType: 0
+  PlayerLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  ObstDetObj: {fileID: 0}
+  UpJumpLimObj: {fileID: 0}
+  DownGroundMaxDet: {fileID: 0}
+  Target: {fileID: 0}
+  _movementAcceleration: 50
+  _maxMoveSpeed: 12
+  _linearDrag: 10
+  IsMoving: 0
+  OnGround: 0
+  _horizontalDirection: 0
+  GraphNum: 0
+  _jumpForce: 50
+  _airLinearDrag: 2.5
+  _fallMultiple: 8
+  _lowJumpFallMultiple: 5
+  _extraJumps: 0
+  AirDeathTime: 0
+  IsDeath: 0
+  StopJump: 0
+  _isJumping: 0
+  StopMov: 0
+  CantMovFace: 0
+  IsWindEff: 0
+  UpRightEdgeDet: {fileID: 0}
+  UpLeftEdgeDet: {fileID: 0}
+  UpMidDet: {fileID: 0}
+  DownEdgeDet: {fileID: 1833499978991802404}
+  DownMidDet: {fileID: 6736227705718897200}
+  EdgeVal: 0
+  DetectGrass: []
+  _wallSliderModifier: 0.5
+  _sfxInterval: 0.15
+  GrouSFX: {fileID: 0}
+  GrassSFX: {fileID: 0}
+  GrouVFX: {fileID: 0}
+  GrassVFX: {fileID: 0}
+  JumpCalled: 0
+  SwitchDir: 0
+  AddJumpForceMul: 0.4
+  IsBufferTimeCallJump: 0
+  JumpBufferDel: 0.5
+  JumpBufferDelCount: 0
+  IsDashing: 0
+  UpEdgeForce: 0
+  IsGrouXGrass: 0
+  GadgCanMove: 0
+  effectData: []
+--- !u!114 &2118473903477136250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078257560397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e0252e685d0ff6498ecedfb0bfe137d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CantAimSys: 0
+  AttackJoyStick: {fileID: 0}
+  IsAttacking: 0
+  SelAttDemoData:
+    WeaponFirePoint: {fileID: 0}
+    aimType: 0
+    AttRange: 0
+    LineDetTargets:
+      serializedVersion: 2
+      m_Bits: 0
+    faceTargType: 0
+    buildType: 0
+    BuildSize: {x: 0, y: 0}
+  SelAttData: {fileID: 0}
+  LeftSideSwitch: 0
+  IsGrounded: 0
+  BuildPos: {x: 0, y: 0}
+  BuildMainPos: {x: 0, y: 0}
+  BuildXSize: 0
+  BuildYSize: 0
+  UpDet: 0
+  GroundDet: 0
+  LeftDet: 0
+  RightDet: 0
+  IsOnRange: 0
+  IsCantAtt: 0
+  BuildVec: {x: 0, y: 0}
+  IsInstantSnap: 0
+--- !u!114 &2262891057983661360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078257560397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 465fe2d61ad621f4eb7bba1d6065a00d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  IsTalkNPCIcon: {fileID: 3753019199248290302}
+  FaceTargIcon: {fileID: 3947001145606143073}
+  NpcData: {fileID: 11400000, guid: 13abfc6bf4aa4c549babc734137babcf, type: 2}
+  PartsToAnim:
+  - animType: 2
+    PartToanim: {fileID: 8201392078469921957}
+    AnimMaxVal: 35
+    AnimDownMaxVal: 35
+  charaType: 1
+  NPCShowtype: 0
+  TextsHold: {fileID: 0}
+  NameText: {fileID: 0}
+  _NPCType: 0
+  InDia: 0
+  MissNPCData: {fileID: 0}
+  FirstDiaRange: 0
+  FirstTimeTalktype: 0
+  TalkToNpcRew: []
+  DetRange: {x: 0, y: 0}
+  CollDis: 0
+  PlayerLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  ObstLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  BoxCol: {fileID: 0}
+  InMissDia:
+    dialogueType: 0
+    diaRateType: 0
+    Dialogue: []
+    cutScnMan: []
+    CharaInfo: []
+    DialogueInAction: []
+    FinishDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    FinDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsSetMcToPos: 0
+    MCPos: {fileID: 0}
+  OnMiss: 0
+  FirstTalkDialogue:
+    dialogueType: 0
+    diaRateType: 0
+    Dialogue: []
+    cutScnMan: []
+    CharaInfo: []
+    DialogueInAction: []
+    FinishDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    FinDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsSetMcToPos: 0
+    MCPos: {fileID: 0}
+  FirstTalkNearByDia:
+    dialogueType: 0
+    diaRateType: 0
+    Dialogue: []
+    cutScnMan: []
+    CharaInfo: []
+    DialogueInAction: []
+    FinishDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    FinDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsSetMcToPos: 0
+    MCPos: {fileID: 0}
+  InLvlNorDia:
+    dialogueType: 0
+    diaRateType: 0
+    Dialogue: []
+    cutScnMan: []
+    CharaInfo: []
+    DialogueInAction: []
+    FinishDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    FinDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsSetMcToPos: 0
+    MCPos: {fileID: 0}
+  InLvlNearByDia:
+    dialogueType: 0
+    diaRateType: 0
+    Dialogue: []
+    cutScnMan: []
+    CharaInfo: []
+    DialogueInAction: []
+    FinishDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    FinDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsSetMcToPos: 0
+    MCPos: {fileID: 0}
+  FinLvlDia:
+    dialogueType: 0
+    diaRateType: 0
+    Dialogue: []
+    cutScnMan: []
+    CharaInfo: []
+    DialogueInAction: []
+    FinishDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    FinDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsSetMcToPos: 0
+    MCPos: {fileID: 0}
+  FinLvlNearByDia:
+    dialogueType: 0
+    diaRateType: 0
+    Dialogue: []
+    cutScnMan: []
+    CharaInfo: []
+    DialogueInAction: []
+    FinishDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    FinDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsSetMcToPos: 0
+    MCPos: {fileID: 0}
+  NearByDia:
+    dialogueType: 0
+    diaRateType: 0
+    Dialogue: []
+    cutScnMan: []
+    CharaInfo: []
+    DialogueInAction: []
+    FinishDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    FinDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsSetMcToPos: 0
+    MCPos: {fileID: 0}
+  PlaInRange: 0
+  FacingPla: 0
+  Target: {fileID: 0}
+  TargRot: 0
+  NearBySpeeRate: 0
+  IsMissNPC: 0
+  MissCheck: 0
+--- !u!114 &6792963214471709985
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078257560397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00f6aaeedb927b14fb323928000bebca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Charatype: 0
+  playerData: {fileID: 11400000, guid: bdd2f3acefd88ca4e954780e70135e20, type: 2}
+  healthBar: {fileID: 0}
+  attackDet: {fileID: 7564828529240945524}
+  SpecialDet: {fileID: 7767197972778385228}
+  SpeAttPor: 0
+  MaxSpeAttPor: 100
+  inGameCharaEffData:
+  - EffectNameKey: Lullaby Riff
+    IsEffPerTime: 0
+    EffTime: 0
+    EffCDCount: 0
+    IsAttackEffClose: 0
+    CloseAttType: 0
+    AttRate: 0
+    AttRateCount: 0
+    IsCDEff: 1
+    IsJoyStickEff: 1
+    IsHpValCondi: 0
+    IsInfXSupVal: 0
+    HpValCondi: 0
+    IsOnGrass: 0
+    IsOnMov: 0
+    IsCallGadgFirstCondi: 0
+    ObjsData: []
+    CondiEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsChangeAttData: 0
+    NorAttData: {fileID: 0}
+    SpeAttData: {fileID: 0}
+    IsCallAttack: 1
+    CallAttData: {fileID: 7006242083127729391}
+    IsCancelAttEff: 0
+    CancelAtt: {fileID: 0}
+    CallEffOnGadg: 0
+    GadgCallAttData: 
+    IsCalledEff: 0
+  inGameMythicEffData:
+  - EffectNameKey: Fortress Heart
+    IsEffPerTime: 0
+    EffTime: 0
+    EffCDCount: 0
+    IsAttackEffClose: 0
+    CloseAttType: 0
+    AttRate: 0
+    AttRateCount: 0
+    IsCDEff: 0
+    IsJoyStickEff: 0
+    IsHpValCondi: 0
+    IsInfXSupVal: 0
+    HpValCondi: 0
+    IsOnGrass: 0
+    IsOnMov: 0
+    IsCallGadgFirstCondi: 0
+    ObjsData: []
+    CondiEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsChangeAttData: 0
+    NorAttData: {fileID: 0}
+    SpeAttData: {fileID: 0}
+    IsCallAttack: 1
+    CallAttData: {fileID: 2558873875448021162}
+    IsCancelAttEff: 0
+    CancelAtt: {fileID: 0}
+    CallEffOnGadg: 0
+    GadgCallAttData: 
+    IsCalledEff: 0
+  inGameLvlEffData: []
+  inGameStartLvlEffData: []
+  inGameEffData: []
+  MaxAmmos: 0
+  currentAmmo: 0
+  reloadTime: 0
+  RealTimeCount: 0
+  AutoAttTime: 0
+  IsNorAutoAtt: 0
+  IsSpeAttAutoAtt: 0
+  CantAutoAtt: 0
+  IsAttacking: 0
+  AutoAttCalled: 0
+  effectData: []
+  IsOnGrass: 0
+--- !u!1 &8201392078469921957
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8201392078469921954}
+  m_Layer: 0
+  m_Name: Chest
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8201392078469921954
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201392078469921957}
+  m_LocalRotation: {x: 0, y: 0, z: 0.070748895, w: 0.99749416}
+  m_LocalPosition: {x: 2.2513807, y: 0.00000021732893, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 6084888737987154887}
+  - {fileID: 8201392078162313862}
+  - {fileID: 8201392078199373242}
+  - {fileID: 6084888736167869352}
+  - {fileID: 6084888737347798191}
+  - {fileID: 6084888737628539940}
+  - {fileID: 6084888737808426513}
+  m_Father: {fileID: 6084888738006075723}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8300579663976775621
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 923523545717110406}
+  - component: {fileID: 7767197972778385228}
+  m_Layer: 0
+  m_Name: SpeAtt Data
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &923523545717110406
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8300579663976775621}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 6
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7767197972778385228
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8300579663976775621}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b57d153c884a914bb9c52fc4065cb54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ObjData: {fileID: 0}
+  targetType: 0
+  NorAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 1
+      AttackRange: 28
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 128
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 64
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: SpeAtt Aiming
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 8300579663976775621}
+        aimType: 3
+        AttRange: 28
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 64
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData:
+      - DemoObj: {fileID: 9011863390511566276}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 5845722514737573482}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+      - DemoObj: {fileID: 2554014985530654087}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 5845722514737573482}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+      - DemoObj: {fileID: 3822405091145634898}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 6028961776367771945}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+    IsDestAttObjects: 0
+    AttackAnimTag: Special Attack
+    AttWithNoDur: 0
+    AttDur: 0.7
+    AttSys: 2
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 923523545717110406}
+    IsDeathAtt: 0
+    attackDet:
+    - AttDelay: 0.6
+      AttDur: 0
+      attackMovSys: 1
+      DemoData:
+        demoClass:
+          WeaponFirePoint: {fileID: 0}
+          aimType: 0
+          AttRange: 0
+          LineDetTargets:
+            serializedVersion: 2
+            m_Bits: 0
+          faceTargType: 0
+          buildType: 0
+          BuildSize: {x: 0, y: 0}
+        DemoData: []
+      slowMotData:
+        IsSlowMotionAtt: 0
+        ObstLayers:
+          serializedVersion: 2
+          m_Bits: 0
+        slowMotType: 0
+        CirCol: {fileID: 0}
+        SlowBoxCol: {fileID: 0}
+      AttSFX: {fileID: 8300000, guid: d64ad8747e799d4498f818f05d620441, type: 3}
+      AttDatas:
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 2793514909550012425}
+        AttackEff: {fileID: 2418995682719972532, guid: f7e02b02ae96f404aa5201d792b98ae8, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelSpeAtt
+        bulletPrefab: {fileID: 8344935918439911400, guid: e3ca8a406a9a9654ea0ca3c2a68e2850, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 1440653822730296303}
+        AttackEff: {fileID: 2418995682719972532, guid: f7e02b02ae96f404aa5201d792b98ae8, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelSpeAtt
+        bulletPrefab: {fileID: 8344935918439911400, guid: e3ca8a406a9a9654ea0ca3c2a68e2850, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 1982076821620193312}
+        AttackEff: {fileID: 2418995682719972532, guid: f7e02b02ae96f404aa5201d792b98ae8, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelSpeAtt
+        bulletPrefab: {fileID: 8344935918439911400, guid: e3ca8a406a9a9654ea0ca3c2a68e2850, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 1
+    PartsToAnim:
+    - animType: 2
+      PartToanim: {fileID: 8201392078469921957}
+      AnimMaxVal: 45
+      AnimDownMaxVal: 45
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  AttDetail:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  CallAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  EneXNPCAttData:
+    attRangeData: []
+  DemoAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  JoyStickPoint: {fileID: 0}
+  LanchForce: 0
+  NumOfPoints: 0
+  SpaceBetweenPoints: 0
+  BigRangeHitObjs: []
+  BoxCol: {fileID: 0}
+  Dashing: 0
+  dashPos: {fileID: 0}
+  ObjectTag: {fileID: 0}
+  HitMC: {fileID: 0}
+  EffHoldObj: {fileID: 0}
+  StartAttack: 0
+  MultTarEffData: []
+  DemoScale: 0
+  DemoVec: {x: 0, y: 0}
+  AimRateCount: 0
+  IsDemoAim: 0
+  IsDemoGrad: 0
+  DemoGradient:
+    serializedVersion: 2
+    key0: {r: 1, g: 1, b: 1, a: 1}
+    key1: {r: 1, g: 1, b: 1, a: 1}
+    key2: {r: 0, g: 0, b: 0, a: 0}
+    key3: {r: 0, g: 0, b: 0, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 65535
+    ctime2: 0
+    ctime3: 0
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 0
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_NumColorKeys: 2
+    m_NumAlphaKeys: 2
+  ZoneAttData:
+    ObjData: {fileID: 0}
+    NpcContr: {fileID: 0}
+    Hp: {fileID: 0}
+    Mov: {fileID: 0}
+    PlaAtt: {fileID: 0}
+    StarChallSys: {fileID: 0}
+    JoyData: {fileID: 0}
+    EneHp: {fileID: 0}
+    EneDet: {fileID: 0}
+    EneAtt: {fileID: 0}
+    EneFoll: {fileID: 0}
+    EffData: {fileID: 0}
+    BoxCol: {fileID: 0}
+    CirCol: {fileID: 0}
+    rb: {fileID: 0}
+    GrassDet: {fileID: 0}
+    AudSrc: {fileID: 0}
+    TextData: {fileID: 0}
+    PointerData: {fileID: 0}
+    InGameEffsys: {fileID: 0}
+    GadgData: {fileID: 0}
+    Proj: {fileID: 0}
+    ZoneAttData: {fileID: 0}
+    ObjSprite: {fileID: 0}
+    MissData: {fileID: 0}
+    VFXData: {fileID: 0}
+    Anim: {fileID: 0}
+  DashTiming: 0
+  DashSpeed: 0
+  Facetrget: {fileID: 0}
+  Target: {fileID: 0}
+  NewTarget: {fileID: 0}
+  JoyRot: 0
+  IsOn: 0
+  IsReset: 0
+  TargetRot: 0
+  TarRot: 0
+  Attacking: 0
+  CanAim: 0
+  MovRightLeft: 0
+  IsObstFlip: 0
+  IsCantAtt: 0
+  StartMovApart: 0
+  MovApartRate: 0
+  IsUpDown: 0
+--- !u!1 &8395386811252669969
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 145644388256832011}
+  - component: {fileID: 6362682334104937332}
+  m_Layer: 0
+  m_Name: Eff Data
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &145644388256832011
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8395386811252669969}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4164762205429985171}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6362682334104937332
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8395386811252669969}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d151b4b189be99d4896baa2d8f32492c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  IsSelfEff: 1
+  IsZoneEff: 0
+  SelfEff:
+    AttackType: 0
+    Effect: {fileID: 0}
+    IsColEff: 0
+    EffCol: {r: 0, g: 0, b: 0, a: 0}
+    IsNotShowEffData: 1
+    IsOneTimeEffVal: 0
+    IsAddValEffType: 0
+    IsKnockEff: 0
+    KnockData:
+      IsKnockAtt: 0
+      KnockForces: {x: 0, y: 0}
+      KnockDur: 0
+      KnockRightLeftDir: 0
+      IsMatKnock: 0
+      KnockMat: {fileID: 0}
+    EffDet:
+    - EffTarget: 1
+      EffType: 7
+      effSysType: 2
+      IsTakeDamWithPerEff: 0
+      IsCantGetEff: 0
+      IsPauseEffSys: 0
+      IsCloseEff: 0
+      IsKillObjEffData: 0
+      EffData: 
+      valEffType: 0
+      BaseVal: 0
+      ValType: 1
+      EffMul: 0.1
+      EffRate: 0
+      EffectDur: 0
+      HitEffType: 0
+      MovToPosData:
+        effType: 0
+        MovSpeed: 0
+        TransTime: 0
+        ReachPosAttData: {fileID: 0}
+        playerData: {fileID: 0}
+        PlaAtt: {fileID: 0}
+        effDurType: 0
+        HitPos: {x: 0, y: 0}
+        MC: {fileID: 0}
+        BaseDam: 0
+        TranPos: {x: 0, y: 0}
+        TransformPos: {x: 0, y: 0}
+        TranEff: 
+        Data:
+          EffectObjKey: 
+          EffHoldKey: 
+          CloseEffObj: {fileID: 0}
+          EffVFX: {fileID: 0}
+          effectType: 0
+          EffSys: 0
+          EffVal: 0
+          EffMul: 0
+          IsNotShowEff: 0
+          IsCollEff: 0
+          EffCol: {r: 0, g: 0, b: 0, a: 0}
+          CharaData: {fileID: 0}
+          ValType: 0
+          IsDestObjEff: 0
+          DestObjEffData: 
+          IsTakeDamWithPerEff: 0
+          CanCloseGhpstEffInAtt: 0
+          IsOneEffValEff: 0
+          IsAddValEffType: 0
+          IsCantGetEff: 0
+          IsPauseEffSys: 0
+          IsPauseEff: 0
+          IsCloseEffSys: 0
+          SpeAttVal: 0
+          PlaAttMC: {fileID: 0}
+          ZoneEffTagKey: 
+          AttType: 0
+          MovData:
+            effType: 0
+            MovSpeed: 0
+            TransTime: 0
+            ReachPosAttData: {fileID: 0}
+            playerData: {fileID: 0}
+            PlaAtt: {fileID: 0}
+            effDurType: 0
+            HitPos: {x: 0, y: 0}
+            MC: {fileID: 0}
+            BaseDam: 0
+            TranPos: {x: 0, y: 0}
+            TransformPos: {x: 0, y: 0}
+            TranEff: 
+            Data:
+              EffectObjKey: 
+              EffHoldKey: 
+              CloseEffObj: {fileID: 0}
+              EffVFX: {fileID: 0}
+              effectType: 0
+              EffSys: 0
+              EffVal: 0
+              EffMul: 0
+              IsNotShowEff: 0
+              IsCollEff: 0
+              EffCol: {r: 0, g: 0, b: 0, a: 0}
+              CharaData: {fileID: 0}
+              ValType: 0
+              IsDestObjEff: 0
+              DestObjEffData: 
+              IsTakeDamWithPerEff: 0
+              CanCloseGhpstEffInAtt: 0
+              IsOneEffValEff: 0
+              IsAddValEffType: 0
+              IsCantGetEff: 0
+              IsPauseEffSys: 0
+              IsPauseEff: 0
+              IsCloseEffSys: 0
+              SpeAttVal: 0
+              PlaAttMC: {fileID: 0}
+              ZoneEffTagKey: 
+              AttType: 0
+              MovData:
+                effType: 0
+                MovSpeed: 0
+                TransTime: 0
+                ReachPosAttData: {fileID: 0}
+                playerData: {fileID: 0}
+                PlaAtt: {fileID: 0}
+                effDurType: 0
+                HitPos: {x: 0, y: 0}
+                MC: {fileID: 0}
+                BaseDam: 0
+                TranPos: {x: 0, y: 0}
+                TransformPos: {x: 0, y: 0}
+                TranEff: 
+                Data:
+                  EffectObjKey: 
+                  EffHoldKey: 
+                  CloseEffObj: {fileID: 0}
+                  EffVFX: {fileID: 0}
+                  effectType: 0
+                  EffSys: 0
+                  EffVal: 0
+                  EffMul: 0
+                  IsNotShowEff: 0
+                  IsCollEff: 0
+                  EffCol: {r: 0, g: 0, b: 0, a: 0}
+                  CharaData: {fileID: 0}
+                  ValType: 0
+                  IsDestObjEff: 0
+                  DestObjEffData: 
+                  IsTakeDamWithPerEff: 0
+                  CanCloseGhpstEffInAtt: 0
+                  IsOneEffValEff: 0
+                  IsAddValEffType: 0
+                  IsCantGetEff: 0
+                  IsPauseEffSys: 0
+                  IsPauseEff: 0
+                  IsCloseEffSys: 0
+                  SpeAttVal: 0
+                  PlaAttMC: {fileID: 0}
+                  ZoneEffTagKey: 
+                  AttType: 0
+                  MovData:
+                    effType: 0
+                    MovSpeed: 0
+                    TransTime: 0
+                    ReachPosAttData: {fileID: 0}
+                    playerData: {fileID: 0}
+                    PlaAtt: {fileID: 0}
+                    effDurType: 0
+                    HitPos: {x: 0, y: 0}
+                    MC: {fileID: 0}
+                    BaseDam: 0
+                    TranPos: {x: 0, y: 0}
+                    TransformPos: {x: 0, y: 0}
+                    TranEff: 
+                    Data:
+                      EffectObjKey: 
+                      EffHoldKey: 
+                      CloseEffObj: {fileID: 0}
+                      EffVFX: {fileID: 0}
+                      effectType: 0
+                      EffSys: 0
+                      EffVal: 0
+                      EffMul: 0
+                      IsNotShowEff: 0
+                      IsCollEff: 0
+                      EffCol: {r: 0, g: 0, b: 0, a: 0}
+                      CharaData: {fileID: 0}
+                      ValType: 0
+                      IsDestObjEff: 0
+                      DestObjEffData: 
+                      IsTakeDamWithPerEff: 0
+                      CanCloseGhpstEffInAtt: 0
+                      IsOneEffValEff: 0
+                      IsAddValEffType: 0
+                      IsCantGetEff: 0
+                      IsPauseEffSys: 0
+                      IsPauseEff: 0
+                      IsCloseEffSys: 0
+                      SpeAttVal: 0
+                      PlaAttMC: {fileID: 0}
+                      ZoneEffTagKey: 
+                      AttType: 0
+                      MovData:
+                        effType: 0
+                        MovSpeed: 0
+                        TransTime: 0
+                        effDurType: 0
+                        HitPos: {x: 0, y: 0}
+                        BaseDam: 0
+                        TranPos: {x: 0, y: 0}
+                        TransformPos: {x: 0, y: 0}
+                        TranEff: 
+                      TimeCount: 0
+                      EffTime: 0
+                      RateCount: 0
+                      EffRate: 0
+                      effectSystem: 0
+                  TimeCount: 0
+                  EffTime: 0
+                  RateCount: 0
+                  EffRate: 0
+                  effectSystem: 0
+              TimeCount: 0
+              EffTime: 0
+              RateCount: 0
+              EffRate: 0
+              effectSystem: 0
+          TimeCount: 0
+          EffTime: 0
+          RateCount: 0
+          EffRate: 0
+          effectSystem: 0
+      ZoneEffData: {fileID: 0}
+      ZoneKey: 
+    IsEffWithStartDel: 0
+    MaxBullNum: 0
+    EffVal: 0
+    SpeAttVal: 0
+    HitPos: {x: 0, y: 0}
+    PlaMCAtt: {fileID: 0}
+    playerData: {fileID: 0}
+    EffInst: {fileID: 0}
+    ObjKey: {fileID: 0}
+    EffVFX: {fileID: 0}
+    EffectNameKey: 
+  ObjData: {fileID: 0}
+  IsInGameEff: 0
+  BaseVal: 0
+  attType: 0
+  charaType: 0
+  ZoneEffect: {fileID: 0}
+  EndEff: {fileID: 0}
+  StartEffDelay: 0
+  CanDestObjs: 0
+  ShowDemo: 0
+  EffDemo: {fileID: 0}
+  ExploEffDet: {fileID: 0}
+  effectTimetype: 0
+  EffectDur: 0
+  IsPlayerEff: 0
+  IsEnemyEff: 0
+  IsReturnToCheckPoint: 0
+  effectDet: {fileID: 0}
+  ZoneEff: 0
+  EffPlayer: {fileID: 0}
+  CharaData: {fileID: 0}
+  InZoneObjs: []
+--- !u!1 &8588128637981655874
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1762059790886954024}
+  - component: {fileID: 1833499978991802404}
+  m_Layer: 0
+  m_Name: DownEdgeDet
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1762059790886954024
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8588128637981655874}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.5, y: -1.8, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &1833499978991802404
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8588128637981655874}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.5, y: 1}
+  m_EdgeRadius: 0
+--- !u!1 &8965426579235119428
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1775982410510352274}
+  - component: {fileID: 7006242083127729391}
+  m_Layer: 0
+  m_Name: InGameEff Data
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1775982410510352274
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8965426579235119428}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8201392078257560390}
+  m_RootOrder: 10
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7006242083127729391
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8965426579235119428}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b57d153c884a914bb9c52fc4065cb54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ObjData: {fileID: 0}
+  targetType: 0
+  NorAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 1
+      AttackRange: 28
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 128
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 64
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: Aiming
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 6084888736170585579}
+        aimType: 3
+        AttRange: 28
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 64
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData:
+      - DemoObj: {fileID: 9011863390511566276}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 5845722514737573482}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+      - DemoObj: {fileID: 2554014985530654087}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 5582000157690780605}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+      - DemoObj: {fileID: 3822405091145634898}
+        DemoScale: {x: 28, y: 11}
+        joyStickType: 0
+        LineDemo: {fileID: 6028961776367771945}
+        AttDemo: {fileID: 0}
+        ChangeLine: {fileID: 0}
+        PointsImgs: []
+    IsDestAttObjects: 0
+    AttackAnimTag: Attack
+    AttWithNoDur: 0
+    AttDur: 0.3
+    AttSys: 1
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 1775982410510352274}
+    IsDeathAtt: 0
+    attackDet:
+    - AttDelay: 0.1
+      AttDur: 0
+      attackMovSys: 0
+      DemoData:
+        demoClass:
+          WeaponFirePoint: {fileID: 0}
+          aimType: 0
+          AttRange: 0
+          LineDetTargets:
+            serializedVersion: 2
+            m_Bits: 0
+          faceTargType: 0
+          buildType: 0
+          BuildSize: {x: 0, y: 0}
+        DemoData: []
+      slowMotData:
+        IsSlowMotionAtt: 0
+        ObstLayers:
+          serializedVersion: 2
+          m_Bits: 0
+        slowMotType: 0
+        CirCol: {fileID: 0}
+        SlowBoxCol: {fileID: 0}
+      AttSFX: {fileID: 8300000, guid: 4ddc0011847d556498ef8ac8a8846cce, type: 3}
+      AttDatas:
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 2793514909550012425}
+        AttackEff: {fileID: 6771430223153960619, guid: 8162fd473bdf5b749935b1c48bab9b84, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelInGameEff
+        bulletPrefab: {fileID: 7585021186955968651, guid: c8f18f5092011254d8c81eddc79921b7, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 1440653822730296303}
+        AttackEff: {fileID: 6771430223153960619, guid: 8162fd473bdf5b749935b1c48bab9b84, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelInGameEff
+        bulletPrefab: {fileID: 7585021186955968651, guid: c8f18f5092011254d8c81eddc79921b7, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 0
+        AttackPoint: {fileID: 1982076821620193312}
+        AttackEff: {fileID: 6771430223153960619, guid: 8162fd473bdf5b749935b1c48bab9b84, type: 3}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 1
+        AttTag: AxelInGameEff
+        bulletPrefab: {fileID: 7585021186955968651, guid: c8f18f5092011254d8c81eddc79921b7, type: 3}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 1
+    PartsToAnim:
+    - animType: 2
+      PartToanim: {fileID: 8201392078469921957}
+      AnimMaxVal: 35
+      AnimDownMaxVal: 35
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  AttDetail:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  CallAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  EneXNPCAttData:
+    attRangeData: []
+  DemoAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  JoyStickPoint: {fileID: 0}
+  LanchForce: 0
+  NumOfPoints: 0
+  SpaceBetweenPoints: 0
+  BigRangeHitObjs: []
+  BoxCol: {fileID: 0}
+  Dashing: 0
+  dashPos: {fileID: 0}
+  ObjectTag: {fileID: 0}
+  HitMC: {fileID: 0}
+  EffHoldObj: {fileID: 0}
+  StartAttack: 0
+  MultTarEffData: []
+  DemoScale: 0
+  DemoVec: {x: 0, y: 0}
+  AimRateCount: 0
+  IsDemoAim: 0
+  IsDemoGrad: 0
+  DemoGradient:
+    serializedVersion: 2
+    key0: {r: 1, g: 1, b: 1, a: 1}
+    key1: {r: 1, g: 1, b: 1, a: 1}
+    key2: {r: 0, g: 0, b: 0, a: 0}
+    key3: {r: 0, g: 0, b: 0, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 65535
+    ctime2: 0
+    ctime3: 0
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 0
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_NumColorKeys: 2
+    m_NumAlphaKeys: 2
+  ZoneAttData:
+    ObjData: {fileID: 0}
+    NpcContr: {fileID: 0}
+    Hp: {fileID: 0}
+    Mov: {fileID: 0}
+    PlaAtt: {fileID: 0}
+    StarChallSys: {fileID: 0}
+    JoyData: {fileID: 0}
+    EneHp: {fileID: 0}
+    EneDet: {fileID: 0}
+    EneAtt: {fileID: 0}
+    EneFoll: {fileID: 0}
+    EffData: {fileID: 0}
+    BoxCol: {fileID: 0}
+    CirCol: {fileID: 0}
+    rb: {fileID: 0}
+    GrassDet: {fileID: 0}
+    AudSrc: {fileID: 0}
+    TextData: {fileID: 0}
+    PointerData: {fileID: 0}
+    InGameEffsys: {fileID: 0}
+    GadgData: {fileID: 0}
+    Proj: {fileID: 0}
+    ZoneAttData: {fileID: 0}
+    ObjSprite: {fileID: 0}
+    MissData: {fileID: 0}
+    VFXData: {fileID: 0}
+    Anim: {fileID: 0}
+  DashTiming: 0
+  DashSpeed: 0
+  Facetrget: {fileID: 0}
+  Target: {fileID: 0}
+  NewTarget: {fileID: 0}
+  JoyRot: 0
+  IsOn: 0
+  IsReset: 0
+  TargetRot: 0
+  TarRot: 0
+  Attacking: 0
+  CanAim: 0
+  MovRightLeft: 0
+  IsObstFlip: 0
+  IsCantAtt: 0
+  StartMovApart: 0
+  MovApartRate: 0
+  IsUpDown: 0
+--- !u!1 &9011863390511566276
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4176025566905442871}
+  - component: {fileID: 5845722514737573482}
+  m_Layer: 0
+  m_Name: Line
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &4176025566905442871
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9011863390511566276}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 2793514909550012425}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!120 &5845722514737573482
+LineRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9011863390511566276}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Positions:
+  - {x: 0, y: 0, z: 0}
+  - {x: 28, y: 0, z: 1}
+  m_Parameters:
+    serializedVersion: 3
+    widthMultiplier: 11
+    widthCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0.061985016
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    colorGradient:
+      serializedVersion: 2
+      key0: {r: 0.3, g: 0.3, b: 0.3, a: 0}
+      key1: {r: 1, g: 1, b: 1, a: 1}
+      key2: {r: 0, g: 0, b: 0, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 65535
+      ctime2: 0
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_NumColorKeys: 2
+      m_NumAlphaKeys: 2
+    numCornerVertices: 0
+    numCapVertices: 0
+    alignment: 0
+    textureMode: 0
+    shadowBias: 0.5
+    generateLightingData: 0
+  m_UseWorldSpace: 0
+  m_Loop: 0

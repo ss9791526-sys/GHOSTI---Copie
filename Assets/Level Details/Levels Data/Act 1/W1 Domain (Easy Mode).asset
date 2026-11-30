@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e37e271edca118149b52745115ffc72a, type: 3}
+  m_Name: W1 Domain (Easy Mode)
+  m_EditorClassIdentifier: 
+  Leveltype: 4
+  SceneName: W1 Domain Lvl
+  levelNum: 2
+  PhaseNum: 1
+  LvlImg: {fileID: 21300000, guid: 85c2a8d2e365afd4fabf1c9787d89cdf, type: 3}
+  LvlBackGImg: {fileID: 21300000, guid: 71353ff1739d693478bbb10f190e36ef, type: 3}
+  LvlObjectsImg: {fileID: 21300000, guid: 72178c0c0e11fcd45aabb0e0dfc5171a, type: 3}
+  ExploRateCount: 0
+  LvlMusic: {fileID: 8300000, guid: 95a2f31d457d9f142a97db9d05f99dbd, type: 3}
+  OnAttLvlMusic: {fileID: 8300000, guid: 791ec0196e94010489166f8b99cbc73e, type: 3}
+  LevStarsDetails:
+    StarslevelType: 0
+    HpLeveldet:
+      Star1HpVal: 0.25
+      Star2HpVal: 0.5
+      Star3HpVal: 0.7
+    TimeLevelDet:
+      Star1Time: 20
+      Star2Time: 100
+      Star3Time: 200
+    KillModeDet:
+      Star1KillVal: 0
+      Star2KillVal: 0
+      Star3KillVal: 0
+    ObjHpData:
+      Star1HpVal: 0
+      Star2HpVal: 0
+      Star3HpVal: 0
+  domainData:
+    LvlDataName: Ashveil
+    LvlDataImg: {fileID: 21300000, guid: 85c2a8d2e365afd4fabf1c9787d89cdf, type: 3}
+    InDomEnemies: []
+    lvlsData:
+    - LvlName: Ashveil (Lvl 30)
+      EnemiesLvl: 30
+      LvlRew:
+      - RewVal: 20
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+    - LvlName: Ashveil (Lvl 40)
+      EnemiesLvl: 40
+      LvlRew:
+      - RewVal: 20
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+    - LvlName: Ashveil (Lvl 50)
+      EnemiesLvl: 50
+      LvlRew:
+      - RewVal: 20
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+    - LvlName: Ashveil (Lvl 60)
+      EnemiesLvl: 60
+      LvlRew:
+      - RewVal: 20
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+  BossData:
+    LvlDataName: 
+    LvlDataImg: {fileID: 21300000, guid: 85c2a8d2e365afd4fabf1c9787d89cdf, type: 3}
+    InDomEnemies: []
+    lvlsData:
+    - LvlName: 
+      EnemiesLvl: 0
+      LvlRew: []
+    - LvlName: 
+      EnemiesLvl: 0
+      LvlRew: []

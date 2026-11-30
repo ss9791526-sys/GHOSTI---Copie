@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1795f528848e5e04c909e29066906620, type: 3}
+  m_Name: Xalor Data
+  m_EditorClassIdentifier: 
+  CharaInfo: {fileID: 11400000, guid: 29aefd5315c01a749906ab93a47d3c37, type: 2}
+  CharaData: {fileID: 11400000, guid: be7915c312952004297199f880f1e696, type: 2}
+  CharaRari: 5
+  IsFreeChara: 0
+  Price: 1
+  InGameSpeEff:
+  - EffName: Pulsequake Core
+    EffImg: {fileID: 21300000, guid: 512fcb4b664528b4b88fca53bc945ac7, type: 3}
+    EffPrice: 1000
+    IsEffPerCD: 1
+    EffCD: 15
+  InGameMythicEff:
+  - EffName: Meteor Cannon
+    EffImg: {fileID: 21300000, guid: 4c05f1f990bd0454f86053079646150e, type: 3}
+    EffPrice: 1000
+    IsEffPerCD: 0
+    EffCD: 0

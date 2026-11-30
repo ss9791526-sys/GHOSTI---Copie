@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - Coins
+  - Projectile
+  - PlayerMan
+  - Joystick
+  - Handle
+  - Ground
+  - NPC
+  - MissionSec
+  - Speech
+  - Traps
+  - Shield
+  - Grass
+  - NpcSpeech
+  - Special JoyStick
+  - Gadgets
+  - Attack JoyStick
+  - FollowNPC
+  - Follow Cam
+  - OnAir Joystick
+  - Face Pos
+  - Disappear Obj
+  - NPCS
+  - Buy Spe Items Objs
+  - InGameObj
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Projectile
+  - Water
+  - UI
+  - Ground
+  - Enemy
+  - FollowNpc
+  - Spikes
+  - Player
+  - Follow Cam
+  - Room Barr
+  - Moving Obj
+  - FollowNpc
+  - Special Gadgets
+  - In GameObj
+  - Grass
+  - InGame Effect
+  - Fall Obj
+  - Destroyed Object
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Non Eff With Light
+    uniqueID: 743031935
+    locked: 0
+  - name: Moving Herbs
+    uniqueID: 1682294259
+    locked: 0
+  - name: Ground
+    uniqueID: 2440093559
+    locked: 0
+  - name: Enemy
+    uniqueID: 2293968827
+    locked: 0
+  - name: Lights
+    uniqueID: 1527655241
+    locked: 0
+  - name: Player
+    uniqueID: 3747093073
+    locked: 0
+  - name: UI
+    uniqueID: 1584974337
+    locked: 0

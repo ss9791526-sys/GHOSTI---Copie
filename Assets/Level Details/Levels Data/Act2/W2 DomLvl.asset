@@ -1,0 +1,192 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e37e271edca118149b52745115ffc72a, type: 3}
+  m_Name: W2 DomLvl
+  m_EditorClassIdentifier: 
+  Leveltype: 4
+  SceneName: W2 Domain Lvl
+  levelNum: 7
+  PhaseNum: 2
+  LvlImg: {fileID: 21300000, guid: ea55673b0609901478b7eb1451373b2e, type: 3}
+  LvlBackGImg: {fileID: 21300000, guid: 78784f4b2a85cc045a756d1de2b6e844, type: 3}
+  LvlObjectsImg: {fileID: 21300000, guid: d32d50ded67f03346a39d8e1c0f09a78, type: 3}
+  ExploRateCount: 0
+  LvlMusic: {fileID: 8300000, guid: c2852ebf9c9425c428990c9bcb9a1e9e, type: 3}
+  OnAttLvlMusic: {fileID: 8300000, guid: f6808d3726a7afb4caa7d8fb0ec2bac6, type: 3}
+  LevStarsDetails:
+    StarslevelType: 0
+    HpLeveldet:
+      Star1HpVal: 0
+      Star2HpVal: 0
+      Star3HpVal: 0
+    TimeLevelDet:
+      Star1Time: 0
+      Star2Time: 0
+      Star3Time: 0
+    KillModeDet:
+      Star1KillVal: 0
+      Star2KillVal: 0
+      Star3KillVal: 0
+    ObjHpData:
+      Star1HpVal: 0
+      Star2HpVal: 0
+      Star3HpVal: 0
+  domainData:
+    LvlDataName: Mirewick
+    LvlDataImg: {fileID: 21300000, guid: ea55673b0609901478b7eb1451373b2e, type: 3}
+    InDomEnemies: []
+    lvlsData:
+    - LvlName: Mirewick (Lvl 30)
+      EnemiesLvl: 30
+      LvlRew:
+      - RewVal: 500
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+      - RewVal: 250
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 3
+        RariItemType: 0
+      - RewVal: 30
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 1
+        RariItemType: 0
+      - RewVal: 5
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 2
+        RariItemType: 0
+    - LvlName: Mirewick (Lvl 40)
+      EnemiesLvl: 40
+      LvlRew:
+      - RewVal: 1000
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+      - RewVal: 500
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 3
+        RariItemType: 0
+      - RewVal: 60
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 1
+        RariItemType: 0
+      - RewVal: 10
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 2
+        RariItemType: 0
+    - LvlName: Mirewick (Lvl 50)
+      EnemiesLvl: 50
+      LvlRew:
+      - RewVal: 2000
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+      - RewVal: 1000
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 3
+        RariItemType: 0
+      - RewVal: 120
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 1
+        RariItemType: 0
+      - RewVal: 20
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 2
+        RariItemType: 0
+    - LvlName: Mirewick (Lvl 60)
+      EnemiesLvl: 60
+      LvlRew:
+      - RewVal: 4000
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+      - RewVal: 2000
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 3
+        RariItemType: 0
+      - RewVal: 250
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 1
+        RariItemType: 0
+      - RewVal: 40
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 2
+        RariItemType: 0
+  BossData:
+    LvlDataName: 
+    LvlDataImg: {fileID: 0}
+    InDomEnemies: []
+    lvlsData: []

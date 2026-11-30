@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1795f528848e5e04c909e29066906620, type: 3}
+  m_Name: Gre SpeAttData
+  m_EditorClassIdentifier: 
+  CharaInfo: {fileID: 11400000, guid: a671dfee042bb4b40be0df21de85f52a, type: 2}
+  CharaData: {fileID: 11400000, guid: 9366dda6edd894a47821a8b2c5a24dc1, type: 2}
+  CharaRari: 0
+  CharaObj: {fileID: 5107907270706403869, guid: 5f98a3f64dc285141baf701301ebcd1b, type: 3}
+  IsFreeChara: 0
+  Price: 1
+  AttPor: 0
+  HpPor: 0
+  AmmoPor: 0
+  SpeedPor: 0
+  InGameSpeEff: []
+  InGameMythicEff: []

@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e37e271edca118149b52745115ffc72a, type: 3}
+  m_Name: W2 AbyssLvl1
+  m_EditorClassIdentifier: 
+  Leveltype: 1
+  SceneName: W2 Abyss Mode
+  levelNum: 2
+  PhaseNum: 2
+  LvlImg: {fileID: 21300000, guid: e72346657af13434f9c35f4490eb6cec, type: 3}
+  LvlBackGImg: {fileID: 21300000, guid: 9c938ad6d316b0440a7bf1b885b199de, type: 3}
+  LvlObjectsImg: {fileID: 21300000, guid: 062950121ce1b144d846642fa8061e18, type: 3}
+  ExploRateCount: 0
+  LvlMusic: {fileID: 8300000, guid: 0305c697a42a6a744bbea0a617f80d7d, type: 3}
+  OnAttLvlMusic: {fileID: 0}
+  LevStarsDetails:
+    StarslevelType: 5
+    HpLeveldet:
+      Star1HpVal: 1
+      Star2HpVal: 0
+      Star3HpVal: 0
+    TimeLevelDet:
+      Star1Time: 30
+      Star2Time: 90
+      Star3Time: 135
+    KillModeDet:
+      Star1KillVal: 0
+      Star2KillVal: 0
+      Star3KillVal: 0
+    ObjHpData:
+      Star1HpVal: 0.25
+      Star2HpVal: 0.5
+      Star3HpVal: 0.7
+  domainData:
+    LvlDataName: 
+    LvlDataImg: {fileID: 0}
+    InDomEnemies: []
+    lvlsData: []
+  BossData:
+    LvlDataName: 
+    LvlDataImg: {fileID: 0}
+    InDomEnemies: []
+    lvlsData: []

@@ -1,0 +1,2273 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2f98405534057f4283eda2e6a64d6d8, type: 3}
+  m_Name: Items Man
+  m_EditorClassIdentifier: 
+  itemsData:
+  - ItemDataType: 0
+    ChestType: 1
+    rewItemType: 0
+    ItemType: 0
+    RariItemType: 0
+    Data:
+      ItemImg: {fileID: 21300000, guid: 1a2ff5dc4f93e35419fd5da7203dd7a5, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Coins
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 0
+    ChestType: 1
+    rewItemType: 0
+    ItemType: 1
+    RariItemType: 0
+    Data:
+      ItemImg: {fileID: 21300000, guid: e91b61aa257f51a4aa2cfd75e70e6ab1, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Gems
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 0
+    ChestType: 1
+    rewItemType: 0
+    ItemType: 2
+    RariItemType: 0
+    Data:
+      ItemImg: {fileID: 21300000, guid: 29b51142271c8b3478421917a12d3fdc, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Upgrade Item
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 0
+    ChestType: 1
+    rewItemType: 0
+    ItemType: 3
+    RariItemType: 0
+    Data:
+      ItemImg: {fileID: 21300000, guid: 31677d238772d8043a9a0426cb942424, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Exp
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 1
+    ChestType: 0
+    rewItemType: 0
+    ItemType: 3
+    RariItemType: 0
+    Data:
+      ItemImg: {fileID: 21300000, guid: 21f0abf48c78e194cae83bff2865f1ec, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Basic Chest
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 1
+    ChestType: 1
+    rewItemType: 0
+    ItemType: 3
+    RariItemType: 0
+    Data:
+      ItemImg: {fileID: 21300000, guid: 83206b4e8722ffd499a079b82189905e, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Basic Chest
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 1
+    ChestType: 2
+    rewItemType: 0
+    ItemType: 3
+    RariItemType: 0
+    Data:
+      ItemImg: {fileID: 21300000, guid: 37f9ca6c73ed48e4a80cd65ed8df176a, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Rare Chest
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 1
+    ChestType: 3
+    rewItemType: 0
+    ItemType: 3
+    RariItemType: 0
+    Data:
+      ItemImg: {fileID: 21300000, guid: d63883ae5d5f19542b7698aa339645a4, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Epic Chest
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 1
+    ChestType: 4
+    rewItemType: 0
+    ItemType: 3
+    RariItemType: 0
+    Data:
+      ItemImg: {fileID: 21300000, guid: c14cd12d157ab574f8600a5d00377015, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Super Rare Chest
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 1
+    ChestType: 5
+    rewItemType: 0
+    ItemType: 3
+    RariItemType: 0
+    Data:
+      ItemImg: {fileID: 21300000, guid: 3e6de678c10dd7c46809a9d7cc9dd635, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Legendary Chest
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 1
+    ChestType: 6
+    rewItemType: 0
+    ItemType: 3
+    RariItemType: 0
+    Data:
+      ItemImg: {fileID: 21300000, guid: 4859d3fbd6e290b4a8ace4cb89dbef1d, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Mythic Chest
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 0
+    ChestType: 1
+    rewItemType: 1
+    ItemType: 0
+    RariItemType: 2
+    Data:
+      ItemImg: {fileID: 21300000, guid: 10d5155d20d4d2e4b800bc7b9b49b59f, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Rare Item
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 0
+    ChestType: 1
+    rewItemType: 1
+    ItemType: 0
+    RariItemType: 3
+    Data:
+      ItemImg: {fileID: 21300000, guid: 403ca1b7fcdc99449942106315401f6c, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Epic Item
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 0
+    ChestType: 1
+    rewItemType: 1
+    ItemType: 0
+    RariItemType: 4
+    Data:
+      ItemImg: {fileID: 21300000, guid: a66e80cf69d655c4f8d439557792070a, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Super Rare Item
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 0
+    ChestType: 1
+    rewItemType: 1
+    ItemType: 0
+    RariItemType: 5
+    Data:
+      ItemImg: {fileID: 21300000, guid: b4f5ac6be2059ae4eb08ad1c6dfb3d82, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Legendary Item
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  - ItemDataType: 0
+    ChestType: 1
+    rewItemType: 1
+    ItemType: 1
+    RariItemType: 6
+    Data:
+      ItemImg: {fileID: 21300000, guid: 82a7ff2081743ab4c98866674be286c0, type: 3}
+      ItemBackG: {fileID: 0}
+      ItemName: Mythic Item
+      AddItemSFX: {fileID: 0}
+      AvatarBackImg: {fileID: 0}
+  itemsDropData:
+  - type: 0
+    ChestBackGImg: {fileID: 21300000, guid: 8de2e1135d06dd54c9ebd6e59220ad71, type: 3}
+    ChestImg: {fileID: 21300000, guid: 21f0abf48c78e194cae83bff2865f1ec, type: 3}
+    ChestAnimDel: 0
+    RewsPosib:
+    - RewVal: 50
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 100
+      RewDropPoss: 0.8
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 5
+      RewDropPoss: 0.6
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 5
+      RewDropPoss: 0.4
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 2
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 3
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 4
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 5
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 6
+  - type: 1
+    ChestBackGImg: {fileID: 21300000, guid: 8de2e1135d06dd54c9ebd6e59220ad71, type: 3}
+    ChestImg: {fileID: 21300000, guid: 83206b4e8722ffd499a079b82189905e, type: 3}
+    ChestAnimDel: 0
+    RewsPosib:
+    - RewVal: 50
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 100
+      RewDropPoss: 0.8
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 5
+      RewDropPoss: 0.6
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 5
+      RewDropPoss: 0.4
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 1
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 2
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 3
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 4
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 5
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 6
+  - type: 2
+    ChestBackGImg: {fileID: 21300000, guid: b1e38a95cb1844f4b8c4eb75dba730b3, type: 3}
+    ChestImg: {fileID: 21300000, guid: 37f9ca6c73ed48e4a80cd65ed8df176a, type: 3}
+    ChestAnimDel: 0
+    RewsPosib:
+    - RewVal: 200
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 500
+      RewDropPoss: 0.8
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 10
+      RewDropPoss: 0.8
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 20
+      RewDropPoss: 0.6
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 15
+      RewDropPoss: 0.6
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 25
+      RewDropPoss: 0.4
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 1
+      RewDropPoss: 0.3
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 2
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 3
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 4
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 5
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 6
+  - type: 3
+    ChestBackGImg: {fileID: 21300000, guid: d9453a850defdee44bde856e9eb6ad28, type: 3}
+    ChestImg: {fileID: 21300000, guid: d63883ae5d5f19542b7698aa339645a4, type: 3}
+    ChestAnimDel: 0
+    RewsPosib:
+    - RewVal: 1000
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 1500
+      RewDropPoss: 0.8
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 20
+      RewDropPoss: 0.8
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 50
+      RewDropPoss: 0.6
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 20
+      RewDropPoss: 0.6
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 50
+      RewDropPoss: 0.4
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 2
+    - RewVal: 1
+      RewDropPoss: 0.25
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 3
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 4
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 5
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 6
+  - type: 4
+    ChestBackGImg: {fileID: 21300000, guid: d9453a850defdee44bde856e9eb6ad28, type: 3}
+    ChestImg: {fileID: 21300000, guid: d63883ae5d5f19542b7698aa339645a4, type: 3}
+    ChestAnimDel: 0
+    RewsPosib:
+    - RewVal: 2000
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 3000
+      RewDropPoss: 0.8
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 100
+      RewDropPoss: 0.8
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 200
+      RewDropPoss: 0.6
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 100
+      RewDropPoss: 0.6
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 200
+      RewDropPoss: 0.4
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 2
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 3
+    - RewVal: 1
+      RewDropPoss: 0.3
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 4
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 5
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 6
+  - type: 5
+    ChestBackGImg: {fileID: 21300000, guid: d9453a850defdee44bde856e9eb6ad28, type: 3}
+    ChestImg: {fileID: 21300000, guid: d63883ae5d5f19542b7698aa339645a4, type: 3}
+    ChestAnimDel: 0
+    RewsPosib:
+    - RewVal: 2000
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 3000
+      RewDropPoss: 0.8
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 100
+      RewDropPoss: 0.8
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 200
+      RewDropPoss: 0.6
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 100
+      RewDropPoss: 0.6
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 200
+      RewDropPoss: 0.4
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 2
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 3
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 4
+    - RewVal: 1
+      RewDropPoss: 0.3
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 5
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 6
+  - type: 6
+    ChestBackGImg: {fileID: 21300000, guid: d9453a850defdee44bde856e9eb6ad28, type: 3}
+    ChestImg: {fileID: 21300000, guid: d63883ae5d5f19542b7698aa339645a4, type: 3}
+    ChestAnimDel: 0
+    RewsPosib:
+    - RewVal: 2000
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 3000
+      RewDropPoss: 0.8
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 100
+      RewDropPoss: 0.8
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 200
+      RewDropPoss: 0.6
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 100
+      RewDropPoss: 0.6
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 200
+      RewDropPoss: 0.4
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 2
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 3
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 4
+    - RewVal: 1
+      RewDropPoss: 0.1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 5
+    - RewVal: 1
+      RewDropPoss: 0.3
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 1
+      ItemType: 1
+      RariItemType: 6
+  rarityData:
+  - RariItemType: 1
+    RarityImg: {fileID: 21300000, guid: 9d2e1d1c647bf8047afd59b2da5868f9, type: 3}
+    RarityColImg: {fileID: 21300000, guid: 8de2e1135d06dd54c9ebd6e59220ad71, type: 3}
+    RarityName: _Basic
+    MainRariCol: {r: 0.74509805, g: 0.7647059, b: 0.78039217, a: 1}
+    SecRariCol: {r: 0.92156863, g: 0.94509804, b: 0.94509804, a: 1}
+  - RariItemType: 2
+    RarityImg: {fileID: 21300000, guid: 55b5fd0e3f278e2449a64086abb8c0bd, type: 3}
+    RarityColImg: {fileID: 21300000, guid: b1e38a95cb1844f4b8c4eb75dba730b3, type: 3}
+    RarityName: _Rare
+    MainRariCol: {r: 0.6431373, g: 0.7529412, b: 0.07450981, a: 1}
+    SecRariCol: {r: 0.7411765, g: 0.85882354, b: 0.043137256, a: 1}
+  - RariItemType: 3
+    RarityImg: {fileID: 21300000, guid: bbf27a4981b685240a3785158ae6e6dd, type: 3}
+    RarityColImg: {fileID: 21300000, guid: d9453a850defdee44bde856e9eb6ad28, type: 3}
+    RarityName: _Epic
+    MainRariCol: {r: 0, g: 0.56078434, b: 1, a: 1}
+    SecRariCol: {r: 0.27058825, g: 0.6784314, b: 1, a: 1}
+  - RariItemType: 4
+    RarityImg: {fileID: 21300000, guid: 70e82073a76c7c24b882d632d9af1e68, type: 3}
+    RarityColImg: {fileID: 21300000, guid: 58b6b3a39443a254b8655df425e5e0df, type: 3}
+    RarityName: _Super Rare
+    MainRariCol: {r: 0.8862745, g: 0.23921569, b: 0.3019608, a: 1}
+    SecRariCol: {r: 0.9254902, g: 0.38039216, b: 0.4392157, a: 1}
+  - RariItemType: 5
+    RarityImg: {fileID: 21300000, guid: 48bf91d1a07e88c49b47a6c8f8d9d524, type: 3}
+    RarityColImg: {fileID: 21300000, guid: 67826517345c1804098aedd4e8a1d47f, type: 3}
+    RarityName: _Legendary
+    MainRariCol: {r: 0.38431373, g: 0, b: 0.93333334, a: 1}
+    SecRariCol: {r: 0.73333335, g: 0.5254902, b: 0.9882353, a: 1}
+  - RariItemType: 6
+    RarityImg: {fileID: 21300000, guid: 3d5c01a2132fc5e49934fe86ea5d337c, type: 3}
+    RarityColImg: {fileID: 21300000, guid: 7fbdbbeed3da4264abc687b3d80d4f28, type: 3}
+    RarityName: _Mythic
+    MainRariCol: {r: 0.90588236, g: 0.6627451, b: 0.1882353, a: 1}
+    SecRariCol: {r: 0.9019608, g: 0.7372549, b: 0.2627451, a: 1}
+  questsData:
+  - questType: 1
+    QuestTypeImage: {fileID: 21300000, guid: 5bae2c5b48af2ae43aeb7ec02630fbf1, type: 3}
+  - questType: 2
+    QuestTypeImage: {fileID: 21300000, guid: 396255acf4b76fd41bbd2b016dfa34a6, type: 3}
+  - questType: 3
+    QuestTypeImage: {fileID: 21300000, guid: 03800d130aedcea439f2fc8564b8fdc0, type: 3}
+  - questType: 4
+    QuestTypeImage: {fileID: 21300000, guid: 15bac7bd1e9aec34a8f5596bafe49304, type: 3}
+  - questType: 5
+    QuestTypeImage: {fileID: 21300000, guid: 5bae2c5b48af2ae43aeb7ec02630fbf1, type: 3}
+  - questType: 6
+    QuestTypeImage: {fileID: 21300000, guid: 4f3c05970b8c15b4cab94b3a50ee2cda, type: 3}
+  - questType: 7
+    QuestTypeImage: {fileID: 21300000, guid: 0ccccf1e63498164cba1101c58b6ede0, type: 3}
+  - questType: 8
+    QuestTypeImage: {fileID: 21300000, guid: dec6d3f63eea8dd47ad9486787a07cf1, type: 3}
+  - questType: 9
+    QuestTypeImage: {fileID: 21300000, guid: 2afb49c6bad09bd47b61aea9781cf715, type: 3}
+  - questType: 10
+    QuestTypeImage: {fileID: 0}
+  - questType: 11
+    QuestTypeImage: {fileID: 21300000, guid: 5d9e3f0edc0c35d4d99eb581e17eb041, type: 3}
+  - questType: 12
+    QuestTypeImage: {fileID: 21300000, guid: 8c7cb29ba1113804ea8ac7d3e0f7716e, type: 3}
+  GameLvlRewds:
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  - LvlRewd:
+    - RewVal: 20
+      RewDropPoss: 0
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+  LvlTypeIconsDatas:
+  - LvlType: 0
+    LvlTypeIcon: {fileID: 21300000, guid: 7a4312cf698ca1f4991eed4378ea2430, type: 3}
+  - LvlType: 1
+    LvlTypeIcon: {fileID: 21300000, guid: e993b0b07714f6f44bac8a6c295d1d58, type: 3}
+  - LvlType: 2
+    LvlTypeIcon: {fileID: 21300000, guid: 4750740861bfdd5459650e7bcbe540e8, type: 3}
+  - LvlType: 3
+    LvlTypeIcon: {fileID: 21300000, guid: d4d654764a52252408bbd0c2b8ff3d12, type: 3}
+  - LvlType: 4
+    LvlTypeIcon: {fileID: 21300000, guid: 7b9841f3809fb7243b93f310b6f3b9dd, type: 3}
+  - LvlType: 5
+    LvlTypeIcon: {fileID: 21300000, guid: 531fae871b6d6c94eaf6d4d55cd32007, type: 3}
+  - LvlType: 6
+    LvlTypeIcon: {fileID: 21300000, guid: d90efd252a83f99418f30264a8f0b3e3, type: 3}
+  - LvlType: 7
+    LvlTypeIcon: {fileID: 21300000, guid: 0a22578c6ae01234bb21de1cb89919ce, type: 3}
+  InGameEffData: []
+  InGameItemsData:
+  - Itemimg: {fileID: 21300000, guid: f6109816141c7204d8ea74300fc7de54, type: 3}
+    ItemName: Rune of Fury
+    ItemEffData: {fileID: 7346665712028030646, guid: 6284d884148e2b748994b9e0829611db, type: 3}
+    Itemtype: 1
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 13
+    EffVal: 1
+    ItemCD: 20
+    MaxTomeLvl: 0
+    TomeEffDatas: []
+  - Itemimg: {fileID: 21300000, guid: f6109816141c7204d8ea74300fc7de54, type: 3}
+    ItemName: Heartseed Totem
+    ItemEffData: {fileID: 7269264311124670067, guid: ad1db24257acea74a85df51afec8e6c1, type: 3}
+    Itemtype: 1
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 30
+    EffVal: 0.1
+    ItemCD: 10
+    MaxTomeLvl: 0
+    TomeEffDatas: []
+  - Itemimg: {fileID: 21300000, guid: 256e162bbd505d74ba6691e23d6bd9df, type: 3}
+    ItemName: Titan Core
+    ItemEffData: {fileID: 0}
+    Itemtype: 1
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 12
+    EffVal: 0.25
+    ItemCD: 20
+    MaxTomeLvl: 0
+    TomeEffDatas: []
+  - Itemimg: {fileID: 21300000, guid: 8e84410b8845a34439ef5e545f099799, type: 3}
+    ItemName: Windstep Emblem
+    ItemEffData: {fileID: 7534526662209145359, guid: 4d339bb0cf3fbda47894d87ddb787704, type: 3}
+    Itemtype: 1
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 12
+    EffVal: 0.15
+    ItemCD: 20
+    MaxTomeLvl: 0
+    TomeEffDatas: []
+  - Itemimg: {fileID: 21300000, guid: d40ba143cb0ceb7409d6b24f9306a205, type: 3}
+    ItemName: Frost Nova Orb
+    ItemEffData: {fileID: 2182957613299863422, guid: a003856329cdfd942b0be54d605afab3, type: 3}
+    Itemtype: 1
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 14
+    EffVal: 0.1
+    ItemCD: 20
+    MaxTomeLvl: 0
+    TomeEffDatas: []
+  - Itemimg: {fileID: 21300000, guid: 9c2c7641c63e36242bd7c814607f56ad, type: 3}
+    ItemName: Venom Larsh Sigil
+    ItemEffData: {fileID: 3397701672090628559, guid: 4ac98d851f3c2c04d983c63095e126ef, type: 3}
+    Itemtype: 1
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 15
+    EffVal: 0.05
+    ItemCD: 20
+    MaxTomeLvl: 0
+    TomeEffDatas: []
+  - Itemimg: {fileID: 21300000, guid: 47aa3a16c73e2b847b9a50e8555d3581, type: 3}
+    ItemName: Phantom Veil
+    ItemEffData: {fileID: 3397701672090628559, guid: 4ac98d851f3c2c04d983c63095e126ef, type: 3}
+    Itemtype: 1
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 11
+    EffVal: 0.05
+    ItemCD: 20
+    MaxTomeLvl: 0
+    TomeEffDatas: []
+  - Itemimg: {fileID: 21300000, guid: 153a8440f632d8548b40ee6d4c79ddba, type: 3}
+    ItemName: Blight Core
+    ItemEffData: {fileID: 8483822758507853440, guid: 2e70e5ee9e2a2fd47b021f44808e649b, type: 3}
+    Itemtype: 1
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 13
+    EffVal: 0.2
+    ItemCD: 20
+    MaxTomeLvl: 0
+    TomeEffDatas: []
+  - Itemimg: {fileID: 21300000, guid: 2c32380ed807d864383af4d2a779ebbd, type: 3}
+    ItemName: Aegis Relic
+    ItemEffData: {fileID: 4605318443447930518, guid: 39a8dcc7bc415554a9db05eabff98258, type: 3}
+    Itemtype: 1
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 12
+    EffVal: 0.4
+    ItemCD: 20
+    MaxTomeLvl: 0
+    TomeEffDatas: []
+  - Itemimg: {fileID: 21300000, guid: a7baa83317b7ab9408ee7f8322bd61d7, type: 3}
+    ItemName: Astral Trigger
+    ItemEffData: {fileID: 4605318443447930518, guid: 39a8dcc7bc415554a9db05eabff98258, type: 3}
+    Itemtype: 1
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 18
+    EffVal: 1
+    ItemCD: 20
+    MaxTomeLvl: 0
+    TomeEffDatas: []
+  tomesData:
+  - Itemimg: {fileID: 21300000, guid: 0629c17c1d4a94f4cada38bef666738a, type: 3}
+    ItemName: Renewal
+    ItemEffData: {fileID: 7876627823415780803, guid: 9597d24c8b4811b40a6372f2fbe702a4, type: 3}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 0
+      AddValPor: 0.05
+  - Itemimg: {fileID: 21300000, guid: b7bcaa17b73886742a4088ae8d62e1fd, type: 3}
+    ItemName: Vital
+    ItemEffData: {fileID: 7876627823415780803, guid: 10fa1589ed803d54e9443d33ee531a42, type: 3}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 1
+      AddValPor: 0.1
+  - Itemimg: {fileID: 21300000, guid: 06e8ebbdd3d01164b8a40c36c35e6029, type: 3}
+    ItemName: Fortify
+    ItemEffData: {fileID: 3408498001606751294, guid: 223b25e8b73857d41aa36eca30ecae8a, type: 3}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 2
+      AddValPor: 0.12
+  - Itemimg: {fileID: 21300000, guid: 71305d8026dfe0a4faf7f0d2a0ab1a6b, type: 3}
+    ItemName: Swift
+    ItemEffData: {fileID: 1352416308346058106, guid: d6b3d6b50e0f820468ce5fef8c09a978, type: 3}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 3
+      AddValPor: 0.15
+  - Itemimg: {fileID: 21300000, guid: ca4948595c706c945a75b148bc446913, type: 3}
+    ItemName: Wisdom
+    ItemEffData: {fileID: 6193255956400768132, guid: 3b80edef70bd4644eb8a9de76df02126, type: 3}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 4
+      AddValPor: 0.1
+  - Itemimg: {fileID: 21300000, guid: 50061944ecbe87b46aad0e6b7b221ee0, type: 3}
+    ItemName: Horde
+    ItemEffData: {fileID: 6193255956400768132, guid: 3b80edef70bd4644eb8a9de76df02126, type: 3}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 5
+      AddValPor: 0.035
+  - Itemimg: {fileID: 21300000, guid: 6cd3005ce57c2904cb2e9289af518a67, type: 3}
+    ItemName: Choice
+    ItemEffData: {fileID: 0}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 6
+      AddValPor: 1
+  - Itemimg: {fileID: 21300000, guid: cf23d8ada1dc3894f90d5ec4f3feae09, type: 3}
+    ItemName: Potential
+    ItemEffData: {fileID: 1036768868547250918, guid: a39b8422a598603418cf277cf4f6955b, type: 3}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 6
+      AddValPor: 0.1
+  - Itemimg: {fileID: 21300000, guid: 63bbbf77310007540972be1c35b633ff, type: 3}
+    ItemName: Velocity
+    ItemEffData: {fileID: 8292769639410442226, guid: 85ce446db8d78224281eb72e3aac13a4, type: 3}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 8
+      AddValPor: 0.15
+  - Itemimg: {fileID: 21300000, guid: f0fe488c1620b52439aa518e90cc1894, type: 3}
+    ItemName: Fury
+    ItemEffData: {fileID: 7175606113620740909, guid: b22df6f691ff9784da6f58a89b5b5851, type: 3}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 9
+      AddValPor: 0.1
+  - Itemimg: {fileID: 21300000, guid: 63bbbf77310007540972be1c35b633ff, type: 3}
+    ItemName: Frenzy
+    ItemEffData: {fileID: 8292769639410442226, guid: 85ce446db8d78224281eb72e3aac13a4, type: 3}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 10
+      AddValPor: 0.1
+  - Itemimg: {fileID: 21300000, guid: 203e0bb54832fd44798f1ff8ebd839b5, type: 3}
+    ItemName: Split
+    ItemEffData: {fileID: 0}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 11
+      AddValPor: 1
+  - Itemimg: {fileID: 21300000, guid: 96d0233cdf030774b8b84884b0b08d63, type: 3}
+    ItemName: Persist
+    ItemEffData: {fileID: 190103725389447142, guid: 0e6b15f2830b4004996b3717371e9d93, type: 3}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 12
+      AddValPor: 0.15
+  - Itemimg: {fileID: 21300000, guid: 0d8de31919c8c1f4dac9e0dfc36f5fdc, type: 3}
+    ItemName: Amplify
+    ItemEffData: {fileID: 3933897286714552058, guid: c9c19532572aa7f4e868f273ec1fc3e9, type: 3}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 13
+      AddValPor: 0.1
+  - Itemimg: {fileID: 21300000, guid: 01a11302ff083234cb3baf3075f76fd8, type: 3}
+    ItemName: Recharge
+    ItemEffData: {fileID: 7413535659411905702, guid: 9fea5afed453b714bbb4d494ff2f8a8f, type: 3}
+    Itemtype: 2
+    EffBaseVal: 0
+    InGametype: 0
+    ItemCost: 0
+    EffVal: 0
+    ItemCD: 0
+    MaxTomeLvl: 4
+    TomeEffDatas:
+    - TomeName: 14
+      AddValPor: 0.1
+  Acts:
+  - {fileID: 11400000, guid: 4adbd6dbf0b05b349b900c938af77ffa, type: 2}
+  - {fileID: 11400000, guid: 5f011a9991a0ccf42a6353a7a4d847e0, type: 2}
+  effTypeData:
+  - EffType: 0
+    EffImg: {fileID: 21300000, guid: d56537b1918d03c47825bd2d71308e69, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 7ee6fc4b2c608124cb1868d377e564f6, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 1
+    EffImg: {fileID: 21300000, guid: 2acdd93529876cc4d8bb5e64d08665b7, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 3bedbf124e5370344a95b7539dce9094, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 2
+    EffImg: {fileID: 21300000, guid: 0f7f8f75ee2188a4e8498f6dcd8ca0f3, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: a0340b6a72e41a74c8789c9e2dd1a82a, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 3
+    EffImg: {fileID: 21300000, guid: fd38c78ce8fb8144591a93f753a53dae, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 1877db2837ef3694eaa881f11366448f, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 4
+    EffImg: {fileID: 21300000, guid: 170ccedfaaca4f241b53066aed2fe99c, type: 3}
+    IsMATEff: 0
+    EffectMAT: {fileID: 0}
+    IsVFXEff: 1
+    EffVFX: {fileID: 7729855435625165630, guid: 8b664110a322348408ea8c2f5874ffcd, type: 3}
+    Effect: {fileID: 0}
+  - EffType: 7
+    EffImg: {fileID: 21300000, guid: 7669cb3985e077e4ea1599e552e2f392, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 1d61216a74f51934bb7b982c2af1a609, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 8
+    EffImg: {fileID: 21300000, guid: a386c4c5ea3e64b418e01da1f904f31e, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 34a118aa7d25b9d489e665c4f2607a78, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 10
+    EffImg: {fileID: 21300000, guid: 0f02bced36eabd04099c785b214616c0, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 6dfb3033bbb9f3a42a3ac19b4a848bcb, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 12
+    EffImg: {fileID: 21300000, guid: 14ca68fd27eff1747a1c8ee1ba8e727a, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: b0893871a7ab18248a2b74686eb7184d, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 13
+    EffImg: {fileID: 21300000, guid: 35f0eb4edd8a6624e8f95dec711f6454, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: d8066bdc28eae164380f2c201f96d955, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 14
+    EffImg: {fileID: 21300000, guid: 46b1063f61a4f824cb18ef102361dd09, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 3a242b8ca66bb2e448aa4a8c2fd335e8, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 15
+    EffImg: {fileID: 21300000, guid: 081a628c1059b9a4982d630ef0c245b8, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 8d8f858cd990ffa4b8114e157a50f9a7, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 16
+    EffImg: {fileID: 21300000, guid: d43456d27b86e4041be9c044136f917e, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 8082ba78327e24a4aba832aafccc8ad2, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 19
+    EffImg: {fileID: 21300000, guid: de0bf85ec1915954aa7154365c76485f, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 13ebabfa59f5bce4cbbb52717be1e8c1, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 20
+    EffImg: {fileID: 21300000, guid: a3a18eed3bc5108419b0a5143ae14f9c, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: e5d9de921accaf945bcc388aede2534f, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 21
+    EffImg: {fileID: 21300000, guid: 992ac8697b37ed14c97613342b510ee1, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 569b405949a255f4f95a0cda36bdf05b, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 22
+    EffImg: {fileID: 21300000, guid: 6aba8840db695f04197e2181738d31d0, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 1f27bda011ef20d4db1744007995e526, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 23
+    EffImg: {fileID: 21300000, guid: 1cb66da084eadaa409273794e0796ab5, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 326c72789ad15a24bbc9e9541f8d2bfa, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  - EffType: 17
+    EffImg: {fileID: 21300000, guid: bfde04fbbc4f9ad4999879591460db04, type: 3}
+    IsMATEff: 1
+    EffectMAT: {fileID: 2100000, guid: 730dd0b8fc662e64182a5d111a1c3d0a, type: 2}
+    IsVFXEff: 0
+    EffVFX: {fileID: 0}
+    Effect: {fileID: 0}
+  AddWrldLvlEff: {fileID: 5147106697704604361, guid: af0547a224a89ef478c8b9ae57c60c53, type: 3}
+  AddHpEff: {fileID: 1639988023173743274, guid: 2bd62a3077509104a95e21c757468306, type: 3}
+  AddFreezeEff: {fileID: 328700659187706613, guid: c49bef90414f073408f050387f8de8ce, type: 3}
+  FreezeMovEff: {fileID: 548079382570769510, guid: e96da32b4faf7b444abd5439b8b8870c, type: 3}
+  inGameSFX:
+  - SFXType: 0
+    SFX: {fileID: 8300000, guid: 47e0093c644b3d042815e513b89671f8, type: 3}
+    InterEff: {fileID: 5241453270447130782, guid: 7993666ec1b7d9444a8241962a58da26, type: 3}
+  - SFXType: 1
+    SFX: {fileID: 8300000, guid: 85cda8aa559bfc74e9eb8f7ad41bec92, type: 3}
+    InterEff: {fileID: 4831914860002921030, guid: d8867adaa24666a4394cc9dd542d4ba6, type: 3}
+  - SFXType: 7
+    SFX: {fileID: 8300000, guid: be37dbf283b36084aa0d5c70f2a23ebd, type: 3}
+    InterEff: {fileID: 0}
+  - SFXType: 6
+    SFX: {fileID: 8300000, guid: 7b6c28b76af3c854a966e7bcd1343a4c, type: 3}
+    InterEff: {fileID: 0}
+  - SFXType: 2
+    SFX: {fileID: 8300000, guid: 179487f21aadc694395256841002c6ee, type: 3}
+    InterEff: {fileID: 8515611767326993742, guid: ca45c68de0c60374c811c9ae97db528b, type: 3}
+  - SFXType: 3
+    SFX: {fileID: 8300000, guid: a2d35d000406d964f813fbf7564bbff7, type: 3}
+    InterEff: {fileID: 8515611767326993742, guid: ca45c68de0c60374c811c9ae97db528b, type: 3}
+  - SFXType: 5
+    SFX: {fileID: 8300000, guid: 6154896fce651254d87f3a20f5dab4e5, type: 3}
+    InterEff: {fileID: 0}
+  - SFXType: 8
+    SFX: {fileID: 8300000, guid: b3fce6167e287914f8ecc2f2e5f6c91c, type: 3}
+    InterEff: {fileID: 0}

@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e37e271edca118149b52745115ffc72a, type: 3}
+  m_Name: W2 BossLvl
+  m_EditorClassIdentifier: 
+  Leveltype: 3
+  SceneName: W2 BossLvl
+  levelNum: 9
+  PhaseNum: 2
+  LvlImg: {fileID: 21300000, guid: 2ecc93eb67765ed4a9947f1c357be96a, type: 3}
+  LvlBackGImg: {fileID: 21300000, guid: 16c85c52884d9af4183ca873b04ba936, type: 3}
+  LvlObjectsImg: {fileID: 21300000, guid: d8d6ad0de28ea5f468a91fac4a565fce, type: 3}
+  ExploRateCount: 0
+  LvlMusic: {fileID: 8300000, guid: c2852ebf9c9425c428990c9bcb9a1e9e, type: 3}
+  OnAttLvlMusic: {fileID: 8300000, guid: 5c02c98f8059e83489373a4d98967510, type: 3}
+  LevStarsDetails:
+    StarslevelType: 0
+    HpLeveldet:
+      Star1HpVal: 0
+      Star2HpVal: 0
+      Star3HpVal: 0
+    TimeLevelDet:
+      Star1Time: 0
+      Star2Time: 0
+      Star3Time: 0
+    KillModeDet:
+      Star1KillVal: 0
+      Star2KillVal: 0
+      Star3KillVal: 0
+    ObjHpData:
+      Star1HpVal: 0
+      Star2HpVal: 0
+      Star3HpVal: 0
+  domainData:
+    LvlDataName: 
+    LvlDataImg: {fileID: 0}
+    InDomEnemies: []
+    lvlsData: []
+  BossData:
+    LvlDataName: Layla
+    LvlDataImg: {fileID: 21300000, guid: e525e8e303af70543b8b5718d85c1830, type: 3}
+    InDomEnemies: []
+    lvlsData:
+    - LvlName: Layla (Lvl 30)
+      EnemiesLvl: 30
+      LvlRew:
+      - RewVal: 15
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+      - RewVal: 100
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 3
+        RariItemType: 0
+    - LvlName: Layla (Lvl 40)
+      EnemiesLvl: 40
+      LvlRew:
+      - RewVal: 30
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+      - RewVal: 200
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 3
+        RariItemType: 0
+    - LvlName: Layla (Lvl 50)
+      EnemiesLvl: 50
+      LvlRew:
+      - RewVal: 60
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+      - RewVal: 400
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 3
+        RariItemType: 0
+    - LvlName: Layla (Lvl 60)
+      EnemiesLvl: 60
+      LvlRew:
+      - RewVal: 150
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+      - RewVal: 800
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 3
+        RariItemType: 0

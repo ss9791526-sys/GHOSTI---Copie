@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e37e271edca118149b52745115ffc72a, type: 3}
+  m_Name: W1 Surv Lvl
+  m_EditorClassIdentifier: 
+  Leveltype: 5
+  SceneName: W1 Survive Level
+  levelNum: 1
+  PhaseNum: 1
+  LvlImg: {fileID: 21300000, guid: 728b899defb270e4bae198e63e3aead4, type: 3}
+  LvlBackGImg: {fileID: 21300000, guid: 66d656a54a2e8664f821738ff03accec, type: 3}
+  LvlObjectsImg: {fileID: 21300000, guid: 0702a82dcc53d7941b534d3be2c9cf40, type: 3}
+  ExploRateCount: 0
+  LvlMusic: {fileID: 8300000, guid: 60da783e2674efd4a8c7a3ecbf07eab4, type: 3}
+  OnAttLvlMusic: {fileID: 0}
+  LevStarsDetails:
+    StarslevelType: 0
+    HpLeveldet:
+      Star1HpVal: 0
+      Star2HpVal: 0
+      Star3HpVal: 0
+    TimeLevelDet:
+      Star1Time: 0
+      Star2Time: 0
+      Star3Time: 0
+    KillModeDet:
+      Star1KillVal: 0
+      Star2KillVal: 0
+      Star3KillVal: 0
+    ObjHpData:
+      Star1HpVal: 0
+      Star2HpVal: 0
+      Star3HpVal: 0
+  domainData:
+    LvlDataName: 
+    LvlDataImg: {fileID: 0}
+    InDomEnemies: []
+    lvlsData: []
+  BossData:
+    LvlDataName: 
+    LvlDataImg: {fileID: 0}
+    InDomEnemies: []
+    lvlsData: []

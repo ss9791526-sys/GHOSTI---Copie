@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63817d93022759543b57e795c78efe11, type: 3}
+  m_Name: LocalizationSettings
+  m_EditorClassIdentifier: 
+  TableId: 1eUfpaZoj00Dl-_Pf_DvPpe04_GntWDu53mFFdAulgD0
+  Sheets:
+  - Name: Welcome Page
+    Id: 0
+    TextAsset: {fileID: 0}
+  SaveFolder: {fileID: 102900000, guid: 4777ae8b3d06a024a92e32cea2266783, type: 3}

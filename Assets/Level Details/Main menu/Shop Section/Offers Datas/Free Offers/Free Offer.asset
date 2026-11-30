@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccb8c07013e04d74cba4aa57c639496a, type: 3}
+  m_Name: Free Offer
+  m_EditorClassIdentifier: 
+  BackGImg: {fileID: 21300000, guid: 75ce950dda97f3b42b2149115a4bab22, type: 3}
+  OfferDescr: Free Item
+  ItemsRew:
+  - RewVal: 200
+    ItemDataType: 0
+    ChestType: 0
+    rewItemType: 0
+    ItemType: 0
+    RariItemType: 0
+  - RewVal: 200
+    ItemDataType: 0
+    ChestType: 0
+    rewItemType: 0
+    ItemType: 0
+    RariItemType: 0
+  CostType: 0
+  CostData:
+    cost: 0
+    costType: 0
+    itemType: 0
+    RariItem: 0
+  IsPromoOffer: 0
+  PromoPor: 0
+  TimeType: 0
+  OfferDur: 1

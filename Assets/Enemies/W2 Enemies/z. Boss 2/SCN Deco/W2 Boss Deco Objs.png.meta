@@ -1,0 +1,1521 @@
+fileFormatVersion: 2
+guid: 8f4ba4b03b4a7824288ae9f1671fa67d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8215886703537250918
+    second: W2 Boss Deco Objs_0
+  - first:
+      213: 4485226948564604666
+    second: W2 Boss Deco Objs_1
+  - first:
+      213: -1866408095089259352
+    second: W2 Boss Deco Objs_2
+  - first:
+      213: 601201165499361120
+    second: W2 Boss Deco Objs_3
+  - first:
+      213: 7963160990108790726
+    second: W2 Boss Deco Objs_4
+  - first:
+      213: 5473412239832925749
+    second: W2 Boss Deco Objs_5
+  - first:
+      213: 7633338136196598372
+    second: W2 Boss Deco Objs_6
+  - first:
+      213: -2297354935444068977
+    second: W2 Boss Deco Objs_7
+  - first:
+      213: -6788219112199958398
+    second: W2 Boss Deco Objs_8
+  - first:
+      213: 5288453653930546531
+    second: W2 Boss Deco Objs_9
+  - first:
+      213: 5534111662027173195
+    second: W2 Boss Deco Objs_10
+  - first:
+      213: 388702394181782830
+    second: W2 Boss Deco Objs_11
+  - first:
+      213: 2051560367059365852
+    second: W2 Boss Deco Objs_12
+  - first:
+      213: -6554450208108704302
+    second: W2 Boss Deco Objs_13
+  - first:
+      213: -849369856544299228
+    second: W2 Boss Deco Objs_14
+  - first:
+      213: 7278065096368074870
+    second: W2 Boss Deco Objs_15
+  - first:
+      213: 2157311721740124237
+    second: W2 Boss Deco Objs_16
+  - first:
+      213: -3629423085751616428
+    second: W2 Boss Deco Objs_17
+  - first:
+      213: -3933388323060240419
+    second: W2 Boss Deco Objs_18
+  - first:
+      213: 5686577126139085107
+    second: W2 Boss Deco Objs_19
+  - first:
+      213: -7587584627403951584
+    second: W2 Boss Deco Objs_20
+  - first:
+      213: 1732178589923723583
+    second: W2 Boss Deco Objs_21
+  - first:
+      213: -6357300733657376739
+    second: W2 Boss Deco Objs_22
+  - first:
+      213: -9044824299351590734
+    second: W2 Boss Deco Objs_23
+  - first:
+      213: -8032005273951572831
+    second: W2 Boss Deco Objs_24
+  - first:
+      213: 2550002186196546338
+    second: W2 Boss Deco Objs_25
+  - first:
+      213: 7909392008345775125
+    second: W2 Boss Deco Objs_26
+  - first:
+      213: -5666058394215608032
+    second: W2 Boss Deco Objs_27
+  - first:
+      213: 1620956396736257288
+    second: W2 Boss Deco Objs_28
+  - first:
+      213: -572642195246801942
+    second: W2 Boss Deco Objs_29
+  - first:
+      213: 1175643881519442138
+    second: W2 Boss Deco Objs_30
+  - first:
+      213: -2218943832075875472
+    second: W2 Boss Deco Objs_31
+  - first:
+      213: -8788535110533425082
+    second: W2 Boss Deco Objs_32
+  - first:
+      213: 8161820957780996195
+    second: W2 Boss Deco Objs_33
+  - first:
+      213: 909584610795093602
+    second: W2 Boss Deco Objs_34
+  - first:
+      213: -731122306860879717
+    second: W2 Boss Deco Objs_35
+  - first:
+      213: -2993333167946336008
+    second: W2 Boss Deco Objs_36
+  - first:
+      213: 2189191061567752717
+    second: W2 Boss Deco Objs_37
+  - first:
+      213: -7672491982432849115
+    second: W2 Boss Deco Objs_38
+  - first:
+      213: -6576274597377374870
+    second: W2 Boss Deco Objs_39
+  - first:
+      213: 5523218819250592282
+    second: W2 Boss Deco Objs_40
+  - first:
+      213: 8180089286438487682
+    second: W2 Boss Deco Objs_41
+  - first:
+      213: 6753890169929310594
+    second: W2 Boss Deco Objs_42
+  - first:
+      213: -4234810592342637765
+    second: W2 Boss Deco Objs_43
+  - first:
+      213: -3210148427527671193
+    second: W2 Boss Deco Objs_44
+  - first:
+      213: -7327752225875523614
+    second: W2 Boss Deco Objs_45
+  - first:
+      213: 2426195332462572635
+    second: W2 Boss Deco Objs_46
+  - first:
+      213: 5201977153616966442
+    second: W2 Boss Deco Objs_47
+  - first:
+      213: -732459566536023687
+    second: W2 Boss Deco Objs_48
+  - first:
+      213: 678996264354991864
+    second: W2 Boss Deco Objs_49
+  - first:
+      213: 4154456067708537339
+    second: W2 Boss Deco Objs_50
+  - first:
+      213: 8365535838139268010
+    second: W2 Boss Deco Objs_51
+  - first:
+      213: 4152875373159045794
+    second: W2 Boss Deco Objs_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 148
+        width: 68
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9d9ec0a29e4bfd80800000000000000
+      internalID: -8215886703537250918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 149
+        width: 78
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5, y: 0.45}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af6d33e552abe3e30800000000000000
+      internalID: 4485226948564604666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_2
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 149
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ac8a46e9bf2916e0800000000000000
+      internalID: -1866408095089259352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_3
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 148
+        width: 24
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 067e3245645e75800800000000000000
+      internalID: 601201165499361120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_4
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 144
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cfaea8dab4d28e60800000000000000
+      internalID: 7963160990108790726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_5
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 144
+        width: 42
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5364488ce6775fb40800000000000000
+      internalID: 5473412239832925749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_6
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 144
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46ac07a77901fe960800000000000000
+      internalID: 7633338136196598372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_7
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 114
+        width: 65
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f85adddabd72e10e0800000000000000
+      internalID: -2297354935444068977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_8
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 112
+        width: 27
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.45}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 280ddc7dea66bc1a0800000000000000
+      internalID: -6788219112199958398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_9
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 112
+        width: 34
+        height: 35
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36595ad249c546940800000000000000
+      internalID: 5288453653930546531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_10
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 111
+        width: 24
+        height: 33
+      alignment: 9
+      pivot: {x: 0.5, y: 0.55}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4de9725c3d1dcc40800000000000000
+      internalID: 5534111662027173195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_11
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 122
+        width: 37
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d8c80a4c2f46500800000000000000
+      internalID: 388702394181782830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_12
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 123
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdfe7d1c84b987c10800000000000000
+      internalID: 2051560367059365852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_13
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 122
+        width: 33
+        height: 21
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dd02bf334ae905a0800000000000000
+      internalID: -6554450208108704302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_14
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 123
+        width: 33
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 427a0c99d9e6634f0800000000000000
+      internalID: -849369856544299228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_15
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 122
+        width: 34
+        height: 21
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6703031f4a1e00560800000000000000
+      internalID: 7278065096368074870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_16
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 127
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d404b1cb49f40fd10800000000000000
+      internalID: 2157311721740124237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_17
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 124
+        width: 13
+        height: 19
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45c3c2adee2b1adc0800000000000000
+      internalID: -3629423085751616428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_18
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 80
+        width: 48
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddf2350092cc969c0800000000000000
+      internalID: -3933388323060240419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_19
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 79
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 331c16774c7caee40800000000000000
+      internalID: 5686577126139085107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_20
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 79
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0227f5c6bfb73b690800000000000000
+      internalID: -7587584627403951584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_21
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 79
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f39c0f3004fe90810800000000000000
+      internalID: 1732178589923723583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_22
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 80
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1895084aa456c7a0800000000000000
+      internalID: -6357300733657376739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_23
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 79
+        width: 25
+        height: 29
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b8b355a8345a7280800000000000000
+      internalID: -9044824299351590734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_24
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 102
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ac6d0c32c5988090800000000000000
+      internalID: -8032005273951572831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_25
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 103
+        width: 34
+        height: 18
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 223f6b45a7d636320800000000000000
+      internalID: 2550002186196546338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_26
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 104
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51c63c6302ec3cd60800000000000000
+      internalID: 7909392008345775125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_27
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 104
+        width: 11
+        height: 18
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 021982819ed1e51b0800000000000000
+      internalID: -5666058394215608032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_28
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 104
+        width: 10
+        height: 18
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80d9cdf214bce7610800000000000000
+      internalID: 1620956396736257288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_29
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 105
+        width: 10
+        height: 17
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeb1ae815f09d08f0800000000000000
+      internalID: -572642195246801942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_30
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 104
+        width: 11
+        height: 18
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad8e354a1e9b05010800000000000000
+      internalID: 1175643881519442138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_31
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 104
+        width: 19
+        height: 17
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07bc298575ab431e0800000000000000
+      internalID: -2218943832075875472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_32
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 104
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6485b9071e9d80680800000000000000
+      internalID: -8788535110533425082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_33
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 103
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 360ffdcfaec944170800000000000000
+      internalID: 8161820957780996195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_34
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 79
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26e7a93626e7f9c00800000000000000
+      internalID: 909584610795093602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_35
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 82
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b907134b2288ad5f0800000000000000
+      internalID: -731122306860879717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_36
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 81
+        width: 39
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f8f926d75b8576d0800000000000000
+      internalID: -2993333167946336008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_37
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 83
+        width: 12
+        height: 18
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0ac432fba1916e10800000000000000
+      internalID: 2189191061567752717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_38
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 83
+        width: 14
+        height: 19
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 523be0d4135d58590800000000000000
+      internalID: -7672491982432849115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_39
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 82
+        width: 32
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6585e5a8116cb4a0800000000000000
+      internalID: -6576274597377374870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_40
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 52
+        width: 25
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1a1f2ab04a66ac40800000000000000
+      internalID: 5523218819250592282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_41
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 52
+        width: 19
+        height: 25
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2860525bdd3858170800000000000000
+      internalID: 8180089286438487682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_42
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 52
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 281a3ae6353aabd50800000000000000
+      internalID: 6753890169929310594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_43
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 51
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b330b58043eea35c0800000000000000
+      internalID: -4234810592342637765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_44
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 59
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7623fe463034373d0800000000000000
+      internalID: -3210148427527671193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_45
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 59
+        width: 15
+        height: 19
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e78c96bc289e4a90800000000000000
+      internalID: -7327752225875523614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_46
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 59
+        width: 46
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b547423ecc39ba120800000000000000
+      internalID: 2426195332462572635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_47
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 59
+        width: 19
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a237903f8a2213840800000000000000
+      internalID: 5201977153616966442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_48
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 59
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 971a84ca7e7c5d5f0800000000000000
+      internalID: -732459566536023687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_49
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 59
+        width: 22
+        height: 21
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fe42b441874c6900800000000000000
+      internalID: 678996264354991864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_50
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 59
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf9cbb648c797a930800000000000000
+      internalID: 4154456067708537339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_51
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 51
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aab3714b58a581470800000000000000
+      internalID: 8365535838139268010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W2 Boss Deco Objs_52
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 51
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aadc95262af1a930800000000000000
+      internalID: 4152875373159045794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      W2 Boss Deco Objs_0: -8215886703537250918
+      W2 Boss Deco Objs_1: 4485226948564604666
+      W2 Boss Deco Objs_10: 5534111662027173195
+      W2 Boss Deco Objs_11: 388702394181782830
+      W2 Boss Deco Objs_12: 2051560367059365852
+      W2 Boss Deco Objs_13: -6554450208108704302
+      W2 Boss Deco Objs_14: -849369856544299228
+      W2 Boss Deco Objs_15: 7278065096368074870
+      W2 Boss Deco Objs_16: 2157311721740124237
+      W2 Boss Deco Objs_17: -3629423085751616428
+      W2 Boss Deco Objs_18: -3933388323060240419
+      W2 Boss Deco Objs_19: 5686577126139085107
+      W2 Boss Deco Objs_2: -1866408095089259352
+      W2 Boss Deco Objs_20: -7587584627403951584
+      W2 Boss Deco Objs_21: 1732178589923723583
+      W2 Boss Deco Objs_22: -6357300733657376739
+      W2 Boss Deco Objs_23: -9044824299351590734
+      W2 Boss Deco Objs_24: -8032005273951572831
+      W2 Boss Deco Objs_25: 2550002186196546338
+      W2 Boss Deco Objs_26: 7909392008345775125
+      W2 Boss Deco Objs_27: -5666058394215608032
+      W2 Boss Deco Objs_28: 1620956396736257288
+      W2 Boss Deco Objs_29: -572642195246801942
+      W2 Boss Deco Objs_3: 601201165499361120
+      W2 Boss Deco Objs_30: 1175643881519442138
+      W2 Boss Deco Objs_31: -2218943832075875472
+      W2 Boss Deco Objs_32: -8788535110533425082
+      W2 Boss Deco Objs_33: 8161820957780996195
+      W2 Boss Deco Objs_34: 909584610795093602
+      W2 Boss Deco Objs_35: -731122306860879717
+      W2 Boss Deco Objs_36: -2993333167946336008
+      W2 Boss Deco Objs_37: 2189191061567752717
+      W2 Boss Deco Objs_38: -7672491982432849115
+      W2 Boss Deco Objs_39: -6576274597377374870
+      W2 Boss Deco Objs_4: 7963160990108790726
+      W2 Boss Deco Objs_40: 5523218819250592282
+      W2 Boss Deco Objs_41: 8180089286438487682
+      W2 Boss Deco Objs_42: 6753890169929310594
+      W2 Boss Deco Objs_43: -4234810592342637765
+      W2 Boss Deco Objs_44: -3210148427527671193
+      W2 Boss Deco Objs_45: -7327752225875523614
+      W2 Boss Deco Objs_46: 2426195332462572635
+      W2 Boss Deco Objs_47: 5201977153616966442
+      W2 Boss Deco Objs_48: -732459566536023687
+      W2 Boss Deco Objs_49: 678996264354991864
+      W2 Boss Deco Objs_5: 5473412239832925749
+      W2 Boss Deco Objs_50: 4154456067708537339
+      W2 Boss Deco Objs_51: 8365535838139268010
+      W2 Boss Deco Objs_52: 4152875373159045794
+      W2 Boss Deco Objs_6: 7633338136196598372
+      W2 Boss Deco Objs_7: -2297354935444068977
+      W2 Boss Deco Objs_8: -6788219112199958398
+      W2 Boss Deco Objs_9: 5288453653930546531
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

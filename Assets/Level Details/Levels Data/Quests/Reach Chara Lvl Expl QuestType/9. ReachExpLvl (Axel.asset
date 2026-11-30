@@ -1,0 +1,254 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 143dc464fac9df44da39e4c0d69b5bd2, type: 3}
+  m_Name: 9. ReachExpLvl (Axel
+  m_EditorClassIdentifier: 
+  QuestData:
+  - requiredAmount: 10
+    Rewards:
+    - RewVal: 500
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 4
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 20
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 50
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 3
+      RariItemType: 0
+    IsReachQuest: 0
+  - requiredAmount: 20
+    Rewards:
+    - RewVal: 1000
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 15
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 50
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 150
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 3
+      RariItemType: 0
+    IsReachQuest: 0
+  - requiredAmount: 30
+    Rewards:
+    - RewVal: 2000
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 10
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 100
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 400
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 3
+      RariItemType: 0
+    IsReachQuest: 0
+  - requiredAmount: 40
+    Rewards:
+    - RewVal: 3000
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 15
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 250
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 1000
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 3
+      RariItemType: 0
+    IsReachQuest: 0
+  - requiredAmount: 50
+    Rewards:
+    - RewVal: 6000
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 20
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 500
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 2000
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 3
+      RariItemType: 0
+    IsReachQuest: 0
+  - requiredAmount: 60
+    Rewards:
+    - RewVal: 15000
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 0
+      RariItemType: 0
+    - RewVal: 30
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 2
+      RariItemType: 0
+    - RewVal: 1000
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 1
+      RariItemType: 0
+    - RewVal: 5000
+      RewDropPoss: 1
+      RewItemsPoss: []
+      ItemDataType: 0
+      ChestType: 0
+      rewItemType: 0
+      ItemType: 3
+      RariItemType: 0
+    IsReachQuest: 0
+  questType: 10
+  TypesForBelowData: 1
+  killType: 2
+  EnemyToKillData: {fileID: 0}
+  PlayerToKillWithData: {fileID: 0}
+  IsKillInLvlType: 0
+  KillLvlType: 
+  KillActData: {fileID: 0}
+  damType: 2
+  CharaToDamWith: {fileID: 0}
+  EneToMakeDamData: {fileID: 0}
+  IsDamInLvlType: 0
+  DamLvlType: 
+  DamActData: {fileID: 0}
+  CharaToUnLockData: {fileID: 0}
+  CharaExpData: {fileID: 11400000, guid: bdd2f3acefd88ca4e954780e70135e20, type: 2}
+  LvlToFinishType: 0
+  LvlTypeToReach: 0
+  ActData: {fileID: 0}
+  NpcData: {fileID: 0}
+  NpcTalkLvData: {fileID: 0}
+  MissData: {fileID: 0}
+  MissLvlData: {fileID: 0}
+  UpgCharaData: {fileID: 0}
+  lvlData: {fileID: 0}
+  IsReached: 0
+  ClaimedRew: 0
+  CurrProg: 0
+  ClaimQuestNum: 0

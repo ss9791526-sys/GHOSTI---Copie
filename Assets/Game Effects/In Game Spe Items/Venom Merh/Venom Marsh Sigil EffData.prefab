@@ -1,0 +1,1362 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1317086929426785520
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3303448509142735172}
+  - component: {fileID: 3397701672090628559}
+  - component: {fileID: 978447816851455650}
+  m_Layer: 0
+  m_Name: Venom Marsh Sigil EffData
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3303448509142735172
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1317086929426785520}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -30.1, y: -27.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 905007314626335877}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3397701672090628559
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1317086929426785520}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b57d153c884a914bb9c52fc4065cb54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ObjData: {fileID: 0}
+  targetType: 3
+  NorAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet:
+    - AttDelay: 0
+      AttDur: 0
+      attackMovSys: 0
+      DemoData:
+        demoClass:
+          WeaponFirePoint: {fileID: 0}
+          aimType: 0
+          AttRange: 0
+          LineDetTargets:
+            serializedVersion: 2
+            m_Bits: 0
+          faceTargType: 0
+          buildType: 0
+          BuildSize: {x: 0, y: 0}
+        DemoData: []
+      slowMotData:
+        IsSlowMotionAtt: 0
+        ObstLayers:
+          serializedVersion: 2
+          m_Bits: 0
+        slowMotType: 0
+        CirCol: {fileID: 0}
+        SlowBoxCol: {fileID: 0}
+      AttSFX: {fileID: 0}
+      AttDatas:
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 1
+        AttackPoint: {fileID: 905007314626335877}
+        AttackEff: {fileID: 0}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 0
+        AttTag: 
+        bulletPrefab: {fileID: 0}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 9058149546912513496}
+        ZoneRange: 0
+        EffSys: {fileID: 0}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+      - AttKeyData: 
+        shakeData:
+          CanShake: 0
+          ShakeVal: 0
+        attackType: 4
+        AttackPoint: {fileID: 905007314626335877}
+        AttackEff: {fileID: 0}
+        HitEff: {fileID: 0}
+        HitSFX: {fileID: 0}
+        IsMultTargEff: 0
+        AttTag: 
+        bulletPrefab: {fileID: 0}
+        ZoneDamtype: 0
+        ZoneEffects: {fileID: 0}
+        ZoneRange: 0
+        EffSys: {fileID: 978447816851455650}
+        laserAttData:
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          LaserLength: 0
+          LaserAddMul: 0
+          LaserRange: 0
+          HitEff: {fileID: 0}
+          LaserMAT: {fileID: 0}
+          EffData: {fileID: 0}
+        DashDet:
+          DashBoxCol: {fileID: 0}
+          IsCantMovInDash: 0
+          DashTime: 0
+          DashSpeed: 0
+          dashType: 0
+          InterEffDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        TransfTime: 0
+        PhyDamDetails:
+          ShowRangeInGame: 0
+          PhyDamGloRange: 0
+          PhyDamType: 0
+          FirstDetRange: {x: 0, y: 0}
+          FirstcolliderDistance: 0
+          DamDet: {fileID: 0}
+          TargetLayers:
+            serializedVersion: 2
+            m_Bits: 0
+          ObstLayers:
+            serializedVersion: 2
+            m_Bits: 0
+        BuildObj: {fileID: 0}
+        ObjType: 0
+        IsCanReturnToThisChara: 0
+        TransObj: {fileID: 0}
+        CallObject: {fileID: 0}
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  AttDetail:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  CallAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  EneXNPCAttData:
+    attRangeData: []
+  DemoAttData:
+    CallAttackNameKey: 
+    RangeSys: 0
+    AttackCondi:
+      IsCondiAtt: 0
+      IsHpCondi: 0
+      IsInfXSupVal: 0
+      HpValCondi: 0
+      IsOnGrass: 0
+      IsOnMov: 0
+      IsAllAttObjsDestroyed: 0
+    RangeData:
+      TargAttackondi:
+        IsCondiAtt: 0
+        IsHpCondi: 0
+        IsInfXSupVal: 0
+        HpValCondi: 0
+        IsOnGrass: 0
+        IsOnMov: 0
+        IsAllAttObjsDestroyed: 0
+      targetType: 0
+      AttackRange: 0
+      TargetLayer:
+        serializedVersion: 2
+        m_Bits: 0
+      ObstLayers:
+        serializedVersion: 2
+        m_Bits: 0
+      IsCantAttRan: 0
+      CantAttRange: 0
+      CanMovBack: 0
+      MovBackType: 0
+      MovBackRange: 0
+      MovBackDel: 0
+      IsGrouAttRange: 0
+      UpDownLimVal: 0
+      IsAirFoll: 0
+      IsJumpSys: 0
+    AimRate: 0
+    AimAnimTag: 
+    AimData:
+      demoClass:
+        WeaponFirePoint: {fileID: 0}
+        aimType: 0
+        AttRange: 0
+        LineDetTargets:
+          serializedVersion: 2
+          m_Bits: 0
+        faceTargType: 0
+        buildType: 0
+        BuildSize: {x: 0, y: 0}
+      DemoData: []
+    IsDestAttObjects: 0
+    AttackAnimTag: 
+    AttWithNoDur: 0
+    AttDur: 0
+    AttSys: 0
+    IsFixAttackPoint: 0
+    AttackPoint: {fileID: 0}
+    IsDeathAtt: 0
+    attackDet: []
+    AttFinished: 0
+    AttPointStartPos: {x: 0, y: 0}
+    FacingTargRate: 0
+    PartsToAnim: []
+    AttDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitTargDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  JoyStickPoint: {fileID: 0}
+  LanchForce: 0
+  NumOfPoints: 0
+  SpaceBetweenPoints: 0
+  BigRangeHitObjs: []
+  BoxCol: {fileID: 0}
+  Dashing: 0
+  dashPos: {fileID: 0}
+  ObjectTag: {fileID: 0}
+  HitMC: {fileID: 0}
+  EffHoldObj: {fileID: 0}
+  StartAttack: 0
+  DemoScale: 0
+  DemoVec: {x: 0, y: 0}
+  AimRateCount: 0
+  IsDemoAim: 0
+  IsDemoGrad: 0
+  DemoGradient:
+    serializedVersion: 2
+    key0: {r: 1, g: 1, b: 1, a: 1}
+    key1: {r: 1, g: 1, b: 1, a: 1}
+    key2: {r: 0, g: 0, b: 0, a: 0}
+    key3: {r: 0, g: 0, b: 0, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 65535
+    ctime2: 0
+    ctime3: 0
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 0
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_NumColorKeys: 2
+    m_NumAlphaKeys: 2
+  ZoneAttData:
+    ObjData: {fileID: 0}
+    NpcContr: {fileID: 0}
+    Hp: {fileID: 0}
+    Mov: {fileID: 0}
+    PlaAtt: {fileID: 0}
+    StarChallSys: {fileID: 0}
+    JoyData: {fileID: 0}
+    EneHp: {fileID: 0}
+    EneDet: {fileID: 0}
+    EneAtt: {fileID: 0}
+    EneFoll: {fileID: 0}
+    EffData: {fileID: 0}
+    BoxCol: {fileID: 0}
+    CirCol: {fileID: 0}
+    rb: {fileID: 0}
+    GrassDet: {fileID: 0}
+    AudSrc: {fileID: 0}
+    TextData: {fileID: 0}
+    PointerData: {fileID: 0}
+    InGameEffsys: {fileID: 0}
+    GadgData: {fileID: 0}
+    Proj: {fileID: 0}
+    ZoneAttData: {fileID: 0}
+    ObjSprite: {fileID: 0}
+    MissData: {fileID: 0}
+    VFXData: {fileID: 0}
+  DashTiming: 0
+  DashSpeed: 0
+  Facetrget: {fileID: 0}
+  Target: {fileID: 0}
+  NewTarget: {fileID: 0}
+  JoyRot: 0
+  IsOn: 0
+  IsReset: 0
+  TargetRot: 0
+  TarRot: 0
+  Attacking: 0
+  CanAim: 0
+  MovRightLeft: 0
+  IsObstFlip: 0
+  IsCantAtt: 0
+  StartMovApart: 0
+  MovApartRate: 0
+  IsUpDown: 0
+--- !u!114 &978447816851455650
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1317086929426785520}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d151b4b189be99d4896baa2d8f32492c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  IsSelfEff: 1
+  IsZoneEff: 0
+  SelfEff:
+    AttackType: 0
+    Effect: {fileID: 0}
+    IsColEff: 0
+    EffCol: {r: 0, g: 0, b: 0, a: 0}
+    IsNotShowEffData: 0
+    IsOneTimeEffVal: 0
+    IsKnockEff: 0
+    KnockData:
+      IsKnockAtt: 0
+      KnockForces: {x: 0, y: 0}
+      KnockDur: 0
+      KnockRightLeftDir: 0
+      IsMatKnock: 0
+      KnockMat: {fileID: 0}
+    EffDet:
+    - EffTarget: 1
+      EffType: 8
+      effSysType: 1
+      IsTakeDamWithPerEff: 0
+      IsCantGetEff: 0
+      IsPauseEffSys: 0
+      IsCloseEff: 0
+      IsKillObjEffData: 0
+      EffData: 
+      valEffType: 0
+      BaseVal: 0
+      ValType: 0
+      EffMul: 0.05
+      EffRate: 0
+      EffectDur: 10
+      HitEffType: 0
+      MovToPosData:
+        effType: 0
+        MovSpeed: 0
+        TransTime: 0
+        ReachPosAttData: {fileID: 0}
+        playerData: {fileID: 0}
+        PlaAtt: {fileID: 0}
+        effDurType: 0
+        HitPos: {x: 0, y: 0}
+        MC: {fileID: 0}
+        BaseDam: 0
+        TranPos: {x: 0, y: 0}
+        TransformPos: {x: 0, y: 0}
+        TranEff: 
+        Data:
+          EffectObjKey: 
+          EffHoldKey: 
+          CloseEffObj: {fileID: 0}
+          EffVFX: {fileID: 0}
+          effectType: 0
+          EffSys: 0
+          EffVal: 0
+          EffMul: 0
+          IsNotShowEff: 0
+          IsCollEff: 0
+          EffCol: {r: 0, g: 0, b: 0, a: 0}
+          CharaData: {fileID: 0}
+          ValType: 0
+          IsDestObjEff: 0
+          DestObjEffData: 
+          IsTakeDamWithPerEff: 0
+          CanCloseGhpstEffInAtt: 0
+          IsOneEffValEff: 0
+          IsCantGetEff: 0
+          IsPauseEffSys: 0
+          IsPauseEff: 0
+          IsCloseEffSys: 0
+          SpeAttVal: 0
+          PlaAttMC: {fileID: 0}
+          ZoneEffTagKey: 
+          AttType: 0
+          MovData:
+            effType: 0
+            MovSpeed: 0
+            TransTime: 0
+            ReachPosAttData: {fileID: 0}
+            playerData: {fileID: 0}
+            PlaAtt: {fileID: 0}
+            effDurType: 0
+            HitPos: {x: 0, y: 0}
+            MC: {fileID: 0}
+            BaseDam: 0
+            TranPos: {x: 0, y: 0}
+            TransformPos: {x: 0, y: 0}
+            TranEff: 
+            Data:
+              EffectObjKey: 
+              EffHoldKey: 
+              CloseEffObj: {fileID: 0}
+              EffVFX: {fileID: 0}
+              effectType: 0
+              EffSys: 0
+              EffVal: 0
+              EffMul: 0
+              IsNotShowEff: 0
+              IsCollEff: 0
+              EffCol: {r: 0, g: 0, b: 0, a: 0}
+              CharaData: {fileID: 0}
+              ValType: 0
+              IsDestObjEff: 0
+              DestObjEffData: 
+              IsTakeDamWithPerEff: 0
+              CanCloseGhpstEffInAtt: 0
+              IsOneEffValEff: 0
+              IsCantGetEff: 0
+              IsPauseEffSys: 0
+              IsPauseEff: 0
+              IsCloseEffSys: 0
+              SpeAttVal: 0
+              PlaAttMC: {fileID: 0}
+              ZoneEffTagKey: 
+              AttType: 0
+              MovData:
+                effType: 0
+                MovSpeed: 0
+                TransTime: 0
+                ReachPosAttData: {fileID: 0}
+                playerData: {fileID: 0}
+                PlaAtt: {fileID: 0}
+                effDurType: 0
+                HitPos: {x: 0, y: 0}
+                MC: {fileID: 0}
+                BaseDam: 0
+                TranPos: {x: 0, y: 0}
+                TransformPos: {x: 0, y: 0}
+                TranEff: 
+                Data:
+                  EffectObjKey: 
+                  EffHoldKey: 
+                  CloseEffObj: {fileID: 0}
+                  EffVFX: {fileID: 0}
+                  effectType: 0
+                  EffSys: 0
+                  EffVal: 0
+                  EffMul: 0
+                  IsNotShowEff: 0
+                  IsCollEff: 0
+                  EffCol: {r: 0, g: 0, b: 0, a: 0}
+                  CharaData: {fileID: 0}
+                  ValType: 0
+                  IsDestObjEff: 0
+                  DestObjEffData: 
+                  IsTakeDamWithPerEff: 0
+                  CanCloseGhpstEffInAtt: 0
+                  IsOneEffValEff: 0
+                  IsCantGetEff: 0
+                  IsPauseEffSys: 0
+                  IsPauseEff: 0
+                  IsCloseEffSys: 0
+                  SpeAttVal: 0
+                  PlaAttMC: {fileID: 0}
+                  ZoneEffTagKey: 
+                  AttType: 0
+                  MovData:
+                    effType: 0
+                    MovSpeed: 0
+                    TransTime: 0
+                    ReachPosAttData: {fileID: 0}
+                    playerData: {fileID: 0}
+                    PlaAtt: {fileID: 0}
+                    effDurType: 0
+                    HitPos: {x: 0, y: 0}
+                    MC: {fileID: 0}
+                    BaseDam: 0
+                    TranPos: {x: 0, y: 0}
+                    TransformPos: {x: 0, y: 0}
+                    TranEff: 
+                    Data:
+                      EffectObjKey: 
+                      EffHoldKey: 
+                      CloseEffObj: {fileID: 0}
+                      EffVFX: {fileID: 0}
+                      effectType: 0
+                      EffSys: 0
+                      EffVal: 0
+                      EffMul: 0
+                      IsNotShowEff: 0
+                      IsCollEff: 0
+                      EffCol: {r: 0, g: 0, b: 0, a: 0}
+                      CharaData: {fileID: 0}
+                      ValType: 0
+                      IsDestObjEff: 0
+                      DestObjEffData: 
+                      IsTakeDamWithPerEff: 0
+                      CanCloseGhpstEffInAtt: 0
+                      IsOneEffValEff: 0
+                      IsCantGetEff: 0
+                      IsPauseEffSys: 0
+                      IsPauseEff: 0
+                      IsCloseEffSys: 0
+                      SpeAttVal: 0
+                      PlaAttMC: {fileID: 0}
+                      ZoneEffTagKey: 
+                      AttType: 0
+                      MovData:
+                        effType: 0
+                        MovSpeed: 0
+                        TransTime: 0
+                        effDurType: 0
+                        HitPos: {x: 0, y: 0}
+                        BaseDam: 0
+                        TranPos: {x: 0, y: 0}
+                        TransformPos: {x: 0, y: 0}
+                        TranEff: 
+                      TimeCount: 0
+                      EffTime: 0
+                      RateCount: 0
+                      EffRate: 0
+                      effectSystem: 0
+                  TimeCount: 0
+                  EffTime: 0
+                  RateCount: 0
+                  EffRate: 0
+                  effectSystem: 0
+              TimeCount: 0
+              EffTime: 0
+              RateCount: 0
+              EffRate: 0
+              effectSystem: 0
+          TimeCount: 0
+          EffTime: 0
+          RateCount: 0
+          EffRate: 0
+          effectSystem: 0
+      ZoneEffData: {fileID: 0}
+      ZoneKey: 
+    IsEffWithStartDel: 0
+    MaxBullNum: 0
+    EffVal: 0
+    SpeAttVal: 0
+    HitPos: {x: 0, y: 0}
+    PlaMCAtt: {fileID: 0}
+    playerData: {fileID: 0}
+    EffInst: {fileID: 0}
+    ObjKey: {fileID: 0}
+    EffVFX: {fileID: 0}
+    EffectNameKey: 
+  ObjData: {fileID: 0}
+  IsInGameEff: 0
+  BaseVal: 0
+  attType: 0
+  charaType: 0
+  ZoneEffect: {fileID: 0}
+  EndEff: {fileID: 0}
+  StartEffDelay: 0
+  CanDestObjs: 0
+  ShowDemo: 0
+  EffDemo: {fileID: 0}
+  ExploEffDet: {fileID: 0}
+  effectTimetype: 0
+  EffectDur: 0
+  IsPlayerEff: 0
+  IsEnemyEff: 0
+  IsReturnToCheckPoint: 0
+  effectDet: {fileID: 0}
+  ZoneEff: 0
+  EffPlayer: {fileID: 0}
+  CharaData: {fileID: 0}
+  InZoneObjs: []
+--- !u!1 &4948418301683726189
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7250161655413515000}
+  - component: {fileID: 8871066535003866624}
+  m_Layer: 0
+  m_Name: EffData
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7250161655413515000
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4948418301683726189}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 905007314626335877}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8871066535003866624
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4948418301683726189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d151b4b189be99d4896baa2d8f32492c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  IsSelfEff: 1
+  IsZoneEff: 0
+  SelfEff:
+    AttackType: 0
+    Effect: {fileID: 0}
+    IsColEff: 0
+    EffCol: {r: 0, g: 0, b: 0, a: 0}
+    IsNotShowEffData: 0
+    IsOneTimeEffVal: 0
+    IsKnockEff: 0
+    KnockData:
+      IsKnockAtt: 0
+      KnockForces: {x: 0, y: 0}
+      KnockDur: 0
+      KnockRightLeftDir: 0
+      IsMatKnock: 0
+      KnockMat: {fileID: 0}
+    EffDet:
+    - EffTarget: 0
+      EffType: 20
+      effSysType: 2
+      IsTakeDamWithPerEff: 0
+      IsCantGetEff: 0
+      IsPauseEffSys: 0
+      IsCloseEff: 0
+      IsKillObjEffData: 0
+      EffData: 
+      valEffType: 0
+      BaseVal: 0
+      ValType: 0
+      EffMul: 0.5
+      EffRate: 0
+      EffectDur: 0
+      HitEffType: 0
+      MovToPosData:
+        effType: 0
+        MovSpeed: 0
+        TransTime: 0
+        ReachPosAttData: {fileID: 0}
+        playerData: {fileID: 0}
+        PlaAtt: {fileID: 0}
+        effDurType: 0
+        HitPos: {x: 0, y: 0}
+        MC: {fileID: 0}
+        BaseDam: 0
+        TranPos: {x: 0, y: 0}
+        TransformPos: {x: 0, y: 0}
+        TranEff: 
+        Data:
+          EffectObjKey: 
+          EffHoldKey: 
+          CloseEffObj: {fileID: 0}
+          EffVFX: {fileID: 0}
+          effectType: 0
+          EffSys: 0
+          EffVal: 0
+          EffMul: 0
+          IsNotShowEff: 0
+          IsCollEff: 0
+          EffCol: {r: 0, g: 0, b: 0, a: 0}
+          CharaData: {fileID: 0}
+          ValType: 0
+          IsDestObjEff: 0
+          DestObjEffData: 
+          IsTakeDamWithPerEff: 0
+          CanCloseGhpstEffInAtt: 0
+          IsOneEffValEff: 0
+          IsCantGetEff: 0
+          IsPauseEffSys: 0
+          IsPauseEff: 0
+          IsCloseEffSys: 0
+          SpeAttVal: 0
+          PlaAttMC: {fileID: 0}
+          ZoneEffTagKey: 
+          AttType: 0
+          MovData:
+            effType: 0
+            MovSpeed: 0
+            TransTime: 0
+            ReachPosAttData: {fileID: 0}
+            playerData: {fileID: 0}
+            PlaAtt: {fileID: 0}
+            effDurType: 0
+            HitPos: {x: 0, y: 0}
+            MC: {fileID: 0}
+            BaseDam: 0
+            TranPos: {x: 0, y: 0}
+            TransformPos: {x: 0, y: 0}
+            TranEff: 
+            Data:
+              EffectObjKey: 
+              EffHoldKey: 
+              CloseEffObj: {fileID: 0}
+              EffVFX: {fileID: 0}
+              effectType: 0
+              EffSys: 0
+              EffVal: 0
+              EffMul: 0
+              IsNotShowEff: 0
+              IsCollEff: 0
+              EffCol: {r: 0, g: 0, b: 0, a: 0}
+              CharaData: {fileID: 0}
+              ValType: 0
+              IsDestObjEff: 0
+              DestObjEffData: 
+              IsTakeDamWithPerEff: 0
+              CanCloseGhpstEffInAtt: 0
+              IsOneEffValEff: 0
+              IsCantGetEff: 0
+              IsPauseEffSys: 0
+              IsPauseEff: 0
+              IsCloseEffSys: 0
+              SpeAttVal: 0
+              PlaAttMC: {fileID: 0}
+              ZoneEffTagKey: 
+              AttType: 0
+              MovData:
+                effType: 0
+                MovSpeed: 0
+                TransTime: 0
+                ReachPosAttData: {fileID: 0}
+                playerData: {fileID: 0}
+                PlaAtt: {fileID: 0}
+                effDurType: 0
+                HitPos: {x: 0, y: 0}
+                MC: {fileID: 0}
+                BaseDam: 0
+                TranPos: {x: 0, y: 0}
+                TransformPos: {x: 0, y: 0}
+                TranEff: 
+                Data:
+                  EffectObjKey: 
+                  EffHoldKey: 
+                  CloseEffObj: {fileID: 0}
+                  EffVFX: {fileID: 0}
+                  effectType: 0
+                  EffSys: 0
+                  EffVal: 0
+                  EffMul: 0
+                  IsNotShowEff: 0
+                  IsCollEff: 0
+                  EffCol: {r: 0, g: 0, b: 0, a: 0}
+                  CharaData: {fileID: 0}
+                  ValType: 0
+                  IsDestObjEff: 0
+                  DestObjEffData: 
+                  IsTakeDamWithPerEff: 0
+                  CanCloseGhpstEffInAtt: 0
+                  IsOneEffValEff: 0
+                  IsCantGetEff: 0
+                  IsPauseEffSys: 0
+                  IsPauseEff: 0
+                  IsCloseEffSys: 0
+                  SpeAttVal: 0
+                  PlaAttMC: {fileID: 0}
+                  ZoneEffTagKey: 
+                  AttType: 0
+                  MovData:
+                    effType: 0
+                    MovSpeed: 0
+                    TransTime: 0
+                    ReachPosAttData: {fileID: 0}
+                    playerData: {fileID: 0}
+                    PlaAtt: {fileID: 0}
+                    effDurType: 0
+                    HitPos: {x: 0, y: 0}
+                    MC: {fileID: 0}
+                    BaseDam: 0
+                    TranPos: {x: 0, y: 0}
+                    TransformPos: {x: 0, y: 0}
+                    TranEff: 
+                    Data:
+                      EffectObjKey: 
+                      EffHoldKey: 
+                      CloseEffObj: {fileID: 0}
+                      EffVFX: {fileID: 0}
+                      effectType: 0
+                      EffSys: 0
+                      EffVal: 0
+                      EffMul: 0
+                      IsNotShowEff: 0
+                      IsCollEff: 0
+                      EffCol: {r: 0, g: 0, b: 0, a: 0}
+                      CharaData: {fileID: 0}
+                      ValType: 0
+                      IsDestObjEff: 0
+                      DestObjEffData: 
+                      IsTakeDamWithPerEff: 0
+                      CanCloseGhpstEffInAtt: 0
+                      IsOneEffValEff: 0
+                      IsCantGetEff: 0
+                      IsPauseEffSys: 0
+                      IsPauseEff: 0
+                      IsCloseEffSys: 0
+                      SpeAttVal: 0
+                      PlaAttMC: {fileID: 0}
+                      ZoneEffTagKey: 
+                      AttType: 0
+                      MovData:
+                        effType: 0
+                        MovSpeed: 0
+                        TransTime: 0
+                        effDurType: 0
+                        HitPos: {x: 0, y: 0}
+                        BaseDam: 0
+                        TranPos: {x: 0, y: 0}
+                        TransformPos: {x: 0, y: 0}
+                        TranEff: 
+                      TimeCount: 0
+                      EffTime: 0
+                      RateCount: 0
+                      EffRate: 0
+                      effectSystem: 0
+                  TimeCount: 0
+                  EffTime: 0
+                  RateCount: 0
+                  EffRate: 0
+                  effectSystem: 0
+              TimeCount: 0
+              EffTime: 0
+              RateCount: 0
+              EffRate: 0
+              effectSystem: 0
+          TimeCount: 0
+          EffTime: 0
+          RateCount: 0
+          EffRate: 0
+          effectSystem: 0
+      ZoneEffData: {fileID: 0}
+      ZoneKey: 
+    IsEffWithStartDel: 0
+    MaxBullNum: 0
+    EffVal: 0
+    SpeAttVal: 0
+    HitPos: {x: 0, y: 0}
+    PlaMCAtt: {fileID: 0}
+    playerData: {fileID: 0}
+    EffInst: {fileID: 0}
+    ObjKey: {fileID: 0}
+    EffVFX: {fileID: 0}
+    EffectNameKey: 
+  ObjData: {fileID: 0}
+  IsInGameEff: 0
+  BaseVal: 0
+  attType: 0
+  charaType: 0
+  ZoneEffect: {fileID: 0}
+  EndEff: {fileID: 0}
+  StartEffDelay: 0
+  CanDestObjs: 0
+  ShowDemo: 0
+  EffDemo: {fileID: 0}
+  ExploEffDet: {fileID: 0}
+  effectTimetype: 0
+  EffectDur: 0
+  IsPlayerEff: 0
+  IsEnemyEff: 0
+  IsReturnToCheckPoint: 0
+  effectDet: {fileID: 0}
+  ZoneEff: 0
+  EffPlayer: {fileID: 0}
+  CharaData: {fileID: 0}
+  InZoneObjs: []
+--- !u!1 &6052528329329371217
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 905007314626335877}
+  - component: {fileID: 4108466823842167884}
+  - component: {fileID: 9058149546912513496}
+  m_Layer: 0
+  m_Name: Zone Eff
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &905007314626335877
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6052528329329371217}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 7250161655413515000}
+  m_Father: {fileID: 3303448509142735172}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!58 &4108466823842167884
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6052528329329371217}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 2
+  m_Radius: 20
+--- !u!114 &9058149546912513496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6052528329329371217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d151b4b189be99d4896baa2d8f32492c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  IsSelfEff: 0
+  IsZoneEff: 1
+  SelfEff:
+    AttackType: 0
+    Effect: {fileID: 0}
+    IsColEff: 0
+    EffCol: {r: 0, g: 0, b: 0, a: 0}
+    IsNotShowEffData: 0
+    IsOneTimeEffVal: 0
+    IsKnockEff: 0
+    KnockData:
+      IsKnockAtt: 0
+      KnockForces: {x: 0, y: 0}
+      KnockDur: 0
+      KnockRightLeftDir: 0
+      IsMatKnock: 0
+      KnockMat: {fileID: 0}
+    EffDet: []
+    IsEffWithStartDel: 0
+    MaxBullNum: 0
+    EffVal: 0
+    SpeAttVal: 0
+    HitPos: {x: 0, y: 0}
+    PlaMCAtt: {fileID: 0}
+    playerData: {fileID: 0}
+    EffInst: {fileID: 0}
+    ObjKey: {fileID: 0}
+    EffVFX: {fileID: 0}
+    EffectNameKey: 
+  ObjData: {fileID: 0}
+  IsInGameEff: 0
+  BaseVal: 0
+  attType: 0
+  charaType: 0
+  ZoneEffect: {fileID: 5186784904643889132, guid: 927c845134c414b40a1e24a406b22805, type: 3}
+  EndEff: {fileID: 0}
+  StartEffDelay: 0
+  CanDestObjs: 0
+  ShowDemo: 0
+  EffDemo: {fileID: 0}
+  ExploEffDet: {fileID: 0}
+  effectTimetype: 1
+  EffectDur: 10
+  IsPlayerEff: 0
+  IsEnemyEff: 1
+  IsReturnToCheckPoint: 0
+  effectDet: {fileID: 8871066535003866624}
+  ZoneEff: 0
+  EffPlayer: {fileID: 0}
+  CharaData: {fileID: 0}
+  InZoneObjs: []

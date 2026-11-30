@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: f9ecb414208616845bc6be0da248dcd2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9083031831155653325
+    second: W1 Floor Spikes (1)_0
+  - first:
+      213: 7239294670861416015
+    second: W1 Floor Spikes (1)_1
+  - first:
+      213: -4194788618598011864
+    second: W1 Floor Spikes (1)_2
+  - first:
+      213: 3437600674822932156
+    second: W1 Floor Spikes (1)_3
+  - first:
+      213: 172108538094114200
+    second: W1 Floor Spikes (1)_4
+  - first:
+      213: 692932296582154477
+    second: W1 Floor Spikes (1)_5
+  - first:
+      213: 2144847400463349156
+    second: W1 Floor Spikes (1)_6
+  - first:
+      213: -3366516503267207838
+    second: W1 Floor Spikes (1)_7
+  - first:
+      213: -3764364877417216458
+    second: W1 Floor Spikes (1)_8
+  - first:
+      213: 4149210429793504569
+    second: W1 Floor Spikes (1)_9
+  - first:
+      213: 1200750565021088878
+    second: W1 Floor Spikes (1)_10
+  - first:
+      213: 2444775231967658979
+    second: W1 Floor Spikes (1)_11
+  - first:
+      213: 8180458532612394203
+    second: W1 Floor Spikes (1)_12
+  - first:
+      213: -687599257125363813
+    second: W1 Floor Spikes (1)_13
+  - first:
+      213: 261907208340793387
+    second: W1 Floor Spikes (1)_14
+  - first:
+      213: -2054224485115563346
+    second: W1 Floor Spikes (1)_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 314
+        width: 140
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 335c66c6ca692f180800000000000000
+      internalID: -9083031831155653325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 317
+        width: 100
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f46b211d524277460800000000000000
+      internalID: 7239294670861416015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_2
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 314
+        width: 160
+        height: 230
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82c2d90f9fd19c5c0800000000000000
+      internalID: -4194788618598011864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_3
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 314
+        width: 100
+        height: 230
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb6c67eb99fc4bf20800000000000000
+      internalID: 3437600674822932156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_4
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 314
+        width: 120
+        height: 230
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89559e3bdc3736200800000000000000
+      internalID: 172108538094114200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_5
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 314
+        width: 90
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de8cc2f904acd9900800000000000000
+      internalID: 692932296582154477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_6
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 314
+        width: 100
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a5b90ac85704cd10800000000000000
+      internalID: 2144847400463349156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_7
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 366
+        width: 1
+        height: 1
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 265944ca31bb741d0800000000000000
+      internalID: -3366516503267207838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_8
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 30
+        width: 150
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6360794a61a42cbc0800000000000000
+      internalID: -3764364877417216458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_9
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 30
+        width: 120
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93d003607e4f49930800000000000000
+      internalID: 4149210429793504569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_10
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 32
+        width: 140
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6c7eebe64ce9a010800000000000000
+      internalID: 1200750565021088878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_11
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 166
+        width: 1
+        height: 1
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e30b19de169de120800000000000000
+      internalID: 2444775231967658979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_12
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 167
+        width: 1
+        height: 1
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdccc2881b3d68170800000000000000
+      internalID: 8180458532612394203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_13
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 30
+        width: 140
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9f58336e182576f0800000000000000
+      internalID: -687599257125363813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_14
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 30
+        width: 140
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b286445e73b72a300800000000000000
+      internalID: 261907208340793387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Floor Spikes (1)_15
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 30
+        width: 100
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea2f6cbe6bded73e0800000000000000
+      internalID: -2054224485115563346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      W1 Floor Spikes (1)_0: -9083031831155653325
+      W1 Floor Spikes (1)_1: 7239294670861416015
+      W1 Floor Spikes (1)_10: 1200750565021088878
+      W1 Floor Spikes (1)_11: 2444775231967658979
+      W1 Floor Spikes (1)_12: 8180458532612394203
+      W1 Floor Spikes (1)_13: -687599257125363813
+      W1 Floor Spikes (1)_14: 261907208340793387
+      W1 Floor Spikes (1)_15: -2054224485115563346
+      W1 Floor Spikes (1)_2: -4194788618598011864
+      W1 Floor Spikes (1)_3: 3437600674822932156
+      W1 Floor Spikes (1)_4: 172108538094114200
+      W1 Floor Spikes (1)_5: 692932296582154477
+      W1 Floor Spikes (1)_6: 2144847400463349156
+      W1 Floor Spikes (1)_7: -3366516503267207838
+      W1 Floor Spikes (1)_8: -3764364877417216458
+      W1 Floor Spikes (1)_9: 4149210429793504569
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

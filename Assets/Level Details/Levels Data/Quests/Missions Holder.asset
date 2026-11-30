@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cf4d2b3a724e0e48b7e8467c2dee627, type: 3}
+  m_Name: Missions Holder
+  m_EditorClassIdentifier: 
+  Missions:
+  - Quests:
+    - {fileID: 11400000, guid: e3ac260cca65c254f841684d35260f4a, type: 2}
+    - {fileID: 11400000, guid: 9e52dcac14ad2f447ae189877069b047, type: 2}
+    - {fileID: 11400000, guid: 23a084a8924f27841b81a2ed3b85b84a, type: 2}
+    - {fileID: 11400000, guid: 336f58077a3022d4bbb6d665effbaf38, type: 2}
+    - {fileID: 11400000, guid: 263061603d53cb44eb3b6b8d6640132d, type: 2}
+    - {fileID: 11400000, guid: 9f86f4ca1c0b0e448bc7d884e10b2a38, type: 2}
+    - {fileID: 11400000, guid: d2ce62f20567b854695b015ebdb752f2, type: 2}
+    - {fileID: 11400000, guid: 4609fb8f204549342b861e3532086afd, type: 2}
+    - {fileID: 11400000, guid: 13f4ea64af29f864ca4190c2997ff9a0, type: 2}
+    - {fileID: 11400000, guid: 259357a6c4419034aa2fdb9b4c60350c, type: 2}
+    - {fileID: 11400000, guid: a7881240d17e86548b71318555e05bbf, type: 2}
+    - {fileID: 11400000, guid: 61a41b4d9805e7340b3f88137dae8768, type: 2}
+    - {fileID: 11400000, guid: 86fc873c2991c7d49982f31bd2e520bd, type: 2}
+    - {fileID: 11400000, guid: 0a5967d93e1a2504abeaa83c54d3a25b, type: 2}
+    - {fileID: 11400000, guid: 291f4edfd10d1614e900fb7e544b61a4, type: 2}
+    - {fileID: 11400000, guid: b0182d89f07075f4f8eba4820f942f1a, type: 2}
+    - {fileID: 11400000, guid: d2e623246671de94f85410f49ea69a1b, type: 2}
+    - {fileID: 11400000, guid: 7b39aae9af850a44e914f372aa075dac, type: 2}
+    - {fileID: 11400000, guid: 5fd9aabdc5651bc42b9d15df8a48a714, type: 2}
+    - {fileID: 11400000, guid: 62f943641d7b5b64ba0ed2281c248705, type: 2}
+    - {fileID: 11400000, guid: 0b06b8aa8eb4a9d4ea108057c3660a8d, type: 2}
+    - {fileID: 11400000, guid: a54396de00a3bd5419ebe6aef7e96c54, type: 2}
+    - {fileID: 11400000, guid: 21239fa7c00f93c4e88714a88c4d8b22, type: 2}
+    - {fileID: 11400000, guid: 3269d6de3a0f43e4da994039de1436c1, type: 2}
+    - {fileID: 11400000, guid: 2da0da274269baa4fac725e47d71d5f6, type: 2}
+    - {fileID: 11400000, guid: 20a92dff1d7c6fb4bb75cf6f6d4ab8b9, type: 2}
+    - {fileID: 11400000, guid: 5515d5c438b32504e8da83af7f058e0e, type: 2}
+    - {fileID: 11400000, guid: 2b009519ac7dbb1409d5b494961ba443, type: 2}
+    - {fileID: 11400000, guid: 2e96827c22e19ed448f7aaefd3d1fb5a, type: 2}
+    - {fileID: 11400000, guid: faef19ae00c0b91449ad224dad7eab3e, type: 2}
+    - {fileID: 11400000, guid: 439fcd07de72b0e4e842802d05fc23b7, type: 2}
+    - {fileID: 11400000, guid: 71d5899d2053817418b17989ccd444cd, type: 2}
+    - {fileID: 11400000, guid: 908a30d1da590a543a9daa74154a2878, type: 2}
+    - {fileID: 11400000, guid: 084c5d1027a59004c9e350b09a567b92, type: 2}
+    - {fileID: 11400000, guid: a8dafb2167436fa498f13aa56def7c64, type: 2}
+    - {fileID: 11400000, guid: a5940c9197c126a4581461f4afb6e890, type: 2}
+    - {fileID: 11400000, guid: 33bf4cd95cb5bfe4a82ebf21a925494b, type: 2}
+    - {fileID: 11400000, guid: 41204d92d45bae349947490274f27b7c, type: 2}
+    - {fileID: 11400000, guid: adc3de1b305acdc408a34e7aeadac310, type: 2}
+    - {fileID: 11400000, guid: aec436c0908e98d43880db6ec09eea4d, type: 2}
+    - {fileID: 11400000, guid: 438545d3df86983479253cfdde511f27, type: 2}
+    - {fileID: 11400000, guid: d6e531a1277c3f04bbc407c18365bd3d, type: 2}
+    - {fileID: 11400000, guid: b95f4f41b30695a4b911361f2d7cd5d6, type: 2}
+    - {fileID: 11400000, guid: ecb16da6c9e0d07449bdc05bc03c40a9, type: 2}
+    - {fileID: 11400000, guid: 41a4fb3e09c07d444975a4e264144ccb, type: 2}
+    - {fileID: 11400000, guid: a29e9dd70e5ab3b4c904105bfa390549, type: 2}
+    - {fileID: 11400000, guid: 7081b8bcb3e8d4743a18ec0a76fafd4b, type: 2}
+    - {fileID: 11400000, guid: 6cf745cf75950014ebacdf705cdea0d6, type: 2}
+    - {fileID: 11400000, guid: f0750a2b82686ab46ba3d2d73f6c0deb, type: 2}
+    - {fileID: 11400000, guid: d7583a82cdbab0446b10804ea36d8411, type: 2}
+    - {fileID: 11400000, guid: c39cf409d921d4849984f692e7d8eb10, type: 2}
+    - {fileID: 11400000, guid: ed1f6efd4ff2c544f861464ea20be566, type: 2}
+    - {fileID: 11400000, guid: 77460522cdb30af4f982368b398cf02f, type: 2}
+    - {fileID: 11400000, guid: 1868ec57f55fa6540b6c312acced6efc, type: 2}
+    - {fileID: 11400000, guid: 0f8380bef50eb4d41acba1c523a43db5, type: 2}
+    - {fileID: 11400000, guid: cc6967c202af7aa4eaf8efa1f8ec36e9, type: 2}
+    - {fileID: 11400000, guid: 0ba8b7e899af9fe45a44b6bad1226a1a, type: 2}
+    - {fileID: 11400000, guid: ad028f5deac05734796d8f06c9b7b4f3, type: 2}
+    - {fileID: 11400000, guid: b4f478c27d00ba0478af5d282ee58ce2, type: 2}
+    - {fileID: 11400000, guid: 4f2ae6eb3eb434c41a19bf3cd6b4dc26, type: 2}
+    - {fileID: 11400000, guid: 7ed306a8ce50da74eb711594e9c3f888, type: 2}
+    - {fileID: 11400000, guid: 34b66bae2347be346bba376aff392f3f, type: 2}
+    - {fileID: 11400000, guid: ebf6426f44217474c83fd2f58ea7c0ad, type: 2}
+    - {fileID: 11400000, guid: 2fa42be908723ef4dab537e5e8175d53, type: 2}
+    - {fileID: 11400000, guid: ebf737aad78d2f54581f640d67e75dbf, type: 2}
+    - {fileID: 11400000, guid: 5c5b0cd9f86b5cf4b81155984a8389e1, type: 2}
+    - {fileID: 11400000, guid: 6c9292871e5bfac4b91c605f34b15926, type: 2}
+    - {fileID: 11400000, guid: 4f80e3d851c629a4ba0ab0c0de5f3b41, type: 2}
+    - {fileID: 11400000, guid: 120bf12d8e5f6f942ae2a268efeab636, type: 2}
+    - {fileID: 11400000, guid: 2983d3470915249459fa42be0cad7fed, type: 2}
+    - {fileID: 11400000, guid: 61b221cf743df2544a71386e09abcb7b, type: 2}
+    QuestsSecName: Test Miss Hold
+    FinishAllQuestRews: []

@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eb78aeae6d025b418c28169bb254e01, type: 3}
+  m_Name: Eldrin InGame Data
+  m_EditorClassIdentifier: 
+  CharaName: 
+  BaseHp: 1600
+  AddHpVal: 160
+  movType: 0
+  MovVal: 7
+  rechargeType: 2
+  AmmoNum: 3
+  RachargeTime: 2
+  attackInfodet:
+    attackRange: 3
+    attackType: 0
+    OnHitdet:
+      BullNum: 1
+      AddSpeAttPor: 18
+      KnockDet:
+        IsKnockAtt: 0
+        KnockForces: {x: 0, y: 0}
+        KnockDur: 0
+        KnockRightLeftDir: 0
+        IsMatKnock: 0
+        KnockMat: {fileID: 0}
+      DamValsys: 0
+      BaseDamVal: 500
+      AddDamVal: 50
+      EffMulVal: 0
+      HitDet: 0
+      EffDur: 0
+    Gadgetdet: {fileID: 0}
+  SpeAttDet:
+    attackRange: 0
+    attackType: 0
+    OnHitdet:
+      BullNum: 1
+      AddSpeAttPor: 24
+      KnockDet:
+        IsKnockAtt: 0
+        KnockForces: {x: 0, y: 0}
+        KnockDur: 0
+        KnockRightLeftDir: 0
+        IsMatKnock: 0
+        KnockMat: {fileID: 0}
+      DamValsys: 0
+      BaseDamVal: 1000
+      AddDamVal: 100
+      EffMulVal: 0
+      HitDet: 0
+      EffDur: 0
+    Gadgetdet: {fileID: 0}

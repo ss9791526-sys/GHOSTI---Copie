@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Enemies Sprite Atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 47
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 1
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: bb09f003034c2354d9915e4b03000d8b, type: 3}
+    - {fileID: 2800000, guid: b07392563f5785047a56f7a7cc362186, type: 3}
+    - {fileID: 2800000, guid: 8eae0728a1651604eb73d7c103812bc6, type: 3}
+    - {fileID: 2800000, guid: 1b8f770dc74d1894680c87b96822df6d, type: 3}
+    - {fileID: 2800000, guid: 2aa214332f11fb74aa262efe3750fb8a, type: 3}
+    - {fileID: 2800000, guid: 2e00a8df7bb9d8141b955132a2e36b02, type: 3}
+    - {fileID: 2800000, guid: e8311b022e7986f4cad6fa007541e566, type: 3}
+    - {fileID: 2800000, guid: 31b417d4cb3df4940b85c6a8366ad2e0, type: 3}
+    - {fileID: 2800000, guid: 54023701931028b4b98141fc1a529c39, type: 3}
+    - {fileID: 2800000, guid: cb43d154d94033344824936fa132a0c4, type: 3}
+    - {fileID: 2800000, guid: 146a8bb7fb8c352438515a845a96e974, type: 3}
+    - {fileID: 2800000, guid: 4e9dc2e04120f044a95b7011a446863e, type: 3}
+    - {fileID: 2800000, guid: 1aca16f4d0ad099469109760e84a2f78, type: 3}
+    - {fileID: 2800000, guid: 4204c8e6e7f22f44b8f2906529c6857c, type: 3}
+    - {fileID: 2800000, guid: 153893b7ab2b9a24b83276968740d6c5, type: 3}
+    - {fileID: 2800000, guid: dd84820284b3a4947b9492890dbf0ff2, type: 3}
+    - {fileID: 2800000, guid: 51e1336a51048e84e84c948e5b3f77e4, type: 3}
+    - {fileID: 2800000, guid: d888c5478c3e1924fab9160600d54406, type: 3}
+    - {fileID: 2800000, guid: d53c13fc5d1bb14479ebaa45c4e206ec, type: 3}
+    - {fileID: 2800000, guid: 9a958199f8a639046897e000b9eec1bb, type: 3}
+    - {fileID: 2800000, guid: 4e36378ed9b708541a6cefda1802290c, type: 3}
+    - {fileID: 2800000, guid: b64d3f56897efa242863b9311e9b5ac6, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 4e9dc2e04120f044a95b7011a446863e: 21300000
+    - 54023701931028b4b98141fc1a529c39: 21300000
+    - dd84820284b3a4947b9492890dbf0ff2: 21300000
+    - e8311b022e7986f4cad6fa007541e566: 21300000
+    - bb09f003034c2354d9915e4b03000d8b: 21300000
+    - 2aa214332f11fb74aa262efe3750fb8a: 21300000
+    - cb43d154d94033344824936fa132a0c4: 21300000
+    - 31b417d4cb3df4940b85c6a8366ad2e0: 21300000
+    - 1aca16f4d0ad099469109760e84a2f78: 21300000
+    - b07392563f5785047a56f7a7cc362186: 21300000
+    - b64d3f56897efa242863b9311e9b5ac6: 21300000
+    - 4204c8e6e7f22f44b8f2906529c6857c: 21300000
+    - d888c5478c3e1924fab9160600d54406: 21300000
+    - 153893b7ab2b9a24b83276968740d6c5: 21300000
+    - 146a8bb7fb8c352438515a845a96e974: 21300000
+    - 8eae0728a1651604eb73d7c103812bc6: 21300000
+    - 9a958199f8a639046897e000b9eec1bb: 21300000
+    - 51e1336a51048e84e84c948e5b3f77e4: 21300000
+    - d53c13fc5d1bb14479ebaa45c4e206ec: 21300000
+    - 1b8f770dc74d1894680c87b96822df6d: 21300000
+    - 4e36378ed9b708541a6cefda1802290c: 21300000
+    - 2e00a8df7bb9d8141b955132a2e36b02: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 4e9dc2e04120f044a95b7011a446863e, type: 3}
+  - {fileID: 21300000, guid: 54023701931028b4b98141fc1a529c39, type: 3}
+  - {fileID: 21300000, guid: dd84820284b3a4947b9492890dbf0ff2, type: 3}
+  - {fileID: 21300000, guid: e8311b022e7986f4cad6fa007541e566, type: 3}
+  - {fileID: 21300000, guid: bb09f003034c2354d9915e4b03000d8b, type: 3}
+  - {fileID: 21300000, guid: 2aa214332f11fb74aa262efe3750fb8a, type: 3}
+  - {fileID: 21300000, guid: cb43d154d94033344824936fa132a0c4, type: 3}
+  - {fileID: 21300000, guid: 31b417d4cb3df4940b85c6a8366ad2e0, type: 3}
+  - {fileID: 21300000, guid: 1aca16f4d0ad099469109760e84a2f78, type: 3}
+  - {fileID: 21300000, guid: b07392563f5785047a56f7a7cc362186, type: 3}
+  - {fileID: 21300000, guid: b64d3f56897efa242863b9311e9b5ac6, type: 3}
+  - {fileID: 21300000, guid: 4204c8e6e7f22f44b8f2906529c6857c, type: 3}
+  - {fileID: 21300000, guid: d888c5478c3e1924fab9160600d54406, type: 3}
+  - {fileID: 21300000, guid: 153893b7ab2b9a24b83276968740d6c5, type: 3}
+  - {fileID: 21300000, guid: 146a8bb7fb8c352438515a845a96e974, type: 3}
+  - {fileID: 21300000, guid: 8eae0728a1651604eb73d7c103812bc6, type: 3}
+  - {fileID: 21300000, guid: 9a958199f8a639046897e000b9eec1bb, type: 3}
+  - {fileID: 21300000, guid: 51e1336a51048e84e84c948e5b3f77e4, type: 3}
+  - {fileID: 21300000, guid: d53c13fc5d1bb14479ebaa45c4e206ec, type: 3}
+  - {fileID: 21300000, guid: 1b8f770dc74d1894680c87b96822df6d, type: 3}
+  - {fileID: 21300000, guid: 4e36378ed9b708541a6cefda1802290c, type: 3}
+  - {fileID: 21300000, guid: 2e00a8df7bb9d8141b955132a2e36b02, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - W2 Ground Shoot Ene MM
+  - W1 Explo Obj 1
+  - Bellbound MM
+  - Gravetoll Avatar
+  - enamie 1 idle 1
+  - Draeven Avatar
+  - W1 Boss Form 2
+  - Valthrax Avatar
+  - Harbinger MM
+  - enamie 4
+  - TestCharaLvl Shoot Ene
+  - Brute MM
+  - Dreadhulk MM
+  - Tollwing MM
+  - W1 Boss Form 4
+  - "Boomling Avatar\xF9"
+  - Test Fix Ene
+  - Ashen MM
+  - Explo Zone Dam Enemy
+  - Fly Ene MM
+  - Test Foll Ene
+  - Vorlok
+  m_RenderDataMap: {}
+  m_Tag: Enemies Sprite Atlas
+  m_IsVariant: 0

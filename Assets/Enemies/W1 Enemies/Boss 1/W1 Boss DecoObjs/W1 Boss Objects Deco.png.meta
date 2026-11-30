@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: d1a146371906051459505ec3e7b59cf1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1920086079378166642
+    second: W1 Boss Objects Deco_0
+  - first:
+      213: 4959253683665475663
+    second: W1 Boss Objects Deco_1
+  - first:
+      213: 4687382997137971225
+    second: W1 Boss Objects Deco_2
+  - first:
+      213: -218545444031581332
+    second: W1 Boss Objects Deco_3
+  - first:
+      213: -8445847118780732861
+    second: W1 Boss Objects Deco_4
+  - first:
+      213: -1404798182116127865
+    second: W1 Boss Objects Deco_5
+  - first:
+      213: 6754893507390537165
+    second: W1 Boss Objects Deco_6
+  - first:
+      213: -1415472761713215707
+    second: W1 Boss Objects Deco_7
+  - first:
+      213: -7240251802193400963
+    second: W1 Boss Objects Deco_8
+  - first:
+      213: -3344955070846162272
+    second: W1 Boss Objects Deco_9
+  - first:
+      213: 3513861073738908127
+    second: W1 Boss Objects Deco_10
+  - first:
+      213: 680539296749015247
+    second: W1 Boss Objects Deco_11
+  - first:
+      213: 8425709695028709082
+    second: W1 Boss Objects Deco_12
+  - first:
+      213: 8936359421148412336
+    second: W1 Boss Objects Deco_13
+  - first:
+      213: 775779401961904242
+    second: W1 Boss Objects Deco_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 10
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 118
+        width: 44
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 273128bbd1485aa10800000000000000
+      internalID: 1920086079378166642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_1
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 155
+        width: 77
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f489de533fec2d440800000000000000
+      internalID: 4959253683665475663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_2
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 158
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9185d96400eec0140800000000000000
+      internalID: 4687382997137971225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_3
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 124
+        width: 99
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c63b739931297fcf0800000000000000
+      internalID: -218545444031581332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_4
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 144
+        width: 65
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34a61d12bc25aca80800000000000000
+      internalID: -8445847118780732861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_5
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 119
+        width: 118
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78b8add0f77218ce0800000000000000
+      internalID: -1404798182116127865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_6
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 74
+        width: 28
+        height: 39
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcdfa932bd33ebd50800000000000000
+      internalID: 6754893507390537165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_7
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 2
+        width: 44
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 527b7d0d50b3b5ce0800000000000000
+      internalID: -1415472761713215707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_8
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 69
+        width: 64
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7b61eda855758b90800000000000000
+      internalID: -7240251802193400963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_9
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 67
+        width: 73
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aaa29cd5155491d0800000000000000
+      internalID: -3344955070846162272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_10
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 8
+        width: 118
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd1c742870eb3c030800000000000000
+      internalID: 3513861073738908127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_11
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 9
+        width: 54
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc05b6e72e2c17900800000000000000
+      internalID: 680539296749015247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_12
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 1
+        width: 55
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad640c883522ee470800000000000000
+      internalID: 8425709695028709082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_13
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 7
+        width: 36
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b934c2fb83540c70800000000000000
+      internalID: 8936359421148412336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Boss Objects Deco_14
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 17
+        width: 29
+        height: 27
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 278110e714f14ca00800000000000000
+      internalID: 775779401961904242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      W1 Boss Objects Deco_0: 1920086079378166642
+      W1 Boss Objects Deco_1: 4959253683665475663
+      W1 Boss Objects Deco_10: 3513861073738908127
+      W1 Boss Objects Deco_11: 680539296749015247
+      W1 Boss Objects Deco_12: 8425709695028709082
+      W1 Boss Objects Deco_13: 8936359421148412336
+      W1 Boss Objects Deco_14: 775779401961904242
+      W1 Boss Objects Deco_2: 4687382997137971225
+      W1 Boss Objects Deco_3: -218545444031581332
+      W1 Boss Objects Deco_4: -8445847118780732861
+      W1 Boss Objects Deco_5: -1404798182116127865
+      W1 Boss Objects Deco_6: 6754893507390537165
+      W1 Boss Objects Deco_7: -1415472761713215707
+      W1 Boss Objects Deco_8: -7240251802193400963
+      W1 Boss Objects Deco_9: -3344955070846162272
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: ab7ba5b8fedf7bf439d83f7b77a6d3ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 780176744541851916
+    second: NPC Deco mm 1_0
+  - first:
+      213: -7983617358975578018
+    second: NPC Deco mm 1_1
+  - first:
+      213: -3020084064816605740
+    second: NPC Deco mm 1_2
+  - first:
+      213: 8337872731995783679
+    second: NPC Deco mm 1_3
+  - first:
+      213: 1667220500792265013
+    second: NPC Deco mm 1_4
+  - first:
+      213: 8992989881921250421
+    second: NPC Deco mm 1_5
+  - first:
+      213: -2394715872334457318
+    second: NPC Deco mm 1_6
+  - first:
+      213: -5102060381046944610
+    second: NPC Deco mm 1_7
+  - first:
+      213: -5682770082258447762
+    second: NPC Deco mm 1_8
+  - first:
+      213: 296725772053587335
+    second: NPC Deco mm 1_9
+  - first:
+      213: 2282760662712580867
+    second: NPC Deco mm 1_10
+  - first:
+      213: 6279762802301254699
+    second: NPC Deco mm 1_11
+  - first:
+      213: 4651569712487181851
+    second: NPC Deco mm 1_12
+  - first:
+      213: -1673736991766941743
+    second: NPC Deco mm 1_13
+  - first:
+      213: 554632348625300984
+    second: NPC Deco mm 1_14
+  - first:
+      213: 1082007297129606689
+    second: NPC Deco mm 1_15
+  - first:
+      213: 4585628357391096774
+    second: NPC Deco mm 1_16
+  - first:
+      213: -6630906975222448525
+    second: NPC Deco mm 1_17
+  - first:
+      213: -3502225107648855205
+    second: NPC Deco mm 1_18
+  - first:
+      213: 8103255789799234728
+    second: NPC Deco mm 1_19
+  - first:
+      213: 4878705772018913592
+    second: NPC Deco mm 1_20
+  - first:
+      213: -3726774252105681820
+    second: NPC Deco mm 1_21
+  - first:
+      213: -953570218469004568
+    second: NPC Deco mm 1_22
+  - first:
+      213: -3957067924451716365
+    second: NPC Deco mm 1_23
+  - first:
+      213: -6783251904655330071
+    second: NPC Deco mm 1_24
+  - first:
+      213: -8828604348983022235
+    second: NPC Deco mm 1_25
+  - first:
+      213: 6228724387423129910
+    second: NPC Deco mm 1_26
+  - first:
+      213: -2724712832774386649
+    second: NPC Deco mm 1_27
+  - first:
+      213: -7389656248095754788
+    second: NPC Deco mm 1_28
+  - first:
+      213: -6243392644844011275
+    second: NPC Deco mm 1_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NPC Deco mm 1_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 207
+        width: 58
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0110789d9eb3da00800000000000000
+      internalID: 780176744541851916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_1
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 155
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e505e9f9f4e743190800000000000000
+      internalID: -7983617358975578018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_2
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 202
+        width: 55
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d5d9cc4b818616d0800000000000000
+      internalID: -3020084064816605740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_3
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 157
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff14605e21316b370800000000000000
+      internalID: 8337872731995783679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_4
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 206
+        width: 62
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 539c8ff4638232710800000000000000
+      internalID: 1667220500792265013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_5
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 206
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 574299496a48dcc70800000000000000
+      internalID: 8992989881921250421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_6
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 207
+        width: 54
+        height: 42
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a16d3831a9244ced0800000000000000
+      internalID: -2394715872334457318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_7
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 179
+        width: 57
+        height: 66
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9c4a158d17d139b0800000000000000
+      internalID: -5102060381046944610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_8
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 191
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6294c208beb221b0800000000000000
+      internalID: -5682770082258447762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_9
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 160
+        width: 46
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78525fe748e2e1400800000000000000
+      internalID: 296725772053587335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_10
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 123
+        width: 58
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30bf7386abefdaf10800000000000000
+      internalID: 2282760662712580867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_11
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 165
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2cb0e04ff2362750800000000000000
+      internalID: 6279762802301254699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_12
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 164
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1ea3c82202bd8040800000000000000
+      internalID: 4651569712487181851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_13
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 68
+        width: 53
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dfec46e211b5c8e0800000000000000
+      internalID: -1673736991766941743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_14
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 116
+        width: 51
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fd60c8be2372b700800000000000000
+      internalID: 554632348625300984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_15
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 94
+        width: 53
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12e6acd67ef040f00800000000000000
+      internalID: 1082007297129606689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_16
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 116
+        width: 70
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cb114202bc63af30800000000000000
+      internalID: 4585628357391096774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_17
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 125
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37eb433fc394af3a0800000000000000
+      internalID: -6630906975222448525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_18
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 78
+        width: 55
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b53c227f1d8956fc0800000000000000
+      internalID: -3502225107648855205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_19
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 82
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ac5c1b353c847070800000000000000
+      internalID: 8103255789799234728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_20
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 58
+        width: 55
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 831d5d81d05a4b340800000000000000
+      internalID: 4878705772018913592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_21
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 38
+        width: 27
+        height: 53
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4643b212096d74cc0800000000000000
+      internalID: -3726774252105681820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_22
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 33
+        width: 48
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ea63c340fc34c2f0800000000000000
+      internalID: -953570218469004568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_23
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 22
+        width: 45
+        height: 45
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f296fa20bba519c0800000000000000
+      internalID: -3957067924451716365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_24
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 10
+        width: 58
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e4f609f45c0dd1a0800000000000000
+      internalID: -6783251904655330071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_25
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 17
+        width: 78
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56de56cde1f7a7580800000000000000
+      internalID: -8828604348983022235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_26
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 16
+        width: 46
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6311b2444dfd07650800000000000000
+      internalID: 6228724387423129910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_27
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 11
+        width: 47
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72cc88f5d10ef2ad0800000000000000
+      internalID: -2724712832774386649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_28
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 2
+        width: 45
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd5b1006bcaa27990800000000000000
+      internalID: -7389656248095754788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC Deco mm 1_29
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 116
+        width: 41
+        height: 61
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f049cae7730b59a0800000000000000
+      internalID: -6243392644844011275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NPC Deco mm 1_0: 780176744541851916
+      NPC Deco mm 1_1: -7983617358975578018
+      NPC Deco mm 1_10: 2282760662712580867
+      NPC Deco mm 1_11: 6279762802301254699
+      NPC Deco mm 1_12: 4651569712487181851
+      NPC Deco mm 1_13: -1673736991766941743
+      NPC Deco mm 1_14: 554632348625300984
+      NPC Deco mm 1_15: 1082007297129606689
+      NPC Deco mm 1_16: 4585628357391096774
+      NPC Deco mm 1_17: -6630906975222448525
+      NPC Deco mm 1_18: -3502225107648855205
+      NPC Deco mm 1_19: 8103255789799234728
+      NPC Deco mm 1_2: -3020084064816605740
+      NPC Deco mm 1_20: 4878705772018913592
+      NPC Deco mm 1_21: -3726774252105681820
+      NPC Deco mm 1_22: -953570218469004568
+      NPC Deco mm 1_23: -3957067924451716365
+      NPC Deco mm 1_24: -6783251904655330071
+      NPC Deco mm 1_25: -8828604348983022235
+      NPC Deco mm 1_26: 6228724387423129910
+      NPC Deco mm 1_27: -2724712832774386649
+      NPC Deco mm 1_28: -7389656248095754788
+      NPC Deco mm 1_29: -6243392644844011275
+      NPC Deco mm 1_3: 8337872731995783679
+      NPC Deco mm 1_4: 1667220500792265013
+      NPC Deco mm 1_5: 8992989881921250421
+      NPC Deco mm 1_6: -2394715872334457318
+      NPC Deco mm 1_7: -5102060381046944610
+      NPC Deco mm 1_8: -5682770082258447762
+      NPC Deco mm 1_9: 296725772053587335
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

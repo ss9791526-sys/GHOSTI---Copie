@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56b55107516de494fa505443668398a8, type: 3}
+  m_Name: Victor ObjData
+  m_EditorClassIdentifier: 
+  ObjNameKey: Victor
+  ObjData: {fileID: 1565437310367030723, guid: 9bedc933317cc9e4eb075e044b224433, type: 3}
+  ObjImg: {fileID: 21300000, guid: 93ce719079938764f89a363b54918504, type: 3}
+  ObjAvatar: {fileID: 21300000, guid: 4008a6b3292c0f34fb3689ff02c191a4, type: 3}
+  DemoImgs: []
+  InGameDamVal: 594
+  InGameSpeAttDamVal: 220
+  InGameAttAddSpeAttVal: 10
+  InGameSpeAttAddSpeAttVal: 6.69
+  AddProjSpeed: 0
+  AddAttSpeed: 0
+  ReduceAttSpeed: 0
+  AddProjectCount: 0
+  AddAttXProjeDur: 0
+  AddRechargeTime: 0
+  AddAttXProjRangeEff: 0
+  AddSpeAttVal: 0

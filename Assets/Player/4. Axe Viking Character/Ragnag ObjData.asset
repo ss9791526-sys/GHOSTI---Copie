@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56b55107516de494fa505443668398a8, type: 3}
+  m_Name: Ragnag ObjData
+  m_EditorClassIdentifier: 
+  ObjNameKey: Ragnag
+  ObjData: {fileID: 9090593023174860422, guid: 76a974c74e42a9b4d80ab0d71b514e00, type: 3}
+  ObjImg: {fileID: 21300000, guid: 414adbcfc92cf5f42ac953e697e684f9, type: 3}
+  ObjAvatar: {fileID: 21300000, guid: 597adab382c2523479aa26fd2b544344, type: 3}
+  DemoImgs: []
+  InGameDamVal: 180
+  InGameSpeAttDamVal: 572
+  InGameAttAddSpeAttVal: 18
+  InGameSpeAttAddSpeAttVal: 15.18
+  AddProjSpeed: 0
+  AddAttSpeed: 0
+  ReduceAttSpeed: 0
+  AddProjectCount: 0
+  AddAttXProjeDur: 0
+  AddRechargeTime: 0
+  AddAttXProjRangeEff: 0
+  AddSpeAttVal: 0

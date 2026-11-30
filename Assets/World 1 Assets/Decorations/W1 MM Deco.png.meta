@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 7c09088e1d744a04d96d18aa9b28b2c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6132893353149689850
+    second: W1 MM Deco_0
+  - first:
+      213: 6950356390944975417
+    second: W1 MM Deco_1
+  - first:
+      213: -8599897309733471046
+    second: W1 MM Deco_2
+  - first:
+      213: -6905447471978316091
+    second: W1 MM Deco_3
+  - first:
+      213: 8233166646535917060
+    second: W1 MM Deco_4
+  - first:
+      213: -2205774706289422979
+    second: W1 MM Deco_5
+  - first:
+      213: -261791058428594445
+    second: W1 MM Deco_6
+  - first:
+      213: 2265874430793027727
+    second: W1 MM Deco_7
+  - first:
+      213: 7146165829841332016
+    second: W1 MM Deco_8
+  - first:
+      213: -2789409060790814825
+    second: W1 MM Deco_9
+  - first:
+      213: 6826775435410980273
+    second: W1 MM Deco_10
+  - first:
+      213: 1126268276305328715
+    second: W1 MM Deco_11
+  - first:
+      213: -4342043605742506770
+    second: W1 MM Deco_12
+  - first:
+      213: -277640721383620562
+    second: W1 MM Deco_13
+  - first:
+      213: -8845549190936585170
+    second: W1 MM Deco_14
+  - first:
+      213: -6641107204413243866
+    second: W1 MM Deco_15
+  - first:
+      213: 5119256759267445814
+    second: W1 MM Deco_16
+  - first:
+      213: -783215867123292602
+    second: W1 MM Deco_17
+  - first:
+      213: -4755747435468877719
+    second: W1 MM Deco_18
+  - first:
+      213: 8321059107842295697
+    second: W1 MM Deco_19
+  - first:
+      213: 4262320104898717499
+    second: W1 MM Deco_20
+  - first:
+      213: -5269331463841359498
+    second: W1 MM Deco_21
+  - first:
+      213: -3636247968090953953
+    second: W1 MM Deco_22
+  - first:
+      213: -4990594631313455082
+    second: W1 MM Deco_23
+  - first:
+      213: -2565645637180270541
+    second: W1 MM Deco_24
+  - first:
+      213: -9199943446001362194
+    second: W1 MM Deco_25
+  - first:
+      213: 727323915968008484
+    second: W1 MM Deco_26
+  - first:
+      213: 607826099205761876
+    second: W1 MM Deco_27
+  - first:
+      213: 2647382281285564241
+    second: W1 MM Deco_28
+  - first:
+      213: 8621253355387951225
+    second: W1 MM Deco_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: W1 MM Deco_0
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 300
+        width: 34
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60098202df593eaa0800000000000000
+      internalID: -6132893353149689850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_1
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 237
+        width: 55
+        height: 134
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93a24a02050a47060800000000000000
+      internalID: 6950356390944975417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_2
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 235
+        width: 66
+        height: 114
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abcbf7406f607a880800000000000000
+      internalID: -8599897309733471046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_3
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 266
+        width: 93
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cefc916c1cea20a0800000000000000
+      internalID: -6905447471978316091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_4
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 275
+        width: 57
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40e0e5f9175124270800000000000000
+      internalID: 8233166646535917060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_5
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 303
+        width: 107
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7dc31167938361e0800000000000000
+      internalID: -2205774706289422979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_6
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 252
+        width: 94
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f67dfc5b6eed5cf0800000000000000
+      internalID: -261791058428594445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_7
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 179
+        width: 68
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f801f092ac0027f10800000000000000
+      internalID: 2265874430793027727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_8
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 226
+        width: 58
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0372ab1d5f74c2360800000000000000
+      internalID: 7146165829841332016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_9
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 173
+        width: 82
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 797be46fc370a49d0800000000000000
+      internalID: -2789409060790814825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_10
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 227
+        width: 52
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bdb805b6149dbe50800000000000000
+      internalID: 6826775435410980273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_11
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 276
+        width: 51
+        height: 94
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4a78f2b70f41af00800000000000000
+      internalID: 1126268276305328715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_12
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 111
+        width: 81
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eec26708856fdb3c0800000000000000
+      internalID: -4342043605742506770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_13
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 110
+        width: 70
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e200fb22c3f952cf0800000000000000
+      internalID: -277640721383620562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_14
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 109
+        width: 59
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2c1bf660eb4e3580800000000000000
+      internalID: -8845549190936585170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_15
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 111
+        width: 68
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62e39a50f2c06d3a0800000000000000
+      internalID: -6641107204413243866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_16
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 160
+        width: 89
+        height: 42
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63c472a46e04b0740800000000000000
+      internalID: 5119256759267445814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_17
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 158
+        width: 101
+        height: 53
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 646aaa981557125f0800000000000000
+      internalID: -783215867123292602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 94
+        width: 50
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 960176b87e0300eb0800000000000000
+      internalID: -4755747435468877719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_19
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 109
+        width: 55
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19708f5fb275a7370800000000000000
+      internalID: 8321059107842295697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_20
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 108
+        width: 40
+        height: 110
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b376e7b7d8dc62b30800000000000000
+      internalID: 4262320104898717499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_21
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 26
+        width: 45
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67952f5a3f29fd6b0800000000000000
+      internalID: -5269331463841359498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_22
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 27
+        width: 38
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f17e3ba1db3798dc0800000000000000
+      internalID: -3636247968090953953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_23
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 24
+        width: 63
+        height: 113
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6180796cf98ddbab0800000000000000
+      internalID: -4990594631313455082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_24
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 29
+        width: 85
+        height: 61
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 338d658e2eef46cd0800000000000000
+      internalID: -2565645637180270541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_25
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 32
+        width: 51
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eead763ed2c335080800000000000000
+      internalID: -9199943446001362194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_26
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 24
+        width: 106
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4215bef7f39f71a00800000000000000
+      internalID: 727323915968008484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_27
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 25
+        width: 73
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45bee58ed9e6f6800800000000000000
+      internalID: 607826099205761876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_28
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 25
+        width: 73
+        height: 35
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15770bc88246db420800000000000000
+      internalID: 2647382281285564241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 MM Deco_29
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 27
+        width: 48
+        height: 119
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9781b86df38d4a770800000000000000
+      internalID: 8621253355387951225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      W1 MM Deco_0: -6132893353149689850
+      W1 MM Deco_1: 6950356390944975417
+      W1 MM Deco_10: 6826775435410980273
+      W1 MM Deco_11: 1126268276305328715
+      W1 MM Deco_12: -4342043605742506770
+      W1 MM Deco_13: -277640721383620562
+      W1 MM Deco_14: -8845549190936585170
+      W1 MM Deco_15: -6641107204413243866
+      W1 MM Deco_16: 5119256759267445814
+      W1 MM Deco_17: -783215867123292602
+      W1 MM Deco_18: -4755747435468877719
+      W1 MM Deco_19: 8321059107842295697
+      W1 MM Deco_2: -8599897309733471046
+      W1 MM Deco_20: 4262320104898717499
+      W1 MM Deco_21: -5269331463841359498
+      W1 MM Deco_22: -3636247968090953953
+      W1 MM Deco_23: -4990594631313455082
+      W1 MM Deco_24: -2565645637180270541
+      W1 MM Deco_25: -9199943446001362194
+      W1 MM Deco_26: 727323915968008484
+      W1 MM Deco_27: 607826099205761876
+      W1 MM Deco_28: 2647382281285564241
+      W1 MM Deco_29: 8621253355387951225
+      W1 MM Deco_3: -6905447471978316091
+      W1 MM Deco_4: 8233166646535917060
+      W1 MM Deco_5: -2205774706289422979
+      W1 MM Deco_6: -261791058428594445
+      W1 MM Deco_7: 2265874430793027727
+      W1 MM Deco_8: 7146165829841332016
+      W1 MM Deco_9: -2789409060790814825
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

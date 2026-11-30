@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9c5136c6ec8a374996c4ad0f9332785, type: 3}
+  m_Name: Test Foll Ene Data
+  m_EditorClassIdentifier: 
+  ObjData: {fileID: 11400000, guid: ff4b50ab1a6cef5488f43d1a600c72a9, type: 2}
+  EnemyHpDet:
+    IsEffectByKnock: 1
+    IsCanMovToPosEff: 1
+    IsStopAttackWhenIsDamaging: 1
+    StopAttRate: 0
+    EnemyBaseLvl: 1
+    BaseHpVal: 10000
+    HpAddVal: 0
+    DeadTime: 0
+    DissolveXStartMAT: {fileID: 2100000, guid: 2c02779394746d74b84fea5c8572c615, type: 2}
+    DamMat: {fileID: 2100000, guid: fa276efd07ae1a548b3edad6d66bac07, type: 2}
+    KillItems: []
+    HurtDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    DeadDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  EnemyDetectionDet:
+    DetectionTime: 0
+    DetectionSFX: {fileID: 0}
+  EnemyFollowDet:
+    PatrolSpeed: 0
+    FollowSpeed: 60
+    FollowSFX: {fileID: 0}
+    PatrolSFX: {fileID: 0}
+  EnemyAttackDet:
+    BaseAttVal: 100
+    AttAddVal: 10
+    AttackDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitDialogues:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2605a40e49443624c946add0dd0639ab, type: 3}
+  m_Name: Act1 Data
+  m_EditorClassIdentifier: 
+  NormalLvls:
+  - {fileID: 11400000, guid: 4eb1b380c7d528c48803dbc52f87e746, type: 2}
+  - {fileID: 11400000, guid: b0ecd1df18fabcd46a2ff845b9e7db31, type: 2}
+  - {fileID: 11400000, guid: 64ae3bc44ca30e94aaeb6190ad42aa3e, type: 2}
+  - {fileID: 11400000, guid: 1e176454481fab045abb4b33c1b4807f, type: 2}
+  - {fileID: 11400000, guid: a9476b2bb0c3b8a4db4a66fa923049cc, type: 2}
+  AbyssLvls:
+  - {fileID: 11400000, guid: d4512cfa8703a274a988adcc0275b0fb, type: 2}
+  - {fileID: 11400000, guid: ee9e1a6765754b74aa8be8eb846c3248, type: 2}
+  - {fileID: 11400000, guid: 791640db92bec184f90abe26e39b51ef, type: 2}
+  - {fileID: 11400000, guid: 6de8c1717b1487d4fa551cbc942e9dc7, type: 2}
+  OtherLvlTypeData:
+  - {fileID: 11400000, guid: 32d1bc7cea1ebcd4c98d473b5f58a586, type: 2}
+  - {fileID: 11400000, guid: ad963f9ee50a28c4db1d48aa24cb3906, type: 2}
+  - {fileID: 11400000, guid: ef063e3d438eea2428e7b5dc5cc3e420, type: 2}
+  - {fileID: 11400000, guid: 38661defa593644448d374665c80520b, type: 2}
+  ActName: The ruins
+  ActNum: 1
+  ActImg: {fileID: 21300000, guid: 91459697fc44a5c49a4286bdeed3a75e, type: 3}
+  ActBackGImg: {fileID: 21300000, guid: 9b3d863451b272e4d90fcae31f1d6f3f, type: 3}

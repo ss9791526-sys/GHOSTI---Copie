@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe029231187f0b347b12f72ed10a896a, type: 3}
+  m_Name: W2 Enemies Holder
+  m_EditorClassIdentifier: 
+  EnemiesData:
+  - {fileID: 11400000, guid: d2ba14d105d354d4583b455d31e4bd6d, type: 2}
+  - {fileID: 11400000, guid: d9555f5a049b4584797060dca29cf5e5, type: 2}
+  - {fileID: 11400000, guid: dc5460d1bb2f3734f80991060ac225b5, type: 2}
+  - {fileID: 11400000, guid: a922172880d534f4ab8b2b819baf10c7, type: 2}
+  - {fileID: 11400000, guid: 971495ff193fe6b47bdf2dc44f5cd4de, type: 2}
+  - {fileID: 11400000, guid: 6d5ee9deb86a94b42bd05f569bc59171, type: 2}
+  - {fileID: 11400000, guid: 56737ab0d1404b44f91dc44568e3bfd8, type: 2}
+  - {fileID: 11400000, guid: e11549bc3738a1a42b4fa8ffd948b052, type: 2}
+  - {fileID: 11400000, guid: 3545006e297050b44bc88bcbb198dd15, type: 2}

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1795f528848e5e04c909e29066906620, type: 3}
+  m_Name: Dunkster Data
+  m_EditorClassIdentifier: 
+  CharaInfo: {fileID: 11400000, guid: 6fa356a781654d94da25e434c53f7ecd, type: 2}
+  CharaData: {fileID: 11400000, guid: 72290fe2ac5668542811f2aeff76182a, type: 2}
+  CharaRari: 4
+  IsFreeChara: 0
+  Price: 1
+  InGameSpeEff:
+  - EffName: Iron Breaker Dash
+    EffImg: {fileID: 21300000, guid: 2446eca6b89d0724787327f6ca616195, type: 3}
+    EffPrice: 1000
+    IsEffPerCD: 1
+    EffCD: 14
+  InGameMythicEff:
+  - EffName: Full-Court Hustle
+    EffImg: {fileID: 21300000, guid: daf8b38ed035bc141ba425e45733b4ad, type: 3}
+    EffPrice: 1000
+    IsEffPerCD: 0
+    EffCD: 0

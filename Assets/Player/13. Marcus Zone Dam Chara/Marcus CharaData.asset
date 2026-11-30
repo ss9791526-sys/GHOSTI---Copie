@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4415e46669c8534b81d309d3f0c5b27, type: 3}
+  m_Name: Marcus CharaData
+  m_EditorClassIdentifier: 
+  BaseHp: 3400
+  AddHpVal: 340
+  IsTransObjType: 0
+  MovVal: 8.995
+  AmmoNum: 3
+  RechargeTime: 1.8
+  attackInfodet:
+    AttName: Colossus Crash
+    attackType: 0
+    IsRepeatedAtt: 0
+    OnHitdet:
+      BullNum: 1
+      AddSpeAttPor: 25.42
+      KnockDet:
+        IsKnockAtt: 0
+        KnockForces: {x: 0, y: 0}
+        KnockDur: 0
+        KnockRightLeftDir: 0
+        IsMatKnock: 0
+        KnockMat: {fileID: 0}
+      DamValsys: 0
+      BaseDamVal: 84
+      AddDamVal: 84
+      EffMulVal: 0
+      HitDet: 0
+      EffDur: 0
+    Gadgetdet: {fileID: 0}
+  SpeAttDet:
+    AttName: Unstoppable Rush
+    attackType: 0
+    IsRepeatedAtt: 0
+    OnHitdet:
+      BullNum: 1
+      AddSpeAttPor: 0
+      KnockDet:
+        IsKnockAtt: 0
+        KnockForces: {x: 0, y: 0}
+        KnockDur: 0
+        KnockRightLeftDir: 0
+        IsMatKnock: 0
+        KnockMat: {fileID: 0}
+      DamValsys: 1
+      BaseDamVal: 0
+      AddDamVal: 0
+      EffMulVal: 0.8
+      HitDet: 1
+      EffDur: 2
+    Gadgetdet: {fileID: 0}

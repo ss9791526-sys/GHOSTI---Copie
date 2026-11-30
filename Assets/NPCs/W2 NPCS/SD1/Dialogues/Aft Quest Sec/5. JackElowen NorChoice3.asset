@@ -1,0 +1,164 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fed85ab9aa417774cbfdab6d1901c375, type: 3}
+  m_Name: 5. JackElowen NorChoice3
+  m_EditorClassIdentifier: 
+  DialogueTextKey: norchoice3
+  TextsHolder: {fileID: 4900000, guid: 59eb290a7b63d924c8247be7a1a682e6, type: 3}
+  showPlayertype: 0
+  IsStopGame: 1
+  IsClickForNextDia: 1
+  IsMovCamDia: 1
+  CantMovDia: 1
+  IsMainDiaType: 1
+  ShowDiaHist: 1
+  DiaChoiceType: 1
+  ChoiceType: 1
+  Dialogues:
+  - dialogueType: 0
+    characterType: 0
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 09cf7ade6c22bfd4b97bc64de167b957, type: 2}
+    LookAtNPCType: 1
+    LookAtNPCData: {fileID: 11400000, guid: 09cf7ade6c22bfd4b97bc64de167b957, type: 2}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 09cf7ade6c22bfd4b97bc64de167b957, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 09cf7ade6c22bfd4b97bc64de167b957, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 09cf7ade6c22bfd4b97bc64de167b957, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 11400000, guid: 09cf7ade6c22bfd4b97bc64de167b957, type: 2}
+    CamVal: 12
+    IsAnimDailogue: 1
+    AnimTriggerName: Anim7
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 0
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 09cf7ade6c22bfd4b97bc64de167b957, type: 2}
+    LookAtNPCType: 1
+    LookAtNPCData: {fileID: 11400000, guid: 09cf7ade6c22bfd4b97bc64de167b957, type: 2}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 1
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 09cf7ade6c22bfd4b97bc64de167b957, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: Anim8
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia:
+    - QuestionType: 1
+      ResponseDialogue: {fileID: 11400000, guid: ee9a916499df59c4d9a801ecec98b020, type: 2}
+    - QuestionType: 1
+      ResponseDialogue: {fileID: 11400000, guid: 9876f38ce303726468f5567238d4c2ae, type: 2}
+    - QuestionType: 1
+      ResponseDialogue: {fileID: 11400000}
+    - QuestionType: 2
+      ResponseDialogue: {fileID: 11400000, guid: dd80289826007b64ab8726764630f3e8, type: 2}
+  IsFinDiaSpeech: 0
+  FinDiaSpeech:
+    dialogueType: 0
+    diaRateType: 0
+    Dialogue: []
+    cutScnMan: []
+    CharaInfo: []
+    DialogueInAction: []
+    FinishDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    FinDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsSetMcToPos: 0
+    MCPos: {fileID: 0}

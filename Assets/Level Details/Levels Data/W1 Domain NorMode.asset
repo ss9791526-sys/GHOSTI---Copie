@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e37e271edca118149b52745115ffc72a, type: 3}
+  m_Name: W1 Domain NorMode
+  m_EditorClassIdentifier: 
+  Leveltype: 4
+  SceneName: W1Dom Lvl (NorMode)
+  levelNum: 2
+  PhaseNum: 0
+  LvlImg: {fileID: 0}
+  LvlBackGImg: {fileID: 0}
+  LvlObjectsImg: {fileID: 0}
+  ExploRateCount: 0
+  LvlMusic: {fileID: 0}
+  OnAttLvlMusic: {fileID: 0}
+  LevStarsDetails:
+    StarslevelType: 0
+    HpLeveldet:
+      Star1HpVal: 0.25
+      Star2HpVal: 0.5
+      Star3HpVal: 0.7
+    TimeLevelDet:
+      Star1Time: 20
+      Star2Time: 100
+      Star3Time: 200
+    KillModeDet:
+      Star1KillVal: 0
+      Star2KillVal: 0
+      Star3KillVal: 0
+    ObjHpData:
+      Star1HpVal: 0
+      Star2HpVal: 0
+      Star3HpVal: 0
+  domainData:
+    LvlDataName: Test Dom
+    LvlDataImg: {fileID: 0}
+    InDomEnemies:
+    - PhaseEnemies:
+      - {fileID: 11400000, guid: 049bde8062951444ea24f7c2bf725d50, type: 2}
+    - PhaseEnemies:
+      - {fileID: 11400000, guid: 722af2867d92a0b449b60855e431645e, type: 2}
+    lvlsData:
+    - LvlName: 
+      EnemiesLvl: 20
+      LvlRew:
+      - RewVal: 20
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+    - LvlName: 
+      EnemiesLvl: 30
+      LvlRew:
+      - RewVal: 20
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+    - LvlName: 
+      EnemiesLvl: 40
+      LvlRew:
+      - RewVal: 20
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 0
+        RariItemType: 0
+  BossData:
+    LvlDataName: 
+    LvlDataImg: {fileID: 0}
+    InDomEnemies: []
+    lvlsData: []

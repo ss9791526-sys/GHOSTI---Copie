@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56b55107516de494fa505443668398a8, type: 3}
+  m_Name: Lucian ObjData
+  m_EditorClassIdentifier: 
+  ObjNameKey: Lucian
+  ObjData: {fileID: 5974617174447330075, guid: 0cac168bec5167a4f9aace3574254a6c, type: 3}
+  ObjImg: {fileID: 21300000, guid: 8b9e85695a717dd408b10b7d105abec6, type: 3}
+  ObjAvatar: {fileID: 21300000, guid: 03ec25ff9e22dca4e9d74b3fd34ce53e, type: 3}
+  DemoImgs: []
+  InGameDamVal: 187
+  InGameSpeAttDamVal: 550
+  InGameAttAddSpeAttVal: 7
+  InGameSpeAttAddSpeAttVal: 7.5
+  AddProjSpeed: 0
+  AddAttSpeed: 0
+  ReduceAttSpeed: 0
+  AddProjectCount: 0
+  AddAttXProjeDur: 0
+  AddRechargeTime: 0
+  AddAttXProjRangeEff: 0
+  AddSpeAttVal: 0

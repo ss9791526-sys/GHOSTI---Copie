@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08c1345ecf7c2ab489f23638595f7bad, type: 3}
+  m_Name: Boss1 (Lvl 30)
+  m_EditorClassIdentifier: 
+  MissName: Thar'Gul (Lvl 30)
+  Rewards:
+  - RewVal: 15
+    RewDropPoss: 1
+    RewItemsPoss: []
+    ItemDataType: 0
+    ChestType: 0
+    rewItemType: 0
+    ItemType: 0
+    RariItemType: 0
+  - RewVal: 100
+    RewDropPoss: 1
+    RewItemsPoss: []
+    ItemDataType: 0
+    ChestType: 0
+    rewItemType: 0
+    ItemType: 3
+    RariItemType: 0

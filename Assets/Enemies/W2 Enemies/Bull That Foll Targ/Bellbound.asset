@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9c5136c6ec8a374996c4ad0f9332785, type: 3}
+  m_Name: Bellbound
+  m_EditorClassIdentifier: 
+  ObjData: {fileID: 11400000, guid: 71e852ef4944f8a4babd245d45508f76, type: 2}
+  EnemyHpDet:
+    IsEffectByKnock: 1
+    IsCanMovToPosEff: 1
+    IsStopAttackWhenIsDamaging: 1
+    StopAttRate: 0.5
+    EnemyBaseLvl: 3
+    BaseHpVal: 1200
+    HpAddVal: 18
+    DeadTime: 0
+    DissolveXStartMAT: {fileID: 2100000, guid: 5a0c3aad1febabe41aa5491846666450, type: 2}
+    DamMat: {fileID: 2100000, guid: fa276efd07ae1a548b3edad6d66bac07, type: 2}
+    KillItems:
+    - BaseItemVal: 35
+      AddVal: 0
+      Item:
+        RewVal: 0
+        RewDropPoss: 1
+        RewItemsPoss: []
+        ItemDataType: 0
+        ChestType: 0
+        rewItemType: 0
+        ItemType: 3
+        RariItemType: 0
+    HurtDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    DeadDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+  EnemyDetectionDet:
+    DetectionTime: 0
+    DetectionSFX: {fileID: 0}
+  EnemyFollowDet:
+    PatrolSpeed: 10
+    FollowSpeed: 50
+    FollowSFX: {fileID: 0}
+    PatrolSFX: {fileID: 0}
+  EnemyAttackDet:
+    BaseAttVal: 300
+    AttAddVal: 36
+    AttackDia:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}
+    HitDialogues:
+      dialogueType: 0
+      diaRateType: 0
+      Dialogue: []
+      cutScnMan: []
+      CharaInfo: []
+      DialogueInAction: []
+      FinishDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      FinDiaEvent:
+        m_PersistentCalls:
+          m_Calls: []
+      IsSetMcToPos: 0
+      MCPos: {fileID: 0}

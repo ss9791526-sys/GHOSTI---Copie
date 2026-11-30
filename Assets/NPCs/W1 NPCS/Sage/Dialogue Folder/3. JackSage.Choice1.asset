@@ -1,0 +1,270 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fed85ab9aa417774cbfdab6d1901c375, type: 3}
+  m_Name: 3. JackSage.Choice1
+  m_EditorClassIdentifier: 
+  DialogueTextKey: Choice1
+  TextsHolder: {fileID: 4900000, guid: 92c4a67c650bf1240a58828544a091bf, type: 3}
+  showPlayertype: 1
+  IsStopGame: 1
+  IsClickForNextDia: 1
+  IsMovCamDia: 1
+  CantMovDia: 1
+  IsMainDiaType: 1
+  ShowDiaHist: 1
+  DiaChoiceType: 1
+  RepChoiDiaData: {fileID: 11400000, guid: f82fc73c03e1ab247baa965c551de46b, type: 2}
+  ChoiceType: 1
+  Dialogues:
+  - dialogueType: 0
+    characterType: 0
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: b0aa31a4ce128e544aa97d7d04ab3202, type: 2}
+    LookAtNPCType: 1
+    LookAtNPCData: {fileID: 11400000, guid: 05ecc8e7b68a59043ba1af62f773d2f7, type: 2}
+    CamVal: 12
+    IsAnimDailogue: 1
+    AnimTriggerName: Anim13
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 0
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: b0aa31a4ce128e544aa97d7d04ab3202, type: 2}
+    LookAtNPCType: 1
+    LookAtNPCData: {fileID: 11400000, guid: 05ecc8e7b68a59043ba1af62f773d2f7, type: 2}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 05ecc8e7b68a59043ba1af62f773d2f7, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 1
+    AnimTriggerName: Anim6
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 0
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: b0aa31a4ce128e544aa97d7d04ab3202, type: 2}
+    LookAtNPCType: 1
+    LookAtNPCData: {fileID: 11400000, guid: 05ecc8e7b68a59043ba1af62f773d2f7, type: 2}
+    CamVal: 12
+    IsAnimDailogue: 1
+    AnimTriggerName: Anim12
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 05ecc8e7b68a59043ba1af62f773d2f7, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 1
+    AnimTriggerName: Anim8
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 05ecc8e7b68a59043ba1af62f773d2f7, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 1
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 05ecc8e7b68a59043ba1af62f773d2f7, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 05ecc8e7b68a59043ba1af62f773d2f7, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 0
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 05ecc8e7b68a59043ba1af62f773d2f7, type: 2}
+    LookAtNPCType: 1
+    LookAtNPCData: {fileID: 11400000, guid: 05ecc8e7b68a59043ba1af62f773d2f7, type: 2}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 05ecc8e7b68a59043ba1af62f773d2f7, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 0
+    AnimTriggerName: 
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia: []
+  - dialogueType: 0
+    characterType: 1
+    DiaSys: 0
+    ShowNpcData: 0
+    CharaData: {fileID: 11400000, guid: 05ecc8e7b68a59043ba1af62f773d2f7, type: 2}
+    LookAtNPCType: 0
+    LookAtNPCData: {fileID: 0}
+    CamVal: 12
+    IsAnimDailogue: 1
+    AnimTriggerName: Anim3
+    IsAddInputEff: 1
+    IsSFXDia: 0
+    DiaSFX:
+      SFXdetails: []
+    IsItemObj: 0
+    ItemImg: {fileID: 0}
+    IsMissChoice: 0
+    MissData: {fileID: 0}
+    QuestionXRespoDia:
+    - QuewsXAnswtype: 1
+      QuestionType: 1
+      ResponseDialogue: {fileID: 11400000, guid: 29088c0a7374ddb41b6833c064b6e1d7, type: 2}
+    - QuewsXAnswtype: 1
+      QuestionType: 1
+      ResponseDialogue: {fileID: 11400000, guid: 933bdfe615f3bf84a87beeb53b65fab9, type: 2}
+    - QuewsXAnswtype: 1
+      QuestionType: 1
+      ResponseDialogue: {fileID: 11400000, guid: d83a60525607db148937bf33e68dd333, type: 2}
+    - QuewsXAnswtype: 1
+      QuestionType: 1
+      ResponseDialogue: {fileID: 11400000, guid: 4ffbe301271dac44caebc3c13b278f35, type: 2}
+    - QuewsXAnswtype: 1
+      QuestionType: 1
+      ResponseDialogue: {fileID: 11400000, guid: 151cf21d86510f94f8e3472ed91b25fb, type: 2}
+    - QuewsXAnswtype: 0
+      QuestionType: 2
+      ResponseDialogue: {fileID: 11400000, guid: ae0d5c51f0d856b4090b3877749693d9, type: 2}
+  IsFinDiaSpeech: 0
+  FinDiaSpeech:
+    dialogueType: 0
+    diaRateType: 0
+    Dialogue: []
+    cutScnMan: []
+    CharaInfo: []
+    DialogueInAction: []
+    FinishDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    FinDiaEvent:
+      m_PersistentCalls:
+        m_Calls: []
+    IsSetMcToPos: 0
+    MCPos: {fileID: 0}

@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4415e46669c8534b81d309d3f0c5b27, type: 3}
+  m_Name: Zyphoria CharaData
+  m_EditorClassIdentifier: 
+  BaseHp: 2600
+  AddHpVal: 260
+  IsTransObjType: 0
+  MovVal: 8.4
+  AmmoNum: 3
+  RechargeTime: 1.5
+  attackInfodet:
+    AttName: Marked Doom
+    attackType: 0
+    IsRepeatedAtt: 0
+    OnHitdet:
+      BullNum: 1
+      AddSpeAttPor: 25.38
+      KnockDet:
+        IsKnockAtt: 0
+        KnockForces: {x: 0, y: 0}
+        KnockDur: 0
+        KnockRightLeftDir: 0
+        IsMatKnock: 0
+        KnockMat: {fileID: 0}
+      DamValsys: 0
+      BaseDamVal: 470
+      AddDamVal: 47
+      EffMulVal: 0
+      HitDet: 0
+      EffDur: 0
+    Gadgetdet: {fileID: 0}
+  SpeAttDet:
+    AttName: Alien Outpost
+    attackType: 1
+    IsRepeatedAtt: 0
+    OnHitdet:
+      BullNum: 0
+      AddSpeAttPor: 0
+      KnockDet:
+        IsKnockAtt: 0
+        KnockForces: {x: 0, y: 0}
+        KnockDur: 0
+        KnockRightLeftDir: 0
+        IsMatKnock: 0
+        KnockMat: {fileID: 0}
+      DamValsys: 0
+      BaseDamVal: 0
+      AddDamVal: 0
+      EffMulVal: 0
+      HitDet: 0
+      EffDur: 0
+    Gadgetdet: {fileID: 11400000, guid: 0efa2d8c3d92d2741ae59d9c339a313c, type: 2}

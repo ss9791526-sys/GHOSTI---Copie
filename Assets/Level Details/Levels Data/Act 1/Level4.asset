@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e37e271edca118149b52745115ffc72a, type: 3}
+  m_Name: Level4
+  m_EditorClassIdentifier: 
+  Leveltype: 0
+  SceneName: Level 4
+  levelNum: 4
+  PhaseNum: 1
+  LvlImg: {fileID: 21300000, guid: 9b3d863451b272e4d90fcae31f1d6f3f, type: 3}
+  LvlBackGImg: {fileID: 21300000, guid: 004b6613cd3b9d240a6a65a6224439a8, type: 3}
+  LvlObjectsImg: {fileID: 21300000, guid: 073468347d6e0ae42acb76c4ab19dee4, type: 3}
+  ExploRateCount: 12
+  LvlMusic: {fileID: 8300000, guid: 95a2f31d457d9f142a97db9d05f99dbd, type: 3}
+  OnAttLvlMusic: {fileID: 8300000, guid: ae8625c20193fc3428baac569c2d9815, type: 3}
+  LevStarsDetails:
+    StarslevelType: 0
+    HpLeveldet:
+      Star1HpVal: 0
+      Star2HpVal: 0
+      Star3HpVal: 0
+    TimeLevelDet:
+      Star1Time: 0
+      Star2Time: 0
+      Star3Time: 0
+    KillModeDet:
+      Star1KillVal: 0
+      Star2KillVal: 0
+      Star3KillVal: 0
+    ObjHpData:
+      Star1HpVal: 0
+      Star2HpVal: 0
+      Star3HpVal: 0
+  domainData:
+    LvlDataName: 
+    LvlDataImg: {fileID: 0}
+    InDomEnemies: []
+    lvlsData: []
+  BossData:
+    LvlDataName: 
+    LvlDataImg: {fileID: 0}
+    InDomEnemies: []
+    lvlsData: []

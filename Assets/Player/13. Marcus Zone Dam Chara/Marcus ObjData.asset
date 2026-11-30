@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56b55107516de494fa505443668398a8, type: 3}
+  m_Name: Marcus ObjData
+  m_EditorClassIdentifier: 
+  ObjNameKey: Marcus
+  ObjData: {fileID: 8224578639523468926, guid: 61e769e6be394f347867d784e2664508, type: 3}
+  ObjImg: {fileID: 21300000, guid: 82babef1cffb48744bcfc7c910dff82a, type: 3}
+  ObjAvatar: {fileID: 21300000, guid: bdc79023403f601489492e7a116ab8fb, type: 3}
+  DemoImgs: []
+  InGameDamVal: 168
+  InGameSpeAttDamVal: 0
+  InGameAttAddSpeAttVal: 25.42
+  InGameSpeAttAddSpeAttVal: 0
+  AddProjSpeed: 0
+  AddAttSpeed: 0
+  ReduceAttSpeed: 0
+  AddProjectCount: 0
+  AddAttXProjeDur: 0
+  AddRechargeTime: 0
+  AddAttXProjRangeEff: 0
+  AddSpeAttVal: 0

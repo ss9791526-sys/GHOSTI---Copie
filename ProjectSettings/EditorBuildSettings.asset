@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main Menu.unity
+    guid: 1f03c6eb6cfe2f34bb4b861ee6fbd020
+  - enabled: 1
+    path: Assets/Scenes/Start Scn.unity
+    guid: 814226c84e0acf04aafb9666c377c715
+  - enabled: 1
+    path: Assets/Scenes/Level 12.unity
+    guid: 0ebdfb85a719b884c94d0472b670a539
+  - enabled: 1
+    path: Assets/Scenes/Level 1.unity
+    guid: 281ec0d467290714ab5d78f4aabbf649
+  - enabled: 1
+    path: Assets/Scenes/Level 3.unity
+    guid: ff910406d4beb984bbd50e77ce28d796
+  - enabled: 1
+    path: Assets/Scenes/Level 2.unity
+    guid: 12fb1219a42fa8a47b27ce483f7fc794
+  - enabled: 1
+    path: Assets/Scenes/Level 4.unity
+    guid: 06b343aa20610cd4489252b333437350
+  - enabled: 1
+    path: Assets/Scenes/Level 5.unity
+    guid: 6324891d91a90004785213f822c7c87e
+  - enabled: 1
+    path: Assets/Scenes/Level 6.unity
+    guid: fb3197e9882a1b645a6f456b52b0b407
+  - enabled: 1
+    path: Assets/Scenes/Level 7.unity
+    guid: 8b0f080c4bbd43d4b937fbad2c6ef3c3
+  - enabled: 1
+    path: Assets/Scenes/Level 8.unity
+    guid: 1fc27d15bd1f8cd4d8cba4dc82cc9271
+  - enabled: 1
+    path: Assets/Scenes/Test Character Lvl.unity
+    guid: 7db987f6aa8868143a5f54fe3df6528f
+  - enabled: 1
+    path: Assets/Scenes/W1 Term Lvl Scn.unity
+    guid: df322dd0fdce7174d9d85834cb29ae5c
+  - enabled: 1
+    path: Assets/Scenes/W1 Domain Lvl.unity
+    guid: 367b1ecc38ad6aa449ac8dcfea56ba43
+  - enabled: 1
+    path: Assets/Scenes/W1 Survive Level.unity
+    guid: 58c177c352f8acb4294421d43c7aec39
+  - enabled: 1
+    path: Assets/Scenes/W2 Survive Level.unity
+    guid: 003965d5148a71f40a09c626b67b9a3f
+  - enabled: 1
+    path: Assets/Scenes/W2 Domain Lvl.unity
+    guid: 26dee075221ae4c4c82cca4f74faf3f8
+  - enabled: 1
+    path: Assets/Scenes/W2 Term Lvl Scn.unity
+    guid: a24c30808411af247af1da79c5066361
+  - enabled: 1
+    path: Assets/Scenes/Boss1 Scn.unity
+    guid: 4b81d14895fcfe74780a6dfb0ac4ca27
+  - enabled: 1
+    path: Assets/Scenes/Boss2 Scn.unity
+    guid: e31b54c28040b9c448135efec7e44dbd
+  - enabled: 1
+    path: Assets/Scenes/W1 Abyss Mode.unity
+    guid: 2246a2ba0fab10a4b8d03431273d43f3
+  - enabled: 1
+    path: Assets/Scenes/W2 Abyss Mode.unity
+    guid: 73570cf4ff465f9499763b95ee11b35a
+  m_configObjects:
+    com.unity.adaptivePerformance.basic.provider_settings: {fileID: 11400000, guid: 7b342f985cd379345b2e7695492b9ff0, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 040fd8953314fdf4da1584d300bb06a4, type: 2}
+    com.unity.adaptiveperformance.samsung.android.provider_settings: {fileID: 11400000, guid: bbb04e3a31cf8f64a800771659e2db92, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 99360ea02d52dcc42acf7b941275b6f9, type: 2}

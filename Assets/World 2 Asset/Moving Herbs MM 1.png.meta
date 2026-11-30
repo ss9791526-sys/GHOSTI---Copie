@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 5db48da368c30624d830b32cf243ec3e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6027301360713032354
+    second: Moving Herbs MM 1_0
+  - first:
+      213: -2686259523883024926
+    second: Moving Herbs MM 1_1
+  - first:
+      213: -4628476314329488770
+    second: Moving Herbs MM 1_2
+  - first:
+      213: 7838077310122443065
+    second: Moving Herbs MM 1_3
+  - first:
+      213: -297047398286376735
+    second: Moving Herbs MM 1_4
+  - first:
+      213: 917290138972587928
+    second: Moving Herbs MM 1_5
+  - first:
+      213: -7168107017550118484
+    second: Moving Herbs MM 1_6
+  - first:
+      213: 269735355553059961
+    second: Moving Herbs MM 1_7
+  - first:
+      213: 6257660640180838504
+    second: Moving Herbs MM 1_8
+  - first:
+      213: 2532901550661675223
+    second: Moving Herbs MM 1_9
+  - first:
+      213: 5821351605214585139
+    second: Moving Herbs MM 1_10
+  - first:
+      213: -6585191383094564221
+    second: Moving Herbs MM 1_11
+  - first:
+      213: 7884171651467063353
+    second: Moving Herbs MM 1_12
+  - first:
+      213: 1640853994785290534
+    second: Moving Herbs MM 1_13
+  - first:
+      213: -2139420890109549340
+    second: Moving Herbs MM 1_14
+  - first:
+      213: -8640264934381266467
+    second: Moving Herbs MM 1_15
+  - first:
+      213: 7893389765939669082
+    second: Moving Herbs MM 1_16
+  - first:
+      213: -3172880414681268911
+    second: Moving Herbs MM 1_17
+  - first:
+      213: 30856169544916353
+    second: Moving Herbs MM 1_18
+  - first:
+      213: -673238889529723930
+    second: Moving Herbs MM 1_19
+  - first:
+      213: -5971785733154404015
+    second: Moving Herbs MM 1_20
+  - first:
+      213: -2601916367731659848
+    second: Moving Herbs MM 1_21
+  - first:
+      213: -1422573677648755278
+    second: Moving Herbs MM 1_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 35
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 170
+        width: 53
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5d9870b859ba5ca0800000000000000
+      internalID: -6027301360713032354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_1
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 171
+        width: 54
+        height: 79
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ed3178023d78bad0800000000000000
+      internalID: -2686259523883024926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_2
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 170
+        width: 58
+        height: 79
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e72e419905954cfb0800000000000000
+      internalID: -4628476314329488770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_3
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 166
+        width: 35
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 931c5ef19c176cc60800000000000000
+      internalID: 7838077310122443065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_4
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 168
+        width: 57
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e0cfaf07fca0ebf0800000000000000
+      internalID: -297047398286376735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_5
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 167
+        width: 41
+        height: 79
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8970e69758edabc00800000000000000
+      internalID: 917290138972587928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_6
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 167
+        width: 49
+        height: 81
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca1c0f255a4c58c90800000000000000
+      internalID: -7168107017550118484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_7
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 166
+        width: 57
+        height: 82
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9749a1370ea4eb300800000000000000
+      internalID: 269735355553059961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_8
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 89
+        width: 31
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8602cee923da7d650800000000000000
+      internalID: 6257660640180838504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_9
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 88
+        width: 42
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d8a93a5a8ca62320800000000000000
+      internalID: 2532901550661675223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_10
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 86
+        width: 50
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 331277d217899c050800000000000000
+      internalID: 5821351605214585139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_11
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 89
+        width: 48
+        height: 73
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a6fa0b353bc94a0800000000000000
+      internalID: -6585191383094564221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_12
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 89
+        width: 63
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93036e948543a6d60800000000000000
+      internalID: 7884171651467063353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_13
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 86
+        width: 50
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 629357fb30c75c610800000000000000
+      internalID: 1640853994785290534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_14
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 88
+        width: 46
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e468fb19004f42e0800000000000000
+      internalID: -2139420890109549340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_15
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 3
+        width: 38
+        height: 77
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd9d0fcf1dc971880800000000000000
+      internalID: -8640264934381266467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_16
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 2
+        width: 34
+        height: 73
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a58a980db24fa8d60800000000000000
+      internalID: 7893389765939669082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_17
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1
+        width: 61
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15df020d21aa7f3d0800000000000000
+      internalID: -3172880414681268911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_18
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 1
+        width: 71
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18d9ad0d58f9d6000800000000000000
+      internalID: 30856169544916353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_19
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 46
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e33a940ccc28a6f0800000000000000
+      internalID: -673238889529723930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_20
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 0
+        width: 58
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 159069cf384ff1da0800000000000000
+      internalID: -5971785733154404015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_21
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 2
+        width: 80
+        height: 71
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bb641e59d224ebd0800000000000000
+      internalID: -2601916367731659848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moving Herbs MM 1_22
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 88
+        width: 54
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b5ccecf6c0024ce0800000000000000
+      internalID: -1422573677648755278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Moving Herbs MM 1_0: -6027301360713032354
+      Moving Herbs MM 1_1: -2686259523883024926
+      Moving Herbs MM 1_10: 5821351605214585139
+      Moving Herbs MM 1_11: -6585191383094564221
+      Moving Herbs MM 1_12: 7884171651467063353
+      Moving Herbs MM 1_13: 1640853994785290534
+      Moving Herbs MM 1_14: -2139420890109549340
+      Moving Herbs MM 1_15: -8640264934381266467
+      Moving Herbs MM 1_16: 7893389765939669082
+      Moving Herbs MM 1_17: -3172880414681268911
+      Moving Herbs MM 1_18: 30856169544916353
+      Moving Herbs MM 1_19: -673238889529723930
+      Moving Herbs MM 1_2: -4628476314329488770
+      Moving Herbs MM 1_20: -5971785733154404015
+      Moving Herbs MM 1_21: -2601916367731659848
+      Moving Herbs MM 1_22: -1422573677648755278
+      Moving Herbs MM 1_3: 7838077310122443065
+      Moving Herbs MM 1_4: -297047398286376735
+      Moving Herbs MM 1_5: 917290138972587928
+      Moving Herbs MM 1_6: -7168107017550118484
+      Moving Herbs MM 1_7: 269735355553059961
+      Moving Herbs MM 1_8: 6257660640180838504
+      Moving Herbs MM 1_9: 2532901550661675223
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 45c461231ec859545b7366ec8bdf41cd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3002016694315866028
+    second: W1 Sage Deco Objs (1)_0
+  - first:
+      213: -1675744167034955644
+    second: W1 Sage Deco Objs (1)_1
+  - first:
+      213: 4448033696450300708
+    second: W1 Sage Deco Objs (1)_2
+  - first:
+      213: 1498505390089875091
+    second: W1 Sage Deco Objs (1)_3
+  - first:
+      213: -2451546444215993196
+    second: W1 Sage Deco Objs (1)_4
+  - first:
+      213: -6395008542070639570
+    second: W1 Sage Deco Objs (1)_5
+  - first:
+      213: 7751406698287270470
+    second: W1 Sage Deco Objs (1)_6
+  - first:
+      213: -171096898954667246
+    second: W1 Sage Deco Objs (1)_7
+  - first:
+      213: -6113116477061741743
+    second: W1 Sage Deco Objs (1)_8
+  - first:
+      213: -1454292243720569141
+    second: W1 Sage Deco Objs (1)_9
+  - first:
+      213: 6220466136027767492
+    second: W1 Sage Deco Objs (1)_10
+  - first:
+      213: -6112027002051114481
+    second: W1 Sage Deco Objs (1)_11
+  - first:
+      213: -7415197091306132237
+    second: W1 Sage Deco Objs (1)_12
+  - first:
+      213: 8309218454395492859
+    second: W1 Sage Deco Objs (1)_13
+  - first:
+      213: -1152192687087304545
+    second: W1 Sage Deco Objs (1)_14
+  - first:
+      213: -8891473934517338942
+    second: W1 Sage Deco Objs (1)_15
+  - first:
+      213: 3333332296370471392
+    second: W1 Sage Deco Objs (1)_16
+  - first:
+      213: -4003773760044757616
+    second: W1 Sage Deco Objs (1)_17
+  - first:
+      213: 2329600707776333175
+    second: W1 Sage Deco Objs (1)_18
+  - first:
+      213: -2264964793862075218
+    second: W1 Sage Deco Objs (1)_19
+  - first:
+      213: -1211113653268466989
+    second: W1 Sage Deco Objs (1)_20
+  - first:
+      213: -5305574093088416180
+    second: W1 Sage Deco Objs (1)_21
+  - first:
+      213: -8943599190319182061
+    second: W1 Sage Deco Objs (1)_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 210
+        width: 178
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca75d72374e49a920800000000000000
+      internalID: 3002016694315866028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_1
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 158
+        width: 75
+        height: 81
+      alignment: 9
+      pivot: {x: 0.5, y: 0.45}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 488d27dfe8f8eb8e0800000000000000
+      internalID: -1675744167034955644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_2
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 159
+        width: 84
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42b43e984179abd30800000000000000
+      internalID: 4448033696450300708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_3
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 159
+        width: 86
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39ea05e76b2cbc410800000000000000
+      internalID: 1498505390089875091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_4
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 175
+        width: 180
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49c32227f7b5afdd0800000000000000
+      internalID: -2451546444215993196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_5
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 112
+        width: 38
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e247a4afc9d5047a0800000000000000
+      internalID: -6395008542070639570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_6
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 118
+        width: 38
+        height: 53
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64a0ff8c257829b60800000000000000
+      internalID: 7751406698287270470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_7
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 115
+        width: 65
+        height: 58
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21bd2a3e64420adf0800000000000000
+      internalID: -171096898954667246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 87
+        width: 47
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 153c52ae3f8d92ba0800000000000000
+      internalID: -6113116477061741743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_9
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 47
+        width: 49
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcefd65d8e051dbe0800000000000000
+      internalID: -1454292243720569141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_10
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 47
+        width: 51
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c228474ef8835650800000000000000
+      internalID: 6220466136027767492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_11
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 70
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0ac52513d7bd2ba0800000000000000
+      internalID: -6112027002051114481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_12
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 66
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fc2039688de71990800000000000000
+      internalID: -7415197091306132237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_13
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 69
+        width: 49
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf91d5ff826405370800000000000000
+      internalID: 8309218454395492859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_14
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 69
+        width: 42
+        height: 44
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f90cb5d0bd69200f0800000000000000
+      internalID: -1152192687087304545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_15
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 102
+        width: 44
+        height: 55
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ccf27bc0932b9480800000000000000
+      internalID: -8891473934517338942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 8
+        width: 70
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e1cf731010624e20800000000000000
+      internalID: 3333332296370471392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_17
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 4
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09d80876afcbf68c0800000000000000
+      internalID: -4003773760044757616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_18
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 3
+        width: 54
+        height: 45
+      alignment: 9
+      pivot: {x: 0.5, y: 0.45}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 775c18f3087645020800000000000000
+      internalID: 2329600707776333175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_19
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 16
+        width: 33
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eacc511358a3190e0800000000000000
+      internalID: -2264964793862075218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_20
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1
+        width: 36
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d2be429c82413fe0800000000000000
+      internalID: -1211113653268466989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_21
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 3
+        width: 40
+        height: 42
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4e13f3f870de56b0800000000000000
+      internalID: -5305574093088416180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W1 Sage Deco Objs (1)_22
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 5
+        width: 55
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31fcd8febe3f1e380800000000000000
+      internalID: -8943599190319182061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      W1 Sage Deco Objs (1)_0: 3002016694315866028
+      W1 Sage Deco Objs (1)_1: -1675744167034955644
+      W1 Sage Deco Objs (1)_10: 6220466136027767492
+      W1 Sage Deco Objs (1)_11: -6112027002051114481
+      W1 Sage Deco Objs (1)_12: -7415197091306132237
+      W1 Sage Deco Objs (1)_13: 8309218454395492859
+      W1 Sage Deco Objs (1)_14: -1152192687087304545
+      W1 Sage Deco Objs (1)_15: -8891473934517338942
+      W1 Sage Deco Objs (1)_16: 3333332296370471392
+      W1 Sage Deco Objs (1)_17: -4003773760044757616
+      W1 Sage Deco Objs (1)_18: 2329600707776333175
+      W1 Sage Deco Objs (1)_19: -2264964793862075218
+      W1 Sage Deco Objs (1)_2: 4448033696450300708
+      W1 Sage Deco Objs (1)_20: -1211113653268466989
+      W1 Sage Deco Objs (1)_21: -5305574093088416180
+      W1 Sage Deco Objs (1)_22: -8943599190319182061
+      W1 Sage Deco Objs (1)_3: 1498505390089875091
+      W1 Sage Deco Objs (1)_4: -2451546444215993196
+      W1 Sage Deco Objs (1)_5: -6395008542070639570
+      W1 Sage Deco Objs (1)_6: 7751406698287270470
+      W1 Sage Deco Objs (1)_7: -171096898954667246
+      W1 Sage Deco Objs (1)_8: -6113116477061741743
+      W1 Sage Deco Objs (1)_9: -1454292243720569141
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
